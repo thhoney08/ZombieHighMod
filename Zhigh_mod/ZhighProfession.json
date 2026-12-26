@@ -490,7 +490,7 @@
     "id": "zhighBerserker",
     "name": "Student - Berserker",
     "description": "Drenched in fake blood that soon turned real, you charge into hordes with foam weapons reforged in steel, howling like the character you once played.  In a world gone mad, your madness makes you king.",
-    "points": 0,
+    "points": 1,
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh" ],
     "skills": [ { "level": 2, "name": "melee" }, { "level": 2, "name": "bashing" } ],
@@ -951,7 +951,7 @@
     "points": 1,
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh", "GOODCARDIO" ],
-    "skills": [ { "level": 1, "name": "dodge" }, { "level": 2, "name": "swimming" }, { "level": 3, "name": "throw" } ],
+    "skills": [ { "level": 6, "name": "swimming" }, { "level": 5, "name": "dodge" }, { "level": 6, "name": "throw" } ],
     "items": {
       "both": {
         "items": [ "tank_top", "jersey", "b_shorts", "zhigh_smart_phone", "medkitRechargeV3", "socks_ankle", "sneakers", "sports_drink" ]
@@ -1011,8 +1011,17 @@
           { "group": "ZhighTalentWeaponGroups", "custom-flags": [ "auto_wield" ] }
         ]
       },
-      "male": [ "boxer_shorts", "king_robe_zhigh", "KingHat_Zhigh" ],
-      "female": [ "bra", "panties", "queen_robe_zhigh", "queen_wig" ]
+      "male": [
+	    "boxer_shorts",
+		"king_robe_zhigh",
+		"KingHat_Zhigh"
+	  ],
+      "female": [
+		"bra",
+		"panties",
+		"queen_robe_zhigh",
+		"queen_wig"
+	  ]
     },
     "flags": [ "SCEN_ONLY" ]
   },
@@ -1043,8 +1052,17 @@
         ],
         "entries": [ { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] } ]
       },
-      "male": [ "boxer_shorts", "king_robe_zhigh", "KingHat_Zhigh" ],
-      "female": [ "bra", "panties", "queen_robe_zhigh", "queen_wig" ]
+      "male": [
+	    "boxer_shorts",
+		"king_robe_zhigh",
+		"KingHat_Zhigh"
+	  ],
+      "female": [
+		"bra",
+		"panties",
+		"queen_robe_zhigh",
+		"queen_wig"
+	  ]
     },
     "flags": [ "SCEN_ONLY" ]
   },
@@ -1368,7 +1386,7 @@
     "id": "zhighLuchador",
     "name": { "male": "Student - Luchador", "female": "Student - Luchadora" },
     "description": "You were training for the fight of your life before the Cataclysm struck.  Now you fight just to keep yourself alive.",
-    "points": 1,
+    "points": 3,
     "age": { "min": 14, "max": 18 },
     "traits": [ "PROF_BOXER", "REGEN_zhigh" ],
     "skills": [ { "level": 3, "name": "melee" }, { "level": 2, "name": "unarmed" }, { "level": 2, "name": "dodge" } ],
@@ -1387,7 +1405,8 @@
         ],
         "entries": [
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
-          { "item": "towel", "custom-flags": [ "no_auto_equip" ] }
+          { "item": "towel", "custom-flags": [ "no_auto_equip" ] },
+          { "group": "wrestlingZhigh_items", "custom-flags": [ "auto_wield" ] }
         ]
       },
       "female": [ "sports_bra" ]
@@ -1460,7 +1479,14 @@
     "traits": [ "REGEN_zhigh", "GOODCARDIO" ],
     "items": {
       "both": {
-        "items": [ "jersey", "zhigh_smart_phone", "medkitRechargeV3", "socks", "cleats", "shorts_tracksuit_zhigh" ],
+        "items": [
+		  "jersey",
+		  "zhigh_smart_phone",
+		  "medkitRechargeV3",
+		  "socks",
+		  "cleats",
+		  "shorts_tracksuit_zhigh"
+		],
         "entries": [ { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] } ]
       },
       "male": [ "briefs" ],
@@ -1592,7 +1618,10 @@
           "mbag",
           "wristwatch"
         ],
-        "entries": [ { "group": "ZhighNpc_shoesAll" }, { "item": "respirator", "custom-flags": [ "no_auto_equip" ] } ]
+        "entries": [
+		  { "group": "ZhighNpc_shoesAll" },
+		  { "item": "respirator", "custom-flags": [ "no_auto_equip" ] }
+		]
       },
       "male": [ "briefs", "jacket_light" ],
       "female": [ "bra", "panties", "sweater" ]
@@ -1934,8 +1963,7 @@
     "description": "By the studies that you took back in university, you could make some freeze guns and grenades.  You cannot kill them directly, but these are still better than nothing!",
     "points": -2,
     "skills": [ { "level": 1, "name": "throw" }, { "level": 1, "name": "gun" }, { "level": 1, "name": "pistol" } ],
-    "age": { "min": 14, "max": 18 },
-    "traits": [ "REGEN_zhigh", "BEAK_PECK", "FLEET2", "GIZZARD", "WINGS_BIRD", "DEX_UP_3", "FEATHERS" ],
+    "traits": [ "BEAK_PECK", "FLEET2", "GIZZARD", "WINGS_BIRD", "DEX_UP_3", "FEATHERS" ],
     "items": {
       "both": {
         "items": [
@@ -1945,11 +1973,71 @@
           "medkitRechargeV3",
           "socks",
           "water_clean",
+          "water_clean",
+          "water_clean",
           "cryo_grenade",
           "cryo_grenade",
           "wristwatch"
         ],
-        "entries": [ { "group": "ZhighNpc_shoesAll" }, { "item": "ice_gun", "custom-flags": [ "auto_wield" ] } ]
+        "entries": [
+          { "item": "water_clean", "container-item": "jerrypack" },
+		  { "group": "ZhighNpc_shoesAll" },
+		  {
+			"item": "ice_gun",
+			"ammo-item": "water_clean",
+			"charges": [ 20, 25 ],
+			"contents-item": [
+			  "shoulder_strap",
+			  "makeshift_bayonet"
+			],
+			"custom-flags": [ "auto_wield" ]
+		  }
+		]
+      },
+      "male": [ "boxer_shorts", "pants_zhigh" ],
+      "female": [ "bra", "panties", "skirt_zhigh" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "zhighDrFrog2",
+    "name": "Student - Cryomancer",
+    "description": "You 'stole' some blueprints from your teacher that you could make some freeze guns and grenades.  You cannot kill them directly, but these are still better than nothing!",
+    "points": 0,
+    "skills": [ { "level": 1, "name": "throw" }, { "level": 1, "name": "gun" }, { "level": 1, "name": "pistol" } ],
+    "age": { "min": 14, "max": 18 },
+    "traits": [ "REGEN_zhigh" ],
+    "items": {
+      "both": {
+        "items": [
+          "dress_shirt_zhigh",
+          "mbag",
+          "zhigh_smart_phone",
+          "medkitRechargeV3",
+          "socks",
+          "water_clean",
+          "water_clean",
+          "water_clean",
+          "cryo_grenade",
+          "cryo_grenade",
+          "wristwatch"
+        ],
+        "entries": [
+          { "item": "water_clean", "container-item": "jerrypack" },
+          { "group": "ZhighNpc_coat" },
+		  { "group": "ZhighNpc_shoesAll" },
+		  {
+			"item": "ice_gun",
+			"ammo-item": "water_clean",
+			"charges": [ 20, 25 ],
+			"contents-item": [
+			  "shoulder_strap",
+			  "makeshift_bayonet"
+			],
+			"custom-flags": [ "auto_wield" ]
+		  }
+		]
       },
       "male": [ "boxer_shorts", "pants_zhigh" ],
       "female": [ "bra", "panties", "skirt_zhigh" ]
@@ -1967,7 +2055,15 @@
     "traits": [ "REGEN_zhigh" ],
     "items": {
       "both": {
-        "items": [ "hanbok_pungmul_zhigh", "hat_pungmul", "zhigh_smart_phone", "medkitRechargeV3", "socks", "mocassins", "wristwatch" ],
+        "items": [
+		  "hanbok_pungmul_zhigh",
+		  "hat_pungmul",
+		  "zhigh_smart_phone",
+		  "medkitRechargeV3",
+		  "socks",
+		  "mocassins",
+		  "wristwatch"
+		],
         "entries": [
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
           { "item": "KorGong", "custom-flags": [ "auto_wield" ] }
@@ -2034,7 +2130,10 @@
           "inactive_marusaur",
           "wristwatch"
         ],
-        "entries": [ { "group": "ZhighNpc_shoesAll" }, { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] } ]
+        "entries": [
+		  { "group": "ZhighNpc_shoesAll" },
+		  { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] }
+		]
       },
       "male": [ "boxer_shorts", "pants_zhigh" ],
       "female": [ "bra", "panties", "skirt_zhigh" ]
@@ -3622,7 +3721,7 @@
           "socks",
           "gloves_tactical",
           "flotation_vest",
-          "airsoftHelm_zhigh",
+          "carbon_helmet",
           "bb"
         ],
         "entries": [
@@ -4131,7 +4230,7 @@
     "id": "zhighTrencher",
     "name": "Student - Trencher",
     "description": "You were a maniac in WW1 - but never expected a trench warfare to happen right in front of your face.  No officers to hide secrets from you, but you know that you are screwed up.",
-    "points": 1,
+    "points": 2,
     "skills": [ { "level": 1, "name": "gun" }, { "level": 1, "name": "survival" }, { "level": 1, "name": "shotgun" } ],
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh" ],
@@ -4417,7 +4516,7 @@
     "id": "zhighHighlander",
     "name": "Student - Highlander",
     "description": "You were on your way to the History exhibition when the end of the world made you the final Highlander.",
-    "points": 1,
+    "points": 2,
     "skills": [
       { "level": 1, "name": "melee" },
       { "level": 1, "name": "cutting" },
@@ -4451,7 +4550,7 @@
           { "item": "quiver", "contents-group": "quiver_RangerZhigh" },
           { "item": "flintlock_ammo", "charges": 9 },
           { "item": "pistol_flintlock", "ammo-item": "flintlock_ammo", "charges": 1, "container-item": "holster" },
-          { "item": "broadsword", "container-item": "scabbard" }
+          { "item": "broadsword_fake", "container-item": "scabbard" }
         ]
       },
       "male": [ "tie_necktie_zhigh", "boxer_shorts" ],
@@ -4835,7 +4934,7 @@
           "wristwatch"
         ],
         "entries": [
-          { "group": "ZhighNpc_shoesAll" },
+          { "group": "NC_BOUNTY_HUNTER_shoes" },
           { "item": "axe_ring", "contents-item": "axe_combat" },
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
           { "item": "grapnel", "custom-flags": [ "auto_wield" ] }
@@ -5696,7 +5795,7 @@
           "lowtops"
         ],
         "entries": [
-          { "item": "bearingBig", "charges": 6, "container-item": "stone_pouch" },
+          { "item": "bearingBig", "charges": 16, "container-item": "stone_pouch" },
 		  { "item": "bearingBig", "custom-flags": [ "auto_wield" ] }
 		]
       },
@@ -5756,6 +5855,9 @@
           "socks",
           "boots",
           "vest_leatherBikerZhigh",
+          "throwing_knife",
+          "throwing_knife",
+          "throwing_knife",
           "throwing_knife",
           "throwing_knife",
           "throwing_knife",
@@ -5915,6 +6017,7 @@
           { "group": "ZhighNpc_coat" },
           { "group": "ZhighNpc_shoesAll" },
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
           { "item": "22_lr", "charges": 12 },
           {
             "item": "marlin_9a",
@@ -5953,6 +6056,7 @@
           { "group": "ZhighNpc_coat" },
           { "group": "ZhighNpc_shoesAll" },
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
           { "item": "22_lr", "charges": 23 },
           { "item": "ruger_lcr_22", "ammo-item": "22_lr", "charges": 8, "custom-flags": [ "auto_wield" ] }
         ]
@@ -6077,7 +6181,6 @@
           { "item": "paintball_glow", "charges": 10 },
           { "item": "paintball_tg", "charges": 10 },
           { "item": "paintball_goo", "charges": 10 },
-          { "item": "bbpistol", "ammo-item": "bbincen", "charges": 300, "container-item": "holster" },
           {
             "item": "longbowBulletZhigh",
             "ammo-item": "bearing",
@@ -6632,7 +6735,7 @@
           "zhigh_smart_phone",
           "medkitRechargeV3",
           "socks",
-          "airsoftHelm_zhigh",
+          "helmet_steel",
           "shotcanister_scrap",
           "stone_pouch",
           "bearingBig",
@@ -8221,7 +8324,7 @@
     "id": "zhighInquisitor",
     "name": "Student - Inquisitor",
     "description": "You roam the wasteland as judge, jury, and executioner, hunting heresy in the form of the undead and the corrupt alike.  With fire and steel, you purge what little remains unclean.",
-    "points": 0,
+    "points": 2,
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh" ],
     "skills": [ { "level": 2, "name": "gun" }, { "level": 2, "name": "melee" }, { "level": 2, "name": "rifle" } ],
@@ -8861,7 +8964,7 @@
     "id": "zhighMilitant",
     "name": "Student - Militant",
     "description": "There is nothing better than an exploding arrow pierced through an undead's head.  However, you should also know that they can pierce your head too.",
-    "points": 0,
+    "points": 1,
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh" ],
     "skills": [ { "level": 1, "name": "archery" }, { "level": 1, "name": "gun" } ],
@@ -9656,14 +9759,14 @@
     "id": "zhighImmobilizer",
     "name": "Student - Immobilizer",
     "description": "You specialize in tactical restraint, using specialized launchers and precise strikes to halt any threat in its tracks.  With a cold focus on neutralizing mobility, you ensure that the monsters of this world stay exactly where you want them.",
-    "points": 1,
+    "points": 0,
     "skills": [ { "level": 1, "name": "gun" }, { "level": 2, "name": "launcher" } ],
     "age": { "min": 14, "max": 18 },
     "traits": [ "ANIMALEMPATH", "REGEN_zhigh" ],
     "items": {
       "both": {
         "items": [
-          "cowboy_hat_zhigh",
+          "helmet_pith",
           "shorts_cargo",
           "zhigh_smart_phone",
           "medkitRechargeV3",
@@ -9728,7 +9831,7 @@
     "id": "zhighRampager",
     "name": "Student - Rampager",
     "description": "Driven by the cinematic fantasy of a one-man army, you wrapped a red headband tight and traded your textbooks for high-capacity magazines.  You aren't just surviving the apocalypse; you are starring in your own explosive sequel where the only script is the deafening roar of your weapons.",
-    "points": 1,
+    "points": 3,
     "skills": [ { "level": 2, "name": "gun" }, { "level": 1, "name": "rifle" }, { "level": 1, "name": "melee" } ],
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh" ],
@@ -9810,6 +9913,7 @@
           { "group": "ZhighNpc_coat" },
           { "group": "ZhighNpc_shoesAll" },
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
           { "item": "shot_00", "charges": 16 },
           {
             "item": "shotgun_d",
@@ -9887,8 +9991,8 @@
           "improvised_demolition_charge"
         ],
         "entries": [
-			{ "group": "ZhighNpc_shoesAll" },
-			{ "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] }
+		  { "group": "ZhighNpc_shoesAll" },
+		  { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] }
 		]
       },
       "male": [ "boxer_shorts" ],
@@ -9941,7 +10045,7 @@
     "id": "zhighExterminator",
     "name": "Student - Exterminator",
     "description": "Before the world fell apart, you were the first line of defense against roaches and worse.  Armed with sprays, traps, and a healthy dose of stubbornness, you knew every trick in the book for clearing infestations.  Now, your skills have never been more relevant - the pests are bigger, meaner, and sometimes hungry for you.",
-    "points": 0,
+    "points": 2,
     "age": { "min": 14, "max": 18 },
     "traits": [ "REGEN_zhigh" ],
     "items": {
@@ -9952,14 +10056,16 @@
           "medkitRechargeV3",
           "socks",
           "mask_gas",
-          "gloves_rubber",
           "hood_rain",
           "insecticidalbomb_makeshift",
           "insecticidalbomb_makeshift",
-          "tacvest",
           "boots_rubber"
         ],
         "entries": [
+          { "group": "NC_EXTERMINATOR_gloves" },
+          { "group": "NC_EXTERMINATOR_coat" },
+          { "group": "NC_EXTERMINATOR_hat" },
+          { "group": "NC_EXTERMINATOR_misc" },
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
           { "item": "gas_insecticidal", "container-item": "camelbak" },
           { "item": "gas_insecticidal", "container-item": "canteen" },
@@ -11050,11 +11156,12 @@
           "gloves_work",
           "glasses_safety",
           "hat_hard",
+          "backpack",
           "wristwatch"
         ],
         "entries": [
           { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
-          { "item": "toolbox", "custom-flags": [ "auto_wield" ] }
+          { "group": "tools_common_small", "custom-flags": [ "no_auto_equip" ] }
         ]
       },
       "male": [ "tie_necktie_zhigh", "boxer_shorts", "pants_zhigh" ],
@@ -11116,6 +11223,7 @@
           "socks",
           "10gal_hat",
           "crossZhigh",
+          "holster",
           "holybook_bible4"
         ],
         "entries": [
@@ -11579,6 +11687,224 @@
       },
       "male": [ "boxer_shorts" ],
       "female": [ "panties" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "zhighClown",
+    "name": "Student - Clown",
+    "description": "All you ever wanted was to make people laugh.  You were even planning to drop out from school.  There's precious few balloon animals in your future now.",
+    "points": -5,
+    "age": { "min": 14, "max": 18 },
+    "traits": [ "REGEN_zhigh" ],
+    "items": {
+      "both": {
+        "items": [
+          "clown_wig",
+          "clown_suit",
+          "clown_nose",
+          "clownshoes",
+          "airhorn",
+          "balloon",
+          "zhigh_smart_phone",
+          "medkitRechargeV3",
+          "socks"
+        ],
+        "entries": [
+          { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] }
+        ]
+      },
+      "male": [ "tie_necktie_zhigh", "boxer_shorts" ],
+      "female": [ "tie_bow_zhigh", "bra", "panties" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "zhighClownCombat",
+    "name": "Student - Battle Clown",
+    "description": "All you ever wanted was to make people laugh.  There's precious gadgets next to you now.  Time to terrify people.",
+    "points": 1,
+    "age": { "min": 14, "max": 18 },
+    "traits": [ "REGEN_zhigh" ],
+    "vehicle": "tricycle",
+    "items": {
+      "both": {
+        "items": [
+          "capNbellsZhigh",
+          "clown_suit",
+          "clown_nose",
+          "clownshoes",
+          "airhorn",
+          "badge_roseZhigh",
+          "superglue",
+          "industrial_lubricant",
+          "zhigh_smart_phone",
+          "medkitRechargeV3",
+          "mask_Clown",
+          "acidbomb",
+          "bullwhip_razor",
+          "swag_bag",
+          "socks"
+        ],
+        "entries": [
+          { "item": "kpf9", "ammo-item": "9mm", "charges": 7 },
+          { "item": "flamethrower_crude", "charges": 100 },
+          { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "nailboard", "custom-flags": [ "auto_wield" ] }
+        ]
+      },
+      "male": [ "tie_necktie_zhigh", "boxer_shorts" ],
+      "female": [ "tie_bow_zhigh", "bra", "panties" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "zhighFarmer",
+    "name": "Student - Farmer",
+    "description": "You tend the overgrown campus greenhouses and hidden garden plots, turning barren soil into vital food supplies.  Armed with heavy pitchforks and sturdy farming tools, you defend your crops from wandering infected while keeping your fellow survivors well-fed.",
+    "points": -1,
+    "age": { "min": 14, "max": 18 },
+    "traits": [ "REGEN_zhigh" ],
+    "skills": [
+      { "level": 2, "name": "survival" },
+      { "level": 1, "name": "rifle" }
+    ],
+    "items": {
+      "both": {
+        "items": [
+          "zhigh_smart_phone",
+          "medkitRechargeV3",
+          "socks",
+          "pockknife",
+          "water_clean",
+          "matches",
+          "beekeeping_hood",
+          "duffelbag",
+          "wristwatch"
+        ],
+        "entries": [
+          { "group": "NC_FARMER_shoes" },
+          { "group": "NC_FARMER_shirt" },
+          { "group": "NC_FARMER_gloves" },
+          { "group": "NC_FARMER_coat" },
+          { "group": "farming_seeds" },
+          { "group": "farming_tools" },
+          { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] }
+        ]
+      },
+      "male": [ "tie_necktie_zhigh", "boxer_shorts", "pants_zhigh" ],
+      "female": [ "tie_bow_zhigh", "bra", "panties", "skirt_zhigh" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "zhighChef",
+    "name": "Student - Chef",
+    "description": "Bork bork!  Years in the kitchen have left you carrying a prodigious bulk, but you managed to escape the carnage with a butcher's knife and only a small collection of stains on your uniform.",
+    "points": -1,
+    "age": { "min": 14, "max": 18 },
+    "traits": [ "REGEN_zhigh" ],
+    "skills": [ { "name": "cooking", "level": 6 } ],
+    "items": {
+      "both": {
+        "items": [
+		  "zhigh_smart_phone",
+		  "dress_shirt_zhigh",
+		  "hat_chef",
+		  "jacket_chef",
+		  "pants_zhigh",
+		  "socks",
+		  "dress_shoes"
+		],
+        "entries": [
+          { "group": "ZhighNpc_shoesAll" },
+          { "item": "knife_butcher", "container-item": "sheath" },
+          { "group": "ZhighNpc_ids", "custom-flags": [ "no_auto_equip" ] }
+        ]
+      },
+      "male": [ "briefs" ],
+      "female": [ "bra", "panties" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "tailorZhigh",
+    "name": "Student - Tailor",
+    "description": "Tailoring may not seem like the most useful skill when the world has ended.  Most people wouldn't expect a simple tailor to live long.  This is your opportunity to prove them wrong.",
+    "points": -1,
+    "age": { "min": 14, "max": 18 },
+    "traits": [ "REGEN_zhigh" ],
+    "skills": [ { "name": "tailor", "level": 6 } ],
+    "items": {
+      "both": {
+        "items": [
+          "mbag",
+          "tailor_portfolio",
+          "polo_shirt",
+          "blazer_zhigh",
+          "zhigh_smart_phone",
+          "socks",
+          "knit_scarf",
+          "scissors",
+          "sf_watch"
+        ],
+        "entries": [
+          { "group": "ZhighNpc_shoesAll" },
+		  { "item": "tailors_kit", "ammo-item": "thread", "charges": 100 }
+		]
+      },
+      "male": [ "tie_necktie_zhigh", "boxer_shorts", "pants_zhigh" ],
+      "female": [ "tie_bow_zhigh", "bra", "panties", "skirt_zhigh" ]
+    },
+    "flags": [ "SCEN_ONLY" ]
+  },
+  {
+    "type": "profession",
+    "id": "chemistry_teacherZhigh",
+    "name": "Chemistry Teacher",
+    "description": "You spent years teaching chemistry in a classroom, until the Cataclysm stripped away every rule and limit. Now your lab knowledge and cold calculation are all that stand between you and the end.",
+    "points": 0,
+    "skills": [
+      { "level": 5, "name": "cooking" },
+      { "level": 4, "name": "speech" },
+      { "level": 2, "name": "fabrication" },
+      { "level": 1, "name": "firstaid" }
+    ],
+    "items": {
+      "both": {
+        "items": [
+          "dress_shirt",
+          "pants",
+          "socks",
+          "dress_shoes",
+          "coat_lab",
+          "glasses_safety",
+          "gloves_rubber",
+          "textbook_chemistry",
+          "zhigh_smart_phone",
+          "porkpie",
+          "wristwatch",
+          "adderall",
+          "meth",
+          "pen"
+        ],
+        "entries": [
+          {
+            "item": "medium_battery_cell",
+            "ammo-item": "battery",
+            "charges": 500,
+            "container-item": "chemistry_set"
+          },
+		  { "item": "condom", "contents-item": "dayquil" }
+        ]
+      },
+      "male": [ "briefs" ],
+      "female": [ "bra", "panties" ]
     },
     "flags": [ "SCEN_ONLY" ]
   },

@@ -259,6 +259,7 @@
     "id": "fd_acidGasZhigh",
     "type": "field_type",
     "legacy_enum_id": 7,
+    "tint": "#F7E600",
     "intensity_levels": [
       {
         "name": "hazy corrosive cloud",
@@ -699,6 +700,7 @@
   {
     "id": "fd_freeze",
     "type": "field_type",
+    "tint": "#00BFFF",
     "intensity_levels": [
       {
         "name": "thin cold gas",
@@ -713,7 +715,7 @@
             "intensity": 1,
             "min_duration": "2 seconds",
             "max_duration": "2 seconds",
-            "immune_in_vehicle": true,
+            "immune_in_vehicle": false,
             "is_environmental": false,
             "message": "You feel cold.",
             "message_npc": "<npcname> starts freezing!",
@@ -733,8 +735,8 @@
             "intensity": 2,
             "min_duration": "4 seconds",
             "max_duration": "4 seconds",
-            "immune_in_vehicle": true,
-            "is_environmental": true,
+            "immune_in_vehicle": false,
+            "is_environmental": false,
             "message": "You feel colder than before.",
             "message_npc": "<npcname> starts freezing!",
             "message_type": "bad"
@@ -752,9 +754,9 @@
             "body_part": "num_bp",
             "intensity": 3,
             "min_duration": "6 seconds",
-            "max_duration": "6 seconds",
-            "immune_in_vehicle": true,
-            "is_environmental": true,
+            "max_duration": "20 seconds",
+            "immune_in_vehicle": false,
+            "is_environmental": false,
             "message": "You feel cold. Real cold, almost subzero like.",
             "message_npc": "<npcname> starts freezing!",
             "message_type": "bad"
@@ -765,8 +767,8 @@
     "decay_amount_factor": 20,
     "percent_spread": 40,
     "priority": 2,
-    "outdoor_age_speedup": "2 minutes",
-    "half_life": "4 minutes",
+    "outdoor_age_speedup": "30 seconds",
+    "half_life": "10 seconds",
     "phase": "gas",
     "display_field": true,
     "looks_like": "fd_fog"

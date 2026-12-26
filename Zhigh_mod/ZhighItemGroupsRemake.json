@@ -289,6 +289,7 @@
       { "item": "cowboy_hat_zhigh", "prob": 20 },
       { "item": "cowboy_hat_zhigh2", "prob": 20 },
       { "item": "cowboy_hat_zhigh1", "prob": 1 },
+      { "item": "helmet_pith", "prob": 1 },
       { "item": "10gal_hat", "prob": 10 },
       { "item": "hat_ball", "prob": 10 },
       { "item": "hat_hard", "prob": 10 },
@@ -575,6 +576,7 @@
           { "item": "cowboy_hat", "prob": 20 },
           { "item": "cowboy_hat_zhigh", "prob": 20 },
           { "item": "cowboy_hat_zhigh1", "prob": 5 },
+          { "item": "helmet_pith", "prob": 5 },
           { "item": "straw_fedora", "prob": 5 },
           { "item": "hat_golf", "prob": 15 },
           { "item": "straw_hat", "prob": 15 },
@@ -973,6 +975,7 @@
       [ "cowboy_hat", 100 ],
       [ "cowboy_hat_zhigh", 100 ],
       [ "cowboy_hat_zhigh1", 10 ],
+      [ "helmet_pith", 10 ],
       [ "fezZhigh", 15 ],
       [ "souWesterZhigh", 15 ],
       [ "tamoshanterZhigh", 15 ],
@@ -1845,17 +1848,16 @@
     "id": "guns_smg_rare",
     "//": "SMGs including those only used by police/paramilitary forces.",
     "items": [
-      { "group": "nested_sidewinderSmgZhigh", "prob": 20 },
       { "group": "nested_Socimi38Zhigh", "prob": 20 },
       { "group": "nested_WaltherZhigh", "prob": 20 },
       { "group": "nested_mdr500Zhigh", "prob": 20 },
       { "group": "nested_TORsmg", "prob": 20 },
       { "group": "nested_Viper38SuperZhigh", "prob": 30 },
       { "group": "nested_blkout300smgZhigh", "prob": 30 },
+      { "group": "nested_kak762x25Ar15Zhigh", "prob": 30 },
       { "group": "nested_udp10Zhigh", "prob": 30 },
       { "group": "nested_mx4Zhigh", "prob": 10 },
-      { "group": "nested_hk_ump40", "prob": 10 },
-      { "group": "nested_mpxZhigh", "prob": 30 }
+      { "group": "nested_hk_ump40", "prob": 10 }
     ]
   },
   {
@@ -1863,17 +1865,57 @@
     "id": "carried_guns_smg_rare",
     "//": "SMGs including those only carried by police/paramilitary forces. Either mags or loose ammo are included.",
     "items": [
-      { "group": "everyday_sidewinderSmgZhigh", "prob": 20 },
       { "group": "everyday_Socimi38Zhigh", "prob": 20 },
       { "group": "everyday_WaltherZhigh", "prob": 20 },
       { "group": "everyday_mdr500Zhigh", "prob": 20 },
       { "group": "everyday_TORsmg", "prob": 20 },
       { "group": "everyday_Viper38SuperZhigh", "prob": 30 },
       { "group": "everyday_blkout300smgZhigh", "prob": 30 },
+      { "group": "everyday_kak762x25Ar15Zhigh", "prob": 30 },
       { "group": "everyday_udp10Zhigh", "prob": 30 },
       { "group": "everyday_mx4Zhigh", "prob": 10 },
-      { "group": "everyday_hk_ump40", "prob": 10 },
-      { "group": "everyday_mpxZhigh", "prob": 30 }
+      { "group": "everyday_hk_ump40", "prob": 10 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_smg_common",
+    "//": "SMGs commonly owned by citizens and found in many locations.",
+    "items": [
+      { "group": "nested_american_180", "prob": 20 },
+      { "group": "nested_m3_grease_gunZhigh", "prob": 20 },
+      { "group": "nested_sidewinderSmgZhigh", "prob": 10 },
+      { "group": "nested_hk_mp5_semi_pistol", "prob": 70 },
+      { "group": "nested_kriss_vector", "prob": 40 },
+      { "group": "nested_TDI", "prob": 40 },
+      { "group": "nested_kriss_vector_9mm", "prob": 40 },
+      { "group": "nested_mac_10", "prob": 40 },
+      { "group": "nested_mac_11", "prob": 20 },
+      { "group": "nested_sten", "prob": 100 },
+      { "group": "nested_tec9", "prob": 20 },
+      { "group": "nested_tommygun", "prob": 70 },
+      { "group": "nested_uzi", "prob": 100 },
+      { "group": "nested_mpxZhigh", "prob": 20 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "carried_guns_smg_common",
+    "//": "SMGs commonly owned by citizens and carried. Also has either mags or loose ammo.",
+    "items": [
+      { "group": "everyday_american_180", "prob": 20 },
+      { "group": "everyday_m3_grease_gunZhigh", "prob": 20 },
+      { "group": "everyday_sidewinderSmgZhigh", "prob": 10 },
+      { "group": "everyday_hk_mp5_semi_pistol", "prob": 70 },
+      { "group": "everyday_kriss_vector", "prob": 40 },
+      { "group": "everyday_TDI", "prob": 40 },
+      { "group": "everyday_mac_10", "prob": 40 },
+      { "group": "everyday_mac_11", "prob": 20 },
+      { "group": "everyday_sten", "prob": 100 },
+      { "group": "everyday_tec9", "prob": 20 },
+      { "group": "everyday_tommygun", "prob": 70 },
+      { "group": "everyday_uzi", "prob": 100 },
+      { "group": "everyday_mpxZhigh", "prob": 20 }
     ]
   },
   {
@@ -2440,6 +2482,7 @@
       { "item": "cowboy_hat", "prob": 25 },
       { "item": "cowboy_hat_zhigh", "prob": 25 },
       { "item": "cowboy_hat_zhigh1", "prob": 5 },
+      { "item": "helmet_pith", "prob": 5 },
       { "item": "mp3", "prob": 35 },
       { "item": "wolfsuit", "prob": 5 },
       { "item": "dinosuit", "prob": 5 },
@@ -2517,6 +2560,7 @@
       [ "nailHairbandZhigh", 20 ],
       [ "appleHairbandZhigh", 20 ],
       [ "arrowHairbandZhigh", 20 ],
+      [ "paintballgun_singlePistol", 20 ],
       [ "paintballgun_pistol", 20 ],
       [ "paintballgun_revolver", 20 ],
       [ "paintballgun_revolverV2", 20 ],
@@ -3154,6 +3198,7 @@
       [ "paintballG_Sniper", 10 ],
       [ "shotgun_pump_paint", 25 ], 
       [ "shotgun_d_paint", 25 ], 
+      [ "paintballgun_singlePistol", 25 ], 
       [ "paintballgun_pistol", 25 ], 
       [ "paintballgun_revolver", 25 ], 
       [ "paintballgun_revolverV2", 25 ], 
@@ -3307,6 +3352,7 @@
     "items": [
       { "group": "charms_guns", "prob": 80 },
       [ "muzzle_weightZhigh", 20 ],
+      [ "buttstockShellBandZhigh", 20 ],
       [ "carry_handleZhigh", 10 ],
       [ "pistol_gripLaserZhigh", 10 ],
       [ "barrel_heavyZhigh", 30 ],
@@ -3485,6 +3531,8 @@
       [ "grenade_fuelBottle", 15 ],
       [ "grenade_fuelStickyBottle", 15 ],
       [ "powderChargeZhigh", 15 ],
+      [ "bloodNadeZhigh", 15 ],
+      [ "grenade_foamcrete", 15 ],
       [ "canister_goo", 15 ]
     ]
   },
@@ -3949,6 +3997,7 @@
       { "item": "cowboy_hat", "prob": 4 },
       { "item": "cowboy_hat_zhigh", "prob": 4 },
       { "item": "cowboy_hat_zhigh1", "prob": 1 },
+      { "item": "helmet_pith", "prob": 1 },
       { "item": "hat_ballAsseiZhigh", "prob": 4 },
       { "item": "peaked_capZhigh", "prob": 4 },
       { "item": "peaked_capZhigh_black", "prob": 4 },
@@ -4207,6 +4256,15 @@
       { "item": "hellfire_heat", "prob": 60 },
       { "item": "hellfire_ninja", "prob": 10 },
       { "item": "hellfire_mininuke", "prob": 1 }
+    ]
+  },
+  {
+    "id": "writing_utensils",
+    "type": "item_group",
+    "items": [
+      { "item": "permanent_marker", "prob": 8, "charges": [ 0, 500 ] },
+      { "item": "pencil", "prob": 84, "charges": [ 80, 90 ] },
+      { "item": "pen", "prob": 64, "charges": [ 80, 100 ] }
     ]
   }
 ]

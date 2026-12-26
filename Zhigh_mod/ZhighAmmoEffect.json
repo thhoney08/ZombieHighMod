@@ -1,5 +1,10 @@
 [
   {
+    "id": "ACIDBOMBSMALL",
+    "type": "ammo_effect",
+    "aoe": { "field_type": "fd_acid", "radius": 0, "intensity_min": 1, "intensity_max": 1 }
+  },
+  {
     "id": "GLUE_TRAIL",
     "type": "ammo_effect",
     "trail": { "field_type": "fd_glue", "intensity_min": 1, "intensity_max": 3 }
@@ -196,32 +201,38 @@
   {
     "id": "FREEZEAMMO1",
     "type": "ammo_effect",
-    "aoe": { "field_type": "fd_freeze", "intensity_min": 1, "intensity_max": 1, "size": 3 }
+    "aoe": { "field_type": "fd_freeze", "intensity_min": 1, "intensity_max": 1, "size": 3 },
+    "trail": { "field_type": "fd_freeze", "intensity_min": 1, "intensity_max": 1 }
   },
   {
     "id": "FREEZEAMMO2",
     "type": "ammo_effect",
-    "aoe": { "field_type": "fd_freeze", "intensity_min": 2, "intensity_max": 5, "size": 5 }
+    "aoe": { "field_type": "fd_freeze", "intensity_min": 2, "intensity_max": 5, "size": 5 },
+    "trail": { "field_type": "fd_freeze", "intensity_min": 2, "intensity_max": 2 }
   },
   {
     "id": "FREEZEAMMO3",
     "type": "ammo_effect",
-    "aoe": { "field_type": "fd_freeze", "intensity_min": 3, "intensity_max": 7, "radius": 5, "size": 5 }
+    "aoe": { "field_type": "fd_freeze", "intensity_min": 3, "intensity_max": 7, "radius": 5, "size": 5 },
+    "trail": { "field_type": "fd_freeze", "intensity_min": 3, "intensity_max": 3 }
   },
   {
     "id": "COLDAMMO1",
     "type": "ammo_effect",
-    "aoe": { "field_type": "fd_cold_air4", "intensity_min": 1, "intensity_max": 1, "size": 3 }
+    "aoe": { "field_type": "fd_cold_air4", "intensity_min": 1, "intensity_max": 1, "size": 3 },
+    "trail": { "field_type": "fd_cold_air4", "intensity_min": 1, "intensity_max": 1 }
   },
   {
     "id": "COLDAMMO2",
     "type": "ammo_effect",
-    "aoe": { "field_type": "fd_cold_air4", "intensity_min": 2, "intensity_max": 5, "size": 5 }
+    "aoe": { "field_type": "fd_cold_air4", "intensity_min": 2, "intensity_max": 5, "size": 5 },
+    "trail": { "field_type": "fd_cold_air4", "intensity_min": 2, "intensity_max": 2 }
   },
   {
     "id": "COLDAMMO3",
     "type": "ammo_effect",
-    "aoe": { "field_type": "fd_cold_air4", "intensity_min": 3, "intensity_max": 7, "radius": 5, "size": 5 }
+    "aoe": { "field_type": "fd_cold_air4", "intensity_min": 3, "intensity_max": 7, "radius": 5, "size": 5 },
+    "trail": { "field_type": "fd_cold_air4", "intensity_min": 3, "intensity_max": 3 }
   },
   {
     "id": "WEBAMMO",

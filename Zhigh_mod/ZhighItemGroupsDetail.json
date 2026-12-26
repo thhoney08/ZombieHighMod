@@ -141,7 +141,7 @@
   },
   {
     "type": "item_group",
-    "subtype": "collection",
+    "subtype": "distribution",
     "id": "drinksZhigh_items",
     "ammo": 100,
     "magazine": 100,
@@ -215,7 +215,32 @@
       [ "shotcanisterPunchZhigh", 15 ],
       [ "shotcanisterSpearZhigh", 15 ],
       [ "raidingAidZhigh", 15 ],
+      [ "shortRoundZhigh", 15 ],
+      [ "victorianBrassZhigh", 15 ],
       [ "oilSpillZhigh", 15 ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "subtype": "distribution",
+    "id": "wrestlingZhigh_items",
+    "ammo": 100,
+    "magazine": 100,
+    "items": [ 
+      [ "bat", 15 ], 
+      [ "bwirebat", 15 ], 
+      [ "nailbat", 15 ], 
+      [ "trash_can_empty", 15 ], 
+      [ "bat_metal", 15 ], 
+      [ "2x4", 15 ], 
+      [ "stepladder", 15 ], 
+      [ "nailboard", 15 ], 
+      [ "kaliStickZhigh", 15 ], 
+      [ "kendoStick", 15 ], 
+      [ "bokken", 15 ], 
+      [ "cudgel", 15 ], 
+      [ "chain", 15 ], 
+      [ "camp_chair_zhigh", 15 ]
     ]
   },
   {
@@ -293,6 +318,7 @@
       [ "airsoftHelm_zhigh", 15 ],
       [ "doom_vest", 2 ], 
       [ "holster", 4 ], 
+      [ "underbarrelBBgunZhigh", 4 ], 
       [ "XL_holster", 2 ], 
       [ "baldric_holster", 1 ], 
       [ "shoulder_holster", 2 ], 
@@ -342,6 +368,7 @@
       { "group": "ZhighArtifactGroups", "prob": 1 },
       {
         "distribution": [
+          { "item": "paintballgun_singlePistol", "prob": 60 },
           { "item": "paintballgun_pistol", "prob": 60 },
           { "item": "paintballgun_revolver", "prob": 60 },
           { "item": "paintballgun_revolverV2", "prob": 60 },
@@ -628,6 +655,15 @@
       [ "caltropsParalyzePoison_trapZhigh", 10 ],
       [ "baseballBase_trapZhigh", 10 ],
       [ "baseballHome_trapZhigh", 10 ],
+      [ "tripwire_incendiary", 10 ],
+      [ "tripwire_acid", 10 ],
+      [ "tripwire_shock", 10 ],
+      [ "snare_spear", 10 ],
+      [ "mine_incendiary", 10 ],
+      [ "emp_trap", 10 ],
+      [ "sprinkler_trap", 10 ],
+      [ "manhack_hatch", 10 ],
+      [ "tesla_wire", 10 ],
       [ "wall_kit", 10 ]
     ]
   },
@@ -3761,6 +3797,67 @@
     ]
   },
   {
+    "id": "nested_kak762x25Ar15Zhigh",
+    "type": "item_group",
+    "//": "this is a distribution for the gun, reasonable number of backup mags, and some ammo to repack",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      { "item": "kak762x25Ar15Zhigh", "ammo-group": "on_hand_762x25", "charges": [ 0, 35 ] },
+      { "group": "nested_ppsh_mag" },
+      { "group": "nested_ppsh_mag", "prob": 50 },
+      { "group": "on_hand_762x25" }
+    ]
+  },
+  {
+    "id": "everyday_kak762x25Ar15Zhigh",
+    "type": "item_group",
+    "//": "this is a distribution for the gun, reasonable number of backup mags, and some ammo to repack",
+    "subtype": "collection",
+    "entries": [
+      { "item": "kak762x25Ar15Zhigh", "ammo-group": "on_hand_762x25", "charges": [ 0, 35 ] },
+      { "group": "nested_ppsh_mag", "charges-min": 0, "prob": 80, "ammo-group": "on_hand_762x25" },
+      { "group": "nested_ppsh_mag", "charges-min": 0, "ammo-group": "on_hand_762x25", "prob": 50 },
+      { "group": "on_hand_762x25", "prob": 25, "charges": [ 10, 20 ], "count": [ 1, 2 ] }
+    ]
+  },
+  {
+    "id": "everyday_m3_grease_gunZhigh",
+    "type": "item_group",
+    "//": "this is a distribution for the gun, reasonable number of backup mags, and some ammo to repack",
+    "subtype": "collection",
+    "entries": [
+      { "item": "m3_grease_gunZhigh", "ammo-group": "on_hand_45", "charges": [ 0, 20 ] },
+      { "group": "nested_m3_grease_gunZhigh_mag", "charges-min": 0, "prob": 80 },
+      { "group": "nested_m3_grease_gunZhigh_mag", "charges-min": 0, "prob": 50 },
+      { "group": "on_hand_45", "prob": 25, "charges": [ 10, 20 ], "count": [ 1, 2 ] }
+    ]
+  },
+  {
+    "id": "nested_m3_grease_gunZhigh",
+    "type": "item_group",
+    "//": "this is a distribution for the gun, reasonable number of backup mags, and some ammo to repack",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      { "item": "m3_grease_gunZhigh", "ammo-group": "on_hand_45", "charges": [ 0, 20 ] },
+      { "group": "nested_m3_grease_gunZhigh_mag" },
+      { "group": "nested_m3_grease_gunZhigh_mag", "prob": 50 },
+      { "group": "on_hand_45" }
+    ]
+  },
+  {
+    "id": "nested_m3_grease_gunZhigh_mag",
+    "type": "item_group",
+    "subtype": "distribution",
+    "ammo": 100,
+    "entries": [
+      { "item": "grease_gun_magZhigh", "ammo-group": "on_hand_45", "prob": 100 },
+      { "item": "grease_gun_magZhigh", "ammo-group": "on_hand_45", "prob": 5 },
+      { "item": "grease_gun_magZhigh", "ammo-group": "on_hand_45", "prob": 5 }
+    ]
+  },
+  {
     "type": "item_group",
     "subtype": "collection",
     "id": "bandolier_rifle_47",
@@ -4942,6 +5039,7 @@
       },
       [ "BBallglove", 60 ],
       [ "BBallglove_disk", 60 ],
+      [ "paintballgun_singlePistol", 20 ],
       [ "paintballgun_pistol", 20 ],
       [ "paintballgun_revolver", 20 ],
       [ "paintballgun_revolverV2", 20 ],
@@ -5005,6 +5103,7 @@
     "ammo": 100,
     "magazine": 100,
     "items": [
+      { "group": "charged_noiseEmitter", "prob": 20 },
       [ "tool_rocket_candy", 30 ],
       [ "firecracker", 30 ],
       [ "firecracker_pack", 30 ],
@@ -5027,7 +5126,7 @@
       [ "healGrenadeZhigh", 10 ],
       [ "grenade_fuelBottle", 10 ],
       [ "grenade_fuelStickyBottle", 10 ],
-      [ "sling_powderChargeZhigh", 5 ],
+      [ "powderChargeZhigh", 5 ],
       [ "smokebombBigZhigh", 5 ],
       [ "ConcertinaBombZhigh", 5 ],
       [ "improvised_pipebomb", 5 ],
@@ -5230,6 +5329,7 @@
       [ "m_fishspear", 25 ],
       [ "bullwhip_razor", 25 ],
       [ "selfie_stick", 30 ],
+      [ "paintballgun_singlePistol", 20 ],
       [ "paintballgun_pistol", 20 ],
       [ "paintballgun_revolver", 20 ],
       [ "paintballgun_revolverV2", 20 ],

@@ -777,7 +777,6 @@
       "GUN_REPAIR",
       "PICKAXE",
       "HAMMER",
-      "CROWBAR",
       "BOLTCUTTERS",
       "OXYTORCH",
       "WATER_PURIFIER",
@@ -805,6 +804,7 @@
       "MAGIC_8_BALL",
       "RPGDIE",
       "OXYGEN_BOTTLE",
+	  { "type": "weigh_self", "max_weight": "150 kg" },
       {
         "type": "repair_item",
         "item_action_type": "repair_fabric",
@@ -1054,7 +1054,7 @@
     "material": [ "plastic", "wood" ],
     "symbol": "[",
     "color": "light_gray",
-    "covers": [ "feet" ],
+    "covers": [  ],
     "coverage": 10,
     "encumbrance": 1,
     "techniques": [ "WBLOCK_3", "WIDE", "SWEEP" ],
@@ -1103,6 +1103,27 @@
     "material": [ "fur" ],
     "symbol": "[",
     "looks_like": "bowhat",
+    "color": "dark_gray",
+    "covers": [ "head" ],
+    "coverage": 40,
+    "encumbrance": 5,
+    "warmth": 4,
+    "material_thickness": 1,
+    "flags": [ "VARSIZE", "SUPER_FANCY" ]
+  },
+  {
+    "id": "samoHat_Zhigh",
+    "repairs_like": "balclava",
+    "type": "ARMOR",
+    "name": { "str": "samo" },
+    "description": "A black cap with a round top and two flat wings on the back of them.  Traditionally worn by various high rank officers from various parts of Asia.",
+    "weight": "120 g",
+    "volume": "500 ml",
+    "price": "7000 USD",
+    "price_postapoc": "50 USD",
+    "material": [ "fur" ],
+    "symbol": "[",
+    "looks_like": "KingHat_Zhigh",
     "color": "dark_gray",
     "covers": [ "head" ],
     "coverage": 40,
@@ -1403,7 +1424,7 @@
     "covers": [ "torso", "head", "arms", "legs" ],
     "coverage": 100,
     "encumbrance": 99,
-    "warmth": 95,
+    "warmth": 9,
     "bashing": 18,
     "material_thickness": 2,
     "environmental_protection": 1,
@@ -1442,7 +1463,7 @@
     "covers": [ "torso", "head", "arms", "legs" ],
     "coverage": 100,
     "encumbrance": 20,
-    "warmth": 95,
+    "warmth": 9,
     "bashing": 25,
     "material_thickness": 2,
     "environmental_protection": 1,
@@ -1796,6 +1817,14 @@
     "copy-from": "hat_cotton",
     "type": "ARMOR",
     "name": { "str": "santa hat" },
+    "description": "A snug-fitting cotton hat.  Quite warm and perfect for holidays.",
+    "warmth": 30
+  },
+  {
+    "id": "MorozHat",
+    "copy-from": "hat_cotton",
+    "type": "ARMOR",
+    "name": { "str": "ded moroz hat" },
     "description": "A snug-fitting cotton hat.  Quite warm and perfect for holidays.",
     "warmth": 30
   },
@@ -6926,7 +6955,7 @@
     "covers": [ "torso", "head", "arms", "legs" ],
     "coverage": 100,
     "encumbrance": 99,
-    "warmth": 95,
+    "warmth": 9,
     "bashing": 18,
     "material_thickness": 2,
     "environmental_protection": 1,
@@ -6964,7 +6993,7 @@
     "covers": [ "torso", "head", "arms", "legs" ],
     "coverage": 100,
     "encumbrance": 20,
-    "warmth": 95,
+    "warmth": 9,
     "bashing": 25,
     "material_thickness": 2,
     "environmental_protection": 1,
@@ -8182,6 +8211,26 @@
     }
   },
   {
+    "id": "badge_targetZhigh1",
+    "copy-from": "badge_abstract",
+    "type": "ARMOR",
+    "name": { "str": "target hairpin" },
+    "material": [ "plastic" ],
+    "weight": "10 g",
+    "price_postapoc": "10 cent",
+    "description": "It's hard to hit the moving target.",
+    "relic_data": {
+      "passive_effects": [
+        {
+          "conditions": [ "WORN" ],
+          "values": [
+            { "value": "RANGED_RECOIL", "multiply": -0.5 }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "id": "hat_cottonZhigh3",
     "copy-from": "beret",
     "type": "ARMOR",
@@ -8739,5 +8788,18 @@
     "name": { "str": "nomex golf cap" },
     "material": [ "nomex" ],
     "looks_like": "hat_golf"
+  },
+  {
+    "id": "kevlarZhigh",
+    "copy-from": "kevlar",
+    "type": "ARMOR",
+    "name": { "str": "enhanced kevlar vest" },
+    "material_thickness": 8,
+    "encumbrance": 5,
+    "coverage": 95,
+    "resistance": { "bullet": 50 },
+    "looks_like": "kevlar",
+    "flags": [ "STURDY", "SKINTIGHT", "ALLOWS_WINGS" ],
+    "storage": "500 ml"
   }
 ]

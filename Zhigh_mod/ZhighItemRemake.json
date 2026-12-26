@@ -200,8 +200,8 @@
     "name": { "str": "pen" },
     "weight": "40 g",
     "volume": "20 ml",
-    "initial_charges": 50,
-    "max_charges": 50,
+    "initial_charges": 100,
+    "max_charges": 100,
     "charges_per_use": 1,
     "use_action": { "type": "inscribe", "verb": "Write", "gerund": "Written", "on_terrain": true, "material_restricted": false },
     "flags": [ "WRITE_MESSAGE", "BELT_CLIP" ]
@@ -1256,6 +1256,57 @@
     "name": { "str": "noise grenade (on)", "str_pl": "noise grenades (on)" },
     "weight": "236 g",
     "volume": "250 ml",
+    "use_action": [
+      "NOISE_EMITTER_ON",
+      {
+        "type": "passivenoise",
+        "noise": 130,
+        "noise_chance": 100,
+        "held_message": "The noise grenade crackle.",
+        "noise_message": "the crackling of noise grenades.",
+        "noise_variant": "noise_emitter"
+      }
+    ],
+    "flags": [ "GRENADE", "RADIO_MODABLE", "RADIO_INVOKE_PROC", "TRADER_AVOID" ]
+  },
+  {
+    "id": "noise_emitter2",
+    "copy-from": "noise_emitter",
+    "type": "TOOL",
+    "category": "tools",
+    "name": { "str": "noise grenade (off)", "str_pl": "noise grenades (off)" },
+    "weight": "236 g",
+    "volume": "250 ml",
+    "use_action": {
+      "type": "transform",
+      "msg": "You turn the noise grenade on.",
+      "target": "noise_emitter2_on",
+      "transform_charges": 1,
+      "active": true,
+      "need_charges": 1,
+      "need_charges_msg": "The noise grenade's batteries are dead."
+    },
+    "flags": [ "ACT_ON_RANGED_HIT", "GRENADE", "RADIO_MODABLE", "RADIO_INVOKE_PROC" ]
+  },
+  {
+    "id": "noise_emitter2_on",
+    "copy-from": "noise_emitter_on",
+    "type": "TOOL",
+    "name": { "str": "noise grenade (on)", "str_pl": "noise grenades (on)" },
+    "weight": "236 g",
+    "volume": "250 ml",
+    "use_action": [
+      { "menu_text": "Turn off", "type": "transform", "msg": "You turn the noise grenade off.", "target": "noise_emitter2" },
+      {
+        "type": "passivenoise",
+        "noise": 130,
+        "noise_chance": 100,
+        "held_message": "The noise grenade crackle.",
+        "noise_message": "the crackling of noise grenades.",
+        "noise_variant": "chainsaw"
+      }
+    ],
+	"revert_to": "noise_emitter2",
     "flags": [ "GRENADE", "RADIO_MODABLE", "RADIO_INVOKE_PROC", "TRADER_AVOID" ]
   },
   {
@@ -1310,7 +1361,9 @@
     "id": "muzzle_brake_mod",
     "copy-from": "muzzle_brake_mod",
     "type": "GUNMOD",
-    "name": { "str": "modified muzzle brake" }
+    "name": { "str": "modified muzzle brake" },
+    "dispersion_modifier": 25,
+    "handling_modifier": 22
   },
   {
     "id": "crafted_suppressor",
@@ -2118,6 +2171,27 @@
     "capacity": 1000
   },
   {
+    "id": "belt3006",
+    "copy-from": "belt3006",
+    "type": "MAGAZINE",
+    "name": { "str": ".30-06 Springfield ammo belt" },
+    "capacity": 1000
+  },
+  {
+    "id": "belt762R",
+    "copy-from": "belt762R",
+    "type": "MAGAZINE",
+    "name": { "str": "7.62x54mmR ammo belt" },
+    "capacity": 1000
+  },
+  {
+    "id": "belt25mm",
+    "copy-from": "belt25mm",
+    "type": "MAGAZINE",
+    "name": { "str": "25x137mm ammo belt" },
+    "capacity": 300
+  },
+  {
     "id": "shotbelt_20",
     "copy-from": "shotbelt_20",
     "type": "MAGAZINE",
@@ -2161,7 +2235,7 @@
     "magazines": [ [ "BB", [ "BbClip_50" ] ] ],
     "clip_size": 250,
     "reload": 500,
-    "modes": [ [ "DEFAULT", "single", 1 ], [ "BURST", "burst", 2 ] ]
+    "modes": [ [ "DEFAULT", "single", 1 ], [ "BURST", "burst", 5 ] ]
   },
   {
     "id": "paintballgun",
@@ -2628,7 +2702,17 @@
     "cutting": 45,
     "to_hit": 2,
     "revert_to": "cordless_drill",
-    "use_action": { "menu_text": "Turn off", "type": "transform", "msg": "You turn the drill off.", "target": "cordless_drill" },
+    "use_action": [
+      { "menu_text": "Turn off", "type": "transform", "msg": "You turn the drill off.", "target": "cordless_drill" },
+      {
+        "type": "passivenoise",
+        "noise": 110,
+        "noise_chance": 10,
+        "held_message": "The combat drill growls.",
+        "noise_message": "a drill growling.",
+        "noise_variant": "chainsaw"
+      }
+    ],
     "ammo": "battery",
     "magazines": [
       [
@@ -3053,6 +3137,7 @@
     "range": 8,
     "dispersion": 150,
     "clip_size": 2,
+    "sight_dispersion": 2,
     "ammo": [ "shotcanister", "paintball", "pebble" ],
     "flags": [ "RELOAD_ONE", "NON_FOULING", "NEEDS_NO_LUBE" ],
     "reload": 300
@@ -3190,6 +3275,7 @@
     "copy-from": "cig",
     "name": { "str": "cigarette" },
     "extend": { "flags": [ "PERSONAL" ] },
+    "material": [ "dry_plant" ],
     "armor_data": { "covers": [  ] }
   },
   {
@@ -3199,6 +3285,7 @@
     "copy-from": "cig_lit",
     "name": { "str": "cigarette" },
     "extend": { "flags": [ "PERSONAL" ] },
+    "material": [ "dry_plant" ],
     "armor_data": { "covers": [  ] }
   },
   {
@@ -3208,6 +3295,7 @@
     "copy-from": "cig_butt",
     "name": { "str": "cigarette butt" },
     "extend": { "flags": [ "PERSONAL" ] },
+    "material": [ "dry_plant" ],
     "armor_data": { "covers": [  ] }
   },
   {
@@ -3217,6 +3305,7 @@
     "copy-from": "cigar",
     "name": { "str": "cigar" },
     "extend": { "flags": [ "PERSONAL" ] },
+    "material": [ "dry_plant" ],
     "armor_data": { "covers": [  ] }
   },
   {
@@ -3226,6 +3315,7 @@
     "copy-from": "cigar_lit",
     "name": { "str": "cigar" },
     "extend": { "flags": [ "PERSONAL" ] },
+    "material": [ "dry_plant" ],
     "armor_data": { "covers": [  ] }
   },
   {
@@ -3235,6 +3325,7 @@
     "copy-from": "cigar_butt",
     "name": { "str": "cigar butt" },
     "extend": { "flags": [ "PERSONAL" ] },
+    "material": [ "dry_plant" ],
     "armor_data": { "covers": [  ] }
   },
   {
@@ -4224,5 +4315,43 @@
     "copy-from": "grip_hook",
     "name": { "str": "grip hook" },
     "flags": [ "DURABLE_MELEE", "BELT_CLIP", "STAB", "UNARMED_WEAPON" ]
+  },
+  {
+	"id": "hellfire_launcher",
+    "type": "GUN",
+    "copy-from": "hellfire_launcher",
+    "name": { "str_sp": "Hellfire missile rack" },
+    "flags": [ "MOUNTED_GUN", "NEVER_JAMS", "RELOAD_ONE", "PYROMANIAC_WEAPON" ]
+  },
+  {
+	"id": "kriss_vector_9mm",
+    "type": "GUN",
+    "copy-from": "kriss_vector_9mm",
+    "name": { "str": "Kriss Vector 9mm" },
+    "default_mods": [ "krissStockZhigh" ],
+    "built_in_mods": [  ]
+  },
+  {
+	"id": "kriss_vector",
+    "type": "GUN",
+    "copy-from": "kriss_vector",
+    "name": { "str": "KRISS Vector .40 S&W" },
+    "default_mods": [ "krissStockZhigh" ],
+    "built_in_mods": [  ]
+  },
+  {
+	"id": "TDI",
+    "type": "GUN",
+    "copy-from": "TDI",
+    "name": { "str": "TDI Vector" },
+    "default_mods": [ "krissStockZhigh" ],
+    "built_in_mods": [  ]
+  },
+  {
+	"id": "clown_suit",
+    "type": "ARMOR",
+    "copy-from": "clown_suit",
+    "name": { "str": "clown suit" },
+	"storage": "4500 ml"
   }
 ]

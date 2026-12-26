@@ -1920,5 +1920,33 @@
     "flags": [ "EATEN_COLD" ],
     "fun": 10,
     "vitamins": [ [ "junk_allergen", 5 ] ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "drink_martini_007",
+    "category": "drugs",
+    "name": "vodka martini",
+    "weight": "49600 mg",
+    "color": "white",
+    "addiction_type": "alcohol",
+    "use_action": "ALCOHOL",
+    "stim": -11,
+    "container": "bottle_glass",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_alcohol",
+    "symbol": "~",
+    "quench": 5,
+    "addiction_potential": 4,
+    "calories": 104,
+    "description": "This is a popular cocktail made with vodka and dry vermouth.  Shaken, not stirred.  Although you look like you don't give a damn.",
+    "price": "850 cent",
+    "price_postapoc": "250 cent",
+    "material": [ "alcohol", "water" ],
+    "primary_material": "alcohol",
+    "volume": "500 ml",
+    "charges": 5,
+    "phase": "liquid",
+    "flags": [ "UNSAFE_CONSUME", "EATEN_COLD" ],
+    "fun": 20
   }
 ]
