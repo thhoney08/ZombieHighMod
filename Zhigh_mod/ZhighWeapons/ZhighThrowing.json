@@ -72,7 +72,7 @@
 	"looks_like": "grenade_emp",
 	"name": "zapper grenade",
 	"description": "Zapper grenade is an improvised grenade which, when pin is pulled, emits a cloud of electricity which can shock your enemies; but be careful, it will also shock you if you are nearby.",
-	"countdown_action": { "menu_text": "Pull pin", "type": "transform", "target": "zap_grenade_act" }
+	"countdown_action": { "menu_text": "Pull pin", "type": "transform", "active": true, "target": "zap_grenade_act" }
   },
   {
 	"id": "zap_grenade_act",
@@ -92,7 +92,7 @@
 	"looks_like": "grenade_emp",
 	"name": "radioactive grenade",
 	"description": "Radioactive grenade is an improvised grenade which, when pin is pulled, emits a cloud of radiation which can damage your enemies; but be careful, it will also affect you if you are nearby.",
-	"countdown_action": { "menu_text": "Pull pin", "type": "transform", "target": "rad_grenade_act" }
+	"countdown_action": { "menu_text": "Pull pin", "type": "transform", "active": true, "target": "rad_grenade_act" }
   },
   {
 	"id": "rad_grenade_act",
@@ -130,7 +130,7 @@
 	"looks_like": "grenade_emp",
 	"name": "cryo grenade",
 	"description": "Cryo grenade is an improvised grenade which, when pin is pulled, emits a cloud of liquid nitrogen which can damage your enemies; but be careful, it will also affect you if you are nearby.",
-	"countdown_action": { "menu_text": "Pull pin", "type": "transform", "target": "cryo_grenade_act" }
+	"countdown_action": { "menu_text": "Pull pin", "type": "transform", "active": true, "target": "cryo_grenade_act" }
   },
   {
 	"id": "cryo_grenade_act",
@@ -1166,7 +1166,7 @@
     "price": "18 USD",
     "price_postapoc": "0 cent",
     "weight": "569 g",
-    "countdown_action": { "type": "transform", "target": "feralStudentNadeZhigh_act" }
+    "countdown_action": { "type": "transform", "active": true, "target": "feralStudentNadeZhigh_act" }
   },
   {
     "id": "feralStudentNadeZhigh_act",
@@ -1188,7 +1188,7 @@
     "price": "18 USD",
     "price_postapoc": "0 cent",
     "weight": "569 g",
-    "countdown_action": { "type": "transform", "target": "corrosiveGasNadeZhigh_act" }
+    "countdown_action": { "type": "transform", "active": true, "target": "corrosiveGasNadeZhigh_act" }
   },
   {
     "id": "corrosiveGasNadeZhigh_act",
@@ -1512,7 +1512,7 @@
     "weight": "13813 g",
     "volume": "20000 ml",
 	"countdown_interval": 10,
-    "countdown_action": { "type": "transform", "target": "smokebombBigZhigh_act" }
+    "countdown_action": { "type": "transform", "active": true, "target": "smokebombBigZhigh_act" }
   },
   {
     "id": "smokebombBigZhigh_act",
@@ -1538,7 +1538,7 @@
     "weight": "13813 g",
     "volume": "20000 ml",
 	"countdown_interval": 10,
-    "countdown_action": { "type": "transform", "target": "shockbombBigZhigh_act" }
+    "countdown_action": { "type": "transform", "active": true, "target": "shockbombBigZhigh_act" }
   },
   {
     "id": "shockbombBigZhigh_act",
@@ -1913,7 +1913,7 @@
     "price": "18 USD",
     "price_postapoc": "0 cent",
     "weight": "569 g",
-    "countdown_action": { "type": "transform", "target": "triffGasBomb_zhigh_act" }
+    "countdown_action": { "type": "transform", "active": true, "target": "triffGasBomb_zhigh_act" }
   },
   {
     "id": "triffGasBomb_zhigh_act",
@@ -2167,9 +2167,13 @@
       "sound_msg": "Tick.",
       "no_deactivate_msg": "You've already lit the fuse - get rid of it immediately!",
       "explosion": {
-		"damage": 1,
-		"fragment_effect": [ { "effect": "boomered", "odds": 1, "min_turns": 20, "max_turns": 80 } ],
-		"fragment": { "impact": { "damage_type": "bullet", "amount": 1, "armor_multiplier": 18 }, "range": 5 }
+	  "damage": 1,
+	  "fragment_effect":
+	  [
+		{ "effect": "blind", "odds": 1, "min_turns": 10, "max_turns": 30 },
+		{ "effect": "antiinvisibility", "odds": 1, "min_turns": 10, "max_turns": 30 }
+	  ],
+	  "fragment": { "impact": { "damage_type": "bullet", "amount": 1, "armor_multiplier": 18 }, "range": 5 }
 	  }
     },
     "flags": [ "BOMB", "TRADER_AVOID" ]
@@ -2333,6 +2337,296 @@
       "explosion": { "damage": 150, "radius": 1 }
     },
     "flags": [ "BOMB", "TRADER_AVOID", "NO_REPAIR" ]
+  },
+  {
+    "id": "bloodNadeZhigh",
+    "looks_like": "flashbang",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "sanguine grenade", "str_pl": "sanguine grenades" },
+    "description": "This homemade explosive device is crafted from toy parts and filled with a cluster of scraps.  Upon detonation, it bursts, temporarily bleeds targets.",
+    "weight": "250 g",
+    "volume": "250 ml",
+    "price": "1 USD",
+    "price_postapoc": "1 USD",
+    "to_hit": 2,
+    "bashing": 6,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "green",
+    "use_action": {
+      "target": "bloodNadeZhigh_act",
+      "msg": "You active the sanguine grenade on.  Throw it!",
+      "target_charges": 5,
+      "active": true,
+      "menu_text": "Activate sanguine grenade",
+      "type": "transform"
+    },
+    "flags": [ "RADIO_MODABLE", "RADIO_INVOKE_PROC", "BOMB", "GRENADE" ]
+  },
+  {
+    "id": "bloodNadeZhigh_act",
+    "looks_like": "flashbang_act",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "active sanguine grenade", "str_pl": "active sanguine grenades" },
+    "description": "This homemade explosive device is crafted from toy parts and filled with a cluster of scraps.  Throw it quickly before it blows up.",
+    "weight": "250 g",
+    "volume": "250 ml",
+    "price": "0 cent",
+    "price_postapoc": "0 cent",
+    "to_hit": 2,
+    "bashing": 8,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "green",
+    "initial_charges": 2,
+    "max_charges": 2,
+    "turns_per_charge": 1,
+    "use_action": {
+      "type": "explosion",
+      "fields_type": "fd_blood",
+      "fields_radius": 5,
+      "fields_min_intensity": 5,
+      "fields_max_intensity": 5,
+      "sound_volume": "64 dB",
+      "sound_msg": "Tick.",
+      "no_deactivate_msg": "You've already lit the fuse - get rid of it immediately!",
+      "explosion": {
+		"damage": 1,
+		"fragment_effect": [ { "effect": "bleed", "odds": 1, "min_turns": 290, "max_turns": 950 } ],
+		"fragment": { "impact": { "damage_type": "bullet", "amount": 1, "armor_multiplier": 99 }, "range": 5 }
+	  }
+    },
+    "flags": [ "BOMB", "TRADER_AVOID" ]
+  },
+  {
+    "id": "grenade_foamcrete",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "improvised foamcrete canister" },
+    "description": "This is a hand made foamcrete canister.  Use this item to pull the pin and light the fuse.  You will then have five turns before it explodes into an area of foamcrete; throwing it would be a fueld idea.",
+    "weight": "250 g",
+    "volume": "250 ml",
+    "price": "1 USD",
+    "price_postapoc": "1 USD",
+    "to_hit": -2,
+    "bashing": 1,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "green",
+    "use_action": {
+      "target": "grenade_foamcrete_act",
+      "msg": "You pull the pin on the grenade.",
+      "target_charges": 5,
+      "active": true,
+      "menu_text": "Pull pin",
+      "type": "transform"
+    },
+    "flags": [ "RADIO_MODABLE", "RADIO_INVOKE_PROC", "BOMB", "GRENADE" ]
+  },
+  {
+    "id": "grenade_foamcrete_act",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "active improvised foamcrete canister" },
+    "description": "This is an active improvised foamcrete canister, likely to burst into a wall of foamcrete any second now.  Better throw it!",
+    "weight": "250 g",
+    "volume": "250 ml",
+    "price": "0 cent",
+    "price_postapoc": "0 cent",
+    "to_hit": -2,
+    "bashing": 1,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "green",
+    "initial_charges": 5,
+    "max_charges": 5,
+    "turns_per_charge": 1,
+    "use_action": {
+      "type": "explosion",
+      "fields_type": "fd_foamcrete",
+      "fields_radius": 2,
+      "fields_min_intensity": 3,
+      "fields_max_intensity": 3,
+      "sound_volume": "14 dB",
+      "sound_msg": "Tick.",
+      "no_deactivate_msg": "You've already pulled the %s's pin; try throwing it instead.",
+      "explosion": { "damage": 1 }
+    },
+    "flags": [ "BOMB", "TRADER_AVOID" ]
+  },
+  {
+    "id": "micronukeZhigh",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "micronuke" },
+    "//": "This is based on the Davy Crockett nuclear artillery shell, all other man-portable nuclear weapons have far too high a yield.",
+    "description": "This is a smaller brother of mininuke, a portable nuclear bomb.  Use it to activate the timer.  This one can blow a couple of zombies, perfectly, however.  The perfect 'F you' to your enemies.",
+    "weight": "397 g",
+    "volume": "250 ml",
+    "price": "1800 USD",
+    "price_postapoc": "100 USD",
+    "to_hit": -2,
+    "bashing": 8,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "light_green",
+    "use_action": { "target": "micronukeZhigh_act", "active": true, "set_timer": true, "menu_text": "Arm micronuke", "type": "transform" },
+    "flags": [
+      "LEAK_DAM",
+      "RADIOACTIVE",
+      "RADIO_MODABLE",
+      "RADIO_INVOKE_PROC",
+      "BOMB",
+      "GRENADE",
+      "ALLOWS_REMOTE_USE"
+    ]
+  },
+  {
+    "id": "micronukeZhigh_act",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "micronuke (armed)", "str_pl": "micronukes (armed)" },
+    "description": "This micro nuclear bomb has a light blinking on the side, showing that it will soon explode.  You should probably get far, far away from it.",
+    "weight": "397 g",
+    "volume": "250 ml",
+    "price": "0 cent",
+    "price_postapoc": "0 cent",
+    "to_hit": -2,
+    "bashing": 8,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "light_green",
+    "turns_per_charge": 1,
+    "max_charges": 20,
+    "use_action": {
+      "type": "explosion",
+      "fields_type": "fd_nuke_gas",
+      "fields_radius": 24,
+      "fields_min_intensity": 3,
+      "fields_max_intensity": 3,
+      "sound_volume": "26 dB",
+      "sound_msg": "Tick.",
+      "no_deactivate_msg": "You've already set the %s's timer, you might want to get away from it.",
+      "explosion": {
+        "damage": 300,
+        "radius": 3,
+        "fragment": { "impact": { "damage_type": "heat", "amount": 3000, "armor_multiplier": 2 }, "range": 8 }
+      }
+    },
+    "flags": [ "LEAK_DAM", "RADIOACTIVE", "TRADER_AVOID", "CLOSES_PORTAL", "ALLOWS_REMOTE_USE" ]
+  },
+  {
+    "id": "sapper1Zhigh",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "electro sapper" },
+    "description": "Place on enemy buildings to disable and slowly drain away its health.  Placing a sapper does not remove your disguise.",
+    "weight": "400 g",
+    "volume": "250 ml",
+    "price": "60 USD",
+    "//": "Something this useful doesn't come cheap after the apocalypse",
+    "price_postapoc": "40 USD",
+    "to_hit": -1,
+    "bashing": 5,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "looks_like": "EMPbomb",
+    "color": "cyan",
+    "use_action": {
+      "target": "sapper1Zhigh_act",
+      "msg": "You pull the pin on the electro sapper.",
+      "target_charges": 3,
+      "active": true,
+      "menu_text": "Pull pin",
+      "type": "transform"
+    },
+    "flags": [ "RADIO_MODABLE", "RADIO_INVOKE_PROC", "BOMB", "GRENADE" ]
+  },
+  {
+    "id": "sapper1Zhigh_act",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "active electro sapper" },
+    "description": "This electro sapper is active, and will shortly detonate, creating a small EMP field that damages robots and drains bionic energy.  You may not want to be holding it much longer.",
+    "weight": "400 g",
+    "volume": "250 ml",
+    "price": "0 cent",
+    "price_postapoc": "0 cent",
+    "to_hit": -1,
+    "bashing": 5,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "cyan",
+    "initial_charges": 3,
+    "max_charges": 3,
+    "turns_per_charge": 1,
+    "use_action": {
+      "type": "explosion",
+      "draw_explosion_radius": 1,
+      "draw_explosion_color": "light_blue",
+      "emp_blast_radius": 1,
+      "sound_volume": "20 dB",
+      "sound_msg": "Tick.",
+      "no_deactivate_msg": "You've already pulled the %s's pin, try throwing it instead."
+    },
+    "flags": [ "TRADER_AVOID" ]
+  },
+  {
+    "id": "sapper2Zhigh",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "red-tape recorder" },
+    "description": "Place on enemy buildings to reverse their sides.  Placing a sapper does not remove your disguise.",
+    "weight": "400 g",
+    "volume": "250 ml",
+    "price": "60 USD",
+    "//": "Something this useful doesn't come cheap after the apocalypse",
+    "price_postapoc": "50 USD",
+    "to_hit": -1,
+    "bashing": 5,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "yellow",
+    "use_action": {
+      "target": "sapper2Zhigh_act",
+      "msg": "You pull the pin on the red-tape recorder.",
+      "target_charges": 3,
+      "active": true,
+      "menu_text": "Pull pin",
+      "type": "transform"
+    },
+    "flags": [ "RADIO_MODABLE", "RADIO_INVOKE_PROC", "BOMB", "GRENADE" ]
+  },
+  {
+    "id": "sapper2Zhigh_act",
+    "type": "TOOL",
+    "category": "weapons",
+    "name": { "str": "active red-tape recorder" },
+    "description": "This red-tape recorder is active, and will soon detonate, releasing a control wave that temporarily converts robots to your side.",
+    "weight": "400 g",
+    "volume": "250 ml",
+    "price": "0 cent",
+    "price_postapoc": "0 cent",
+    "to_hit": -1,
+    "bashing": 5,
+    "material": [ "steel", "plastic" ],
+    "symbol": "*",
+    "color": "yellow",
+    "initial_charges": 3,
+    "max_charges": 3,
+    "turns_per_charge": 1,
+    "use_action": {
+      "type": "explosion",
+      "draw_explosion_radius": 1,
+      "draw_explosion_color": "cyan",
+      "scrambler_blast_radius": 1,
+      "sound_volume": "20 dB",
+      "sound_msg": "Tick.",
+      "no_deactivate_msg": "You've already pulled the %s's pin; try throwing it instead."
+    },
+    "flags": [ "TRADER_AVOID" ]
   },
   {
     "type": "AMMO",
@@ -2737,5 +3031,104 @@
     "name": { "str": "shootable powder charge" },
     "description": "A powder charge modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
     "drop": "powderChargeZhigh_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_heal_grenade",
+    "copy-from": "sling_grenade",
+    "looks_like": "heal_grenade",
+    "name": { "str": "shootable heal gas grenade" },
+    "description": "A heal gas grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "heal_grenade_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_smokebomb_makeshift",
+    "copy-from": "sling_grenade",
+    "looks_like": "smokebomb_makeshift",
+    "name": { "str": "shootable makeshift smoke bomb" },
+    "description": "A makeshift smoke bomb modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "smokebomb_makeshift_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_grenadeImpactZhigh",
+    "copy-from": "sling_grenade",
+    "looks_like": "grenadeImpactZhighOff",
+    "name": { "str": "shootable impact greande" },
+    "description": "An impact grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "grenadeImpactZhigh"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_ZhighHolyGrenade",
+    "copy-from": "sling_grenade",
+    "looks_like": "ZhighHolyGrenade",
+    "name": { "str": "shootable Holy Hand Grenade of Antioch" },
+    "description": "A Holy Hand Grenade of Antioch modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "ZhighHolyGrenade_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_dynamite_bundle",
+    "copy-from": "sling_grenade",
+    "looks_like": "dynamite_bundle",
+    "name": { "str": "shootable dynamite" },
+    "description": "A dynamite bundle modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "dynamite_bundle_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_grenade40mm",
+    "copy-from": "sling_grenade",
+    "looks_like": "grenade40mm",
+    "name": { "str": "shootable modified 40mm grenade" },
+    "description": "A modified 40mm grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "grenade40mm_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_bloodNadeZhigh",
+    "copy-from": "sling_grenade",
+    "looks_like": "bloodNadeZhigh",
+    "name": { "str": "shootable sanguine grenade" },
+    "description": "A sanguine grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "bloodNadeZhigh_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_grenade_foamcrete",
+    "copy-from": "sling_grenade",
+    "looks_like": "grenade_foamcrete",
+    "name": { "str": "shootable improvised foamcrete canister" },
+    "description": "An improvised foamcrete canister modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "grenade_foamcrete_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_micronukeZhigh",
+    "copy-from": "sling_grenade",
+    "looks_like": "micronukeZhigh",
+    "name": { "str": "shootable micronuke" },
+    "description": "A micronuke modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "micronukeZhigh_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_sapper1Zhigh",
+    "copy-from": "sling_grenade",
+    "looks_like": "sapper1Zhigh",
+    "name": { "str": "shootable electro sapper" },
+    "description": "An electro sapper modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "sapper1Zhigh_act"
+  },
+  {
+    "type": "AMMO",
+    "id": "sling_sapper2Zhigh",
+    "copy-from": "sling_grenade",
+    "looks_like": "sapper2Zhigh",
+    "name": { "str": "shootable red-tape recorder" },
+    "description": "A red-tape recorder modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range.",
+    "drop": "sapper2Zhigh_act"
   }
 ]

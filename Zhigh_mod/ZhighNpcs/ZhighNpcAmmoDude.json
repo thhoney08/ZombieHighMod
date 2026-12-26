@@ -6,7 +6,8 @@
     "class": "NC_AMMODUDE",
     "attitude": 0,
     "mission": 3,
-    "chat": "TALK_AMMODUDE"
+    "chat": "TALK_AMMODUDE",
+    "faction": "specOpsDudesZhigh"
   },
   {
     "type": "item_group",
@@ -45,7 +46,7 @@
     "bonus_int": { "rng": [ 1, 2 ] },
     "bonus_per": { "rng": [ -1, 1 ] },
     "bonus_dex": { "rng": [ 1, 2 ] },
-    "weapon_override": "NC_AMMODUDE_weapon",
+    "weapon_override": "shotcanisterZhigh_items",
     "carry_override": "NC_AMMODUDE_misc",
     "worn_override": "NC_AmmoDude_worn",
     "skills": [
@@ -69,10 +70,12 @@
     "subtype": "collection",
     "id": "NC_AMMODUDE_misc",
     "items": [
-      { "item": "bearing" },
-      { "item": "bearing" },
+      { "item": "shotcanister_bearing" },
+      { "item": "shotcanister_bearing" },
       { "group": "ZhighNpc_misc" },
-      { "item": "bearing", "count-min": 20, "count-max": 50, "prob": 100 }
+      { "group": "ZhighNadeGroups" },
+      { "group": "ZhighNadeGroups" },
+      { "group": "ZhighNadeGroups" }
     ]
   },
   {

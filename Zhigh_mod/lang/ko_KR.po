@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zhigh_Mod\n"
-"POT-Creation-Date: 2026-11-08 11:12-0600\n"
+"POT-Creation-Date: 2026-12-26 14:05+0900\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -735,6 +735,16 @@ msgid "A high, black cap with a round top and two flat parts on the back of them
 msgstr "높고 둥그런 검은색 모자로 뒷부분에 납작한 것이 두 개 달려 있습니다.  전통적으로 아시아계의 왕들이 쓰곤 했습니다."
 
 #: .\ZhighArmor.json
+msgid "samo"
+msgid_plural "samos"
+msgstr[0] "사모"
+
+#. ~ Description for {'str': 'samo'}
+#: .\ZhighArmor.json
+msgid "A black cap with a round top and two flat wings on the back of them.  Traditionally worn by various high rank officers from various parts of Asia."
+msgstr "윗부분이 둥글고 뒤쪽에 두 개의 납작한 날개가 달린 검은색 모자로, 전통적으로 아시아 각지의 다양한 고위 장교들이 착용해 온 모자입니다."
+
+#: .\ZhighArmor.json
 msgid "huklip"
 msgid_plural "huklips"
 msgstr[0] "흑립"
@@ -1140,9 +1150,15 @@ msgid_plural "santa hats"
 msgstr[0] "산타 모자"
 
 #. ~ Description for {'str': 'santa hat'}
+#. ~ Description for {'str': 'ded moroz hat'}
 #: .\ZhighArmor.json
 msgid "A snug-fitting cotton hat.  Quite warm and perfect for holidays."
 msgstr "면으로 짠 모자.  꽤 따뜻하며 성탄절과 잘 어울립니다."
+
+#: .\ZhighArmor.json
+msgid "ded moroz hat"
+msgid_plural "ded moroz hats"
+msgstr[0] "데드 모로즈 모자"
 
 #: .\ZhighArmor.json
 msgid "arm pouch"
@@ -1272,11 +1288,15 @@ msgstr[0] "원자력 광 증폭 고글 (켜짐)"
 #. ~ Use action menu_text for {'str': 'aimframe (aiming Mode)', 'str_pl':
 #. 'aimframes (aiming Mode)'}.
 #. ~ Use action menu_text for {'str': 'fan (on)', 'str_pl': 'fans (on)'}.
+#. ~ Use action menu_text for {'str': 'noise grenade (on)', 'str_pl': 'noise
+#. grenades (on)'}.
 #. ~ Use action menu_text for {'str': 'cordless drill (on)'}.
 #. ~ Use action menu_text for {'str': 'gps pinpointer (on)'}.
 #. ~ Use action menu_text for {'str': 'military gps pinpointer (on)'}.
 #. ~ Use action menu_text for {'str': 'crank flashlight (on)', 'str_pl':
 #. 'crank flashlights (on)'}.
+#. ~ Use action menu_text for {'str': 'limelight (on)', 'str_pl': 'limelight
+#. (on)'}.
 #. ~ Use action menu_text for {'str': 'pair of shock knuckles (on)', 'str_pl':
 #. 'pairs of shock knuckles (on)'}.
 #. ~ Use action menu_text for {'str': 'light baton (on)'}.
@@ -2136,7 +2156,8 @@ msgid "A stick with a paper lantern on it.  Fragile but fancy."
 msgstr "종이 랜턴이 달린 나무 막대.  화려하지만 부서지기 쉽다."
 
 #. ~ Use action msg for {'str': 'paper lantern'}.
-#: .\ZhighArmor.json
+#. ~ Use action msg for {'str': 'limelight (on)', 'str_pl': 'limelight (on)'}.
+#: .\ZhighArmor.json .\ZhighItems.json
 msgid "The lantern is extinguished."
 msgstr "랜턴이 꺼졌다."
 
@@ -5031,6 +5052,11 @@ msgid "nomex golf cap"
 msgid_plural "nomex golf caps"
 msgstr[0] "노멕스 골프 모자"
 
+#: .\ZhighArmor.json
+msgid "enhanced kevlar vest"
+msgid_plural "enhanced kevlar vests"
+msgstr[0] "강화 케블라 조끼"
+
 #: .\ZhighBionics.json
 msgid "bionic knuckle"
 msgid_plural "bionic knuckles"
@@ -5208,7 +5234,7 @@ msgstr[0] "레이저 조명 의안"
 msgid "this a pseudo item"
 msgstr "더미 아이템. 이걸 보고 있다는건 뭔가 잘못됐다는 뜻입니다"
 
-#: .\ZhighBionics.json .\ZhighWeapons\ZhighGunmods.json .\ZhighWeapons\ZhighRanged.json
+#: .\ZhighBionics.json .\ZhighWeapons\ZhighAkim.json .\ZhighWeapons\ZhighGunmods.json .\ZhighWeapons\ZhighRanged.json
 msgid "3 rd."
 msgstr "3발 점사."
 
@@ -6031,6 +6057,7 @@ msgstr "맹인의 천리안"
 #. ~ Description for pulling II
 #. ~ Description for pushing
 #. ~ Description for .
+#. ~ Description for {'str': 'radio shout'}
 #. ~ Description for heal gas grenade
 #. ~ Description for armed heal gas grenade
 #. ~ Description for {'str': 'Flare trap Trigger'}
@@ -7503,6 +7530,16 @@ msgstr ""
 "가능한 모든 탄산음료가 하나로 합쳐진 혼란스러운 혼합물에 방사능이 추가되었습니다.  그 결과 어린 시절과 잘못된 결정의 맛이 나는 매우 달콤하고 색이 변하는 엉망진창이 탄생했습니다.  아이들은 잔인해, 잭... 그리고 이제 당신은 당신"
 "의 내면에 있는 아이와 매우 가깝죠!"
 
+#: .\ZhighFoods.json
+msgid "vodka martini"
+msgid_plural "vodka martinis"
+msgstr[0] "보드카 마티니"
+
+#. ~ Description for vodka martini
+#: .\ZhighFoods.json
+msgid "This is a popular cocktail made with vodka and dry vermouth.  Shaken, not stirred.  Although you look like you don't give a damn."
+msgstr "이 칵테일은 보드카와 드라이 베르무트로 만드는 인기 있는 칵테일입니다.  쉐이킹해야지, 스터링하면 안 됩니다.  비록 당신은 전혀 신경 쓰지 않는 것처럼 보이지만요."
+
 #. ~ Please leave anything in <angle brackets> unchanged.
 #: .\ZhighFurn.json
 msgid "This item can be put inside a <info>holder</info> of an appropriate size."
@@ -8537,6 +8574,30 @@ msgid "noise grenade (on)"
 msgid_plural "noise grenades (on)"
 msgstr[0] "소음 수류탄 (켜짐)"
 
+#. ~ Use action noise_message for {'str': 'noise grenade (on)', 'str_pl':
+#. 'noise grenades (on)'}.
+#: .\ZhighItemRemake.json
+msgid "the crackling of noise grenades."
+msgstr "소음 수류탄이 쩍쩍거리는 소리."
+
+#. ~ Use action msg for {'str': 'noise grenade (off)', 'str_pl': 'noise
+#. grenades (off)'}.
+#: .\ZhighItemRemake.json
+msgid "You turn the noise grenade on."
+msgstr "소음 수류탄의 스위치를 켭니다."
+
+#. ~ Use action need_charges_msg for {'str': 'noise grenade (off)', 'str_pl':
+#. 'noise grenades (off)'}.
+#: .\ZhighItemRemake.json
+msgid "The noise grenade's batteries are dead."
+msgstr "소음 수류탄의 배터리가 방전되었다."
+
+#. ~ Use action msg for {'str': 'noise grenade (on)', 'str_pl': 'noise
+#. grenades (on)'}.
+#: .\ZhighItemRemake.json
+msgid "You turn the noise grenade off."
+msgstr "소음 수류탄의 전원을 껐다."
+
 #: .\ZhighItemRemake.json
 msgid "heavy crossbow"
 msgid_plural "heavy crossbows"
@@ -8864,6 +8925,21 @@ msgid_plural "6.8x51mm 'Fury' ammo belts"
 msgstr[0] "6.8x51mm '퓨리' 탄띠"
 
 #: .\ZhighItemRemake.json
+msgid ".30-06 Springfield ammo belt"
+msgid_plural ".30-06 Springfield ammo belts"
+msgstr[0] ".30-06 스프링필드 탄띠"
+
+#: .\ZhighItemRemake.json
+msgid "7.62x54mmR ammo belt"
+msgid_plural "7.62x54mmR ammo belts"
+msgstr[0] "7.62x54mmR 탄약 벨트"
+
+#: .\ZhighItemRemake.json
+msgid "25x137mm ammo belt"
+msgid_plural "25x137mm ammo belts"
+msgstr[0] "25x137mm 탄약 벨트"
+
+#: .\ZhighItemRemake.json
 msgid "shotshell belt"
 msgid_plural "shotshell belts"
 msgstr[0] "산탄 탄띠"
@@ -9097,6 +9173,11 @@ msgstr[0] "전동 드릴 (켜짐)"
 #: .\ZhighItemRemake.json
 msgid "You turn the drill off."
 msgstr "전동 드릴을 껐다."
+
+#. ~ Use action noise_message for {'str': 'cordless drill (on)'}.
+#: .\ZhighItemRemake.json
+msgid "a drill growling."
+msgstr "드릴 위잉거리는 소리."
 
 #. ~ Description for {'str': 'cordless drill (on)'}
 #: .\ZhighItemRemake.json
@@ -9928,6 +10009,31 @@ msgid "grip hook"
 msgid_plural "grip hooks"
 msgstr[0] "그립 후크"
 
+#: .\ZhighItemRemake.json
+msgid "Hellfire missile rack"
+msgid_plural "Hellfire missile rack"
+msgstr[0] "헬파이어 미사일 발사기"
+
+#: .\ZhighItemRemake.json
+msgid "Kriss Vector 9mm"
+msgid_plural "Kriss Vector 9mms"
+msgstr[0] "크리스 벡터 9mm"
+
+#: .\ZhighItemRemake.json
+msgid "KRISS Vector .40 S&W"
+msgid_plural "KRISS Vector .40 S&Ws"
+msgstr[0] "크리스 벡터 .40 S&W"
+
+#: .\ZhighItemRemake.json
+msgid "TDI Vector"
+msgid_plural "TDI Vectors"
+msgstr[0] "TDI 벡터"
+
+#: .\ZhighItemRemake.json
+msgid "clown suit"
+msgid_plural "clown suits"
+msgstr[0] "광대 슈트"
+
 #: .\ZhighItems.json
 msgid "umbrella, closed"
 msgid_plural "umbrella, closeds"
@@ -10566,6 +10672,9 @@ msgstr[0] "펜 수류탄"
 #. ~ Use action menu_text for {'str': 'heal grenade'}.
 #. ~ Use action menu_text for {'str': 'improvised fuel bottle'}.
 #. ~ Use action menu_text for {'str': 'improvised sticky fuel bottle'}.
+#. ~ Use action menu_text for {'str': 'improvised foamcrete canister'}.
+#. ~ Use action menu_text for {'str': 'electro sapper'}.
+#. ~ Use action menu_text for {'str': 'red-tape recorder'}.
 #: .\ZhighItems.json .\ZhighWeapons\ZhighThrowing.json
 msgid "Pull pin"
 msgstr "핀 당기기"
@@ -10602,6 +10711,9 @@ msgstr[0] "펜 수류탄 (켜짐)"
 #. bottle'}.
 #. ~ Use action no_deactivate_msg for {'str': 'active improvised sticky fuel
 #. bottle'}.
+#. ~ Use action no_deactivate_msg for {'str': 'active improvised foamcrete
+#. canister'}.
+#. ~ Use action no_deactivate_msg for {'str': 'active red-tape recorder'}.
 #: .\ZhighItems.json .\ZhighWeapons\ZhighThrowing.json
 msgid "You've already pulled the %s's pin; try throwing it instead."
 msgstr "%s의 핀이 이미 뽑혀, 곧 터질것이니 얼른 던지는 것이 좋다."
@@ -11223,6 +11335,49 @@ msgstr[0] "대나무 다발"
 #: .\ZhighItems.json
 msgid "Bamboo stickss, bundled tightly together for storage.  Activate or disassemble to unpack."
 msgstr "저장을 위해 꽉 묶어둔 대나무 다발입니다. 사용하거나 분해하여 내용물을 꺼낼 수 있습니다."
+
+#: .\ZhighItems.json
+msgid "gasoline lantern (off)"
+msgid_plural "gasoline lanterns (off)"
+msgstr[0] "가솔린 랜턴 (꺼짐)"
+
+#. ~ Use action msg for {'str': 'gasoline lantern (off)', 'str_pl': 'gasoline
+#. lanterns (off)'}.
+#: .\ZhighItems.json
+msgid "You turn the lamp on."
+msgstr "램프의 전원을 켰다."
+
+#. ~ Use action need_charges_msg for {'str': 'gasoline lantern (off)',
+#. 'str_pl': 'gasoline lanterns (off)'}.
+#: .\ZhighItems.json
+msgid "The lamp is empty."
+msgstr "램프가 비어 있다."
+
+#. ~ Description for {'str': 'gasoline lantern (off)', 'str_pl': 'gasoline
+#. lanterns (off)'}
+#: .\ZhighItems.json
+msgid "This is a small gasoline powered lantern.  It does not provide much light, but it lasts a long time.  Use it to turn it on."
+msgstr "이것은 작은 가솔린 랜턴입니다.  빛은 그리 밝지 않지만, 오래 사용할 수 있습니다. 사용 키를 눌러서 켜세요."
+
+#: .\ZhighItems.json
+msgid "limelight (on)"
+msgid_plural "limelight (on)"
+msgstr[0] "라임라이트 (켜짐)"
+
+#. ~ Description for {'str': 'limelight (on)', 'str_pl': 'limelight (on)'}
+#: .\ZhighItems.json
+msgid "This is a small gasoline powered lantern.  It does not provide much light, but it lasts a long time.  It is turned on.  Use it to turn it off."
+msgstr "이것은 작은 가솔린 랜턴입니다.  빛은 그리 밝지 않지만, 오래 켤 수 있습니다.  현재 켜져 있습니다. 사용 키를 눌러 끄세요."
+
+#: .\ZhighItems.json
+msgid "debug multi cooker"
+msgid_plural "debug multi cookers"
+msgstr[0] "디버그 멀티 쿠커"
+
+#. ~ Description for {'str': 'debug multi cooker'}
+#: .\ZhighItems.json
+msgid "A professional-grade multi-cooker, with a battery slot for camping trips or tailgating. This has been tinkered with."
+msgstr "캠핑이나 테일게이팅 시 사용할 수 있도록 배터리 슬롯이 장착된 전문가용 멀티쿠커입니다. 이 제품은 개조된 상태입니다."
 
 #: .\ZhighMartialArts.json
 msgid "Marine Corps Martial Arts Program Training Manual"
@@ -14707,6 +14862,21 @@ msgid "Kevlar feral hulk demolisher"
 msgid_plural "Kevlar feral hulk demolishers"
 msgstr[0] "이성을 잃은 케블라 헐크 파괴자"
 
+#: .\ZhighMonsters.json
+msgid "Kevlar feral hulk heavy gunner"
+msgid_plural "Kevlar feral hulk heavy gunners"
+msgstr[0] "이성을 잃은 케블라 헐크 중화기 사수"
+
+#: .\ZhighMonsters.json
+msgid "Kevlar feral hulk anti-tanker"
+msgid_plural "Kevlar feral hulk anti-tankers"
+msgstr[0] "이성을 잃은 케블라 헐크 대차량수"
+
+#: .\ZhighMonsters.json
+msgid "Kevlar feral hulk dazzler"
+msgid_plural "Kevlar feral hulk dazzlers"
+msgstr[0] "이성을 잃은 케블라 헐크 대즐러"
+
 #: .\ZhighMutations.json
 msgid "Hair: MJ"
 msgstr "머리: 엔터테이너"
@@ -15418,6 +15588,15 @@ msgstr "머리: 전분뿌린 가발"
 #: .\ZhighMutations.json
 msgid "Powdered wig, just as the founding fathers intended."
 msgstr "전분뿌린 가발 형식의 머리입니다, 건국의 아버지들이 의도한 대로 말이죠."
+
+#: .\ZhighMutations.json
+msgid "Hair style: rolled high"
+msgstr "머리: 상투"
+
+#. ~ Description for {'str': 'Hair style: rolled high'}
+#: .\ZhighMutations.json
+msgid "High rolled up hair, as Korean ancestors did."
+msgstr "한국의 조상들이 주로 한 상투입니다."
 
 #: .\ZhighMutations.json
 msgid "Eye color: red"
@@ -17288,6 +17467,28 @@ msgstr "대학에서 배웠던 것들을 바탕으로, 냉각 총과 수류탄�
 msgctxt "prof_desc_female"
 msgid "By the studies that you took back in university, you could make some freeze guns and grenades.  You cannot kill them directly, but these are still better than nothing!"
 msgstr "대학에서 배웠던 것들을 바탕으로, 냉각 총과 수류탄을 좀 만들 수 있었습니다.  직접 죽일 수는 없지만, 최소한 맨손보다는 훌륭합니다!"
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Cryomancer"
+msgstr "학생 - 크라이오맨서"
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Cryomancer"
+msgstr "학생 - 크라이오맨서"
+
+#. ~ Profession (male Student - Cryomancer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid "You 'stole' some blueprints from your teacher that you could make some freeze guns and grenades.  You cannot kill them directly, but these are still better than nothing!"
+msgstr "선생의 책상에 있던 청사진들을 바탕으로, 냉각 총과 수류탄을 좀 만들 수 있었습니다.  직접 죽일 수는 없지만, 최소한 맨손보다는 훌륭합니다!"
+
+#. ~ Profession (female Student - Cryomancer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid "You 'stole' some blueprints from your teacher that you could make some freeze guns and grenades.  You cannot kill them directly, but these are still better than nothing!"
+msgstr "선생의 책상에 있던 청사진들을 바탕으로, 냉각 총과 수류탄을 좀 만들 수 있었습니다.  직접 죽일 수는 없지만, 최소한 맨손보다는 훌륭합니다!"
 
 #: .\ZhighProfession.json
 msgctxt "profession_male"
@@ -23478,6 +23679,146 @@ msgid ""
 "the necks of mutated horrors in a single fluid motion."
 msgstr ""
 "전설적인 악마 사냥꾼들을 본받아, 독특한 무늬가 들어간 하오리 망토를 두르고 날카로운 카타나를 휘두릅니다.  빠른 호흡법과 단호한 검술로 어두운 복도를 가로지르며, 한 번의 유려한 동작으로 돌연변이 괴물들의 목을 베어 버립니다."
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Clown"
+msgstr "학생 - 광대"
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Clown"
+msgstr "학생 - 광대"
+
+#. ~ Profession (male Student - Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid "All you ever wanted was to make people laugh.  You were even planning to drop out from school.  There's precious few balloon animals in your future now."
+msgstr "당신이 원했던 건 오직 사람들을 웃게 만드는 것뿐이었습니다.  심지어 학교를 그만두려고까지 했었죠.  이제 네 미래에 풍선으로 만든 동물 인형을 만들 일은 거의 없을 것 같군요."
+
+#. ~ Profession (female Student - Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid "All you ever wanted was to make people laugh.  You were even planning to drop out from school.  There's precious few balloon animals in your future now."
+msgstr "당신이 원했던 건 오직 사람들을 웃게 만드는 것뿐이었습니다.  심지어 학교를 그만두려고까지 했었죠.  이제 네 미래에 풍선으로 만든 동물 인형을 만들 일은 거의 없을 것 같군요."
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Battle Clown"
+msgstr "학생 - 전투 광대"
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Battle Clown"
+msgstr "학생 - 전투 광대"
+
+#. ~ Profession (male Student - Battle Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid "All you ever wanted was to make people laugh.  There's precious gadgets next to you now.  Time to terrify people."
+msgstr "당신이 늘 원했던 건 사람들을 웃게 만드는 것뿐이었죠.  지금 당신 옆에는 귀중한 장치들만이 놓여 있습니다.  이제 사람들을 공포에 떨게 할 시간입니다."
+
+#. ~ Profession (female Student - Battle Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid "All you ever wanted was to make people laugh.  There's precious gadgets next to you now.  Time to terrify people."
+msgstr "당신이 늘 원했던 건 사람들을 웃게 만드는 것뿐이었죠.  지금 당신 옆에는 귀중한 장치들만이 놓여 있습니다.  이제 사람들을 공포에 떨게 할 시간입니다."
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Farmer"
+msgstr "학생 - 농부"
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Farmer"
+msgstr "학생 - 농부"
+
+#. ~ Profession (male Student - Farmer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"You tend the overgrown campus greenhouses and hidden garden plots, turning barren soil into vital food supplies.  Armed with heavy pitchforks and sturdy farming tools, you defend your crops from wandering infected while "
+"keeping your fellow survivors well-fed."
+msgstr ""
+"당신은 무성하게 자란 캠퍼스 온실과 숨겨진 텃밭을 가꾸며, 황폐한 땅을 생명이 넘치는 식량 공급원으로 바꿔 나갑니다.  무거운 갈퀴와 튼튼한 농기구를 든 채, 방황하는 감염자들로부터 작물을 지키며 동료 생존자들에게 충분한 식량을 공"
+"급합니다."
+
+#. ~ Profession (female Student - Farmer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"You tend the overgrown campus greenhouses and hidden garden plots, turning barren soil into vital food supplies.  Armed with heavy pitchforks and sturdy farming tools, you defend your crops from wandering infected while "
+"keeping your fellow survivors well-fed."
+msgstr ""
+"당신은 무성하게 자란 캠퍼스 온실과 숨겨진 텃밭을 가꾸며, 황폐한 땅을 생명이 넘치는 식량 공급원으로 바꿔 나갑니다.  무거운 갈퀴와 튼튼한 농기구를 든 채, 방황하는 감염자들로부터 작물을 지키며 동료 생존자들에게 충분한 식량을 공"
+"급합니다."
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Chef"
+msgstr "학생 - 요리사"
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Chef"
+msgstr "학생 - 요리사"
+
+#. ~ Profession (male Student - Chef) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid "Bork bork!  Years in the kitchen have left you carrying a prodigious bulk, but you managed to escape the carnage with a butcher's knife and only a small collection of stains on your uniform."
+msgstr "부글부글!  주방에서 보낸 세월 탓에 몸집이 엄청나게 불어났지만, 정육점 칼을 들고 그 난장판에서 무사히 빠져나왔고, 유니폼에는 얼룩 몇 개만 묻었을 뿐입니다."
+
+#. ~ Profession (female Student - Chef) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid "Bork bork!  Years in the kitchen have left you carrying a prodigious bulk, but you managed to escape the carnage with a butcher's knife and only a small collection of stains on your uniform."
+msgstr "부글부글!  주방에서 보낸 세월 탓에 몸집이 엄청나게 불어났지만, 정육점 칼을 들고 그 난장판에서 무사히 빠져나왔고, 유니폼에는 얼룩 몇 개만 묻었을 뿐입니다."
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Tailor"
+msgstr "학생 - 재봉사"
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Tailor"
+msgstr "학생 - 재봉사"
+
+#. ~ Profession (male Student - Tailor) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid "Tailoring may not seem like the most useful skill when the world has ended.  Most people wouldn't expect a simple tailor to live long.  This is your opportunity to prove them wrong."
+msgstr "세상이 끝났을 때 재봉은 그다지 유용한 기술로 보이지 않을지도 모릅니다.  대부분의 사람들은 평범한 재봉사라면 오래 살아남지 못할 것이라고 생각할 것입니다.  이것이 바로 그들의 예상을 뒤엎을 수 있는 기회입니다."
+
+#. ~ Profession (female Student - Tailor) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid "Tailoring may not seem like the most useful skill when the world has ended.  Most people wouldn't expect a simple tailor to live long.  This is your opportunity to prove them wrong."
+msgstr "세상이 끝났을 때 재봉은 그다지 유용한 기술로 보이지 않을지도 모릅니다.  대부분의 사람들은 평범한 재봉사라면 오래 살아남지 못할 것이라고 생각할 것입니다.  이것이 바로 그들의 예상을 뒤엎을 수 있는 기회입니다."
+
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "profession_male"
+msgid "Chemistry Teacher"
+msgstr "화학 선생"
+
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "profession_female"
+msgid "Chemistry Teacher"
+msgstr "화학 선생"
+
+#. ~ Profession (male Chemistry Teacher) description
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "prof_desc_male"
+msgid "You spent years teaching chemistry in a classroom, until the Cataclysm stripped away every rule and limit. Now your lab knowledge and cold calculation are all that stand between you and the end."
+msgstr "당신은 수년 동안 교실에서 화학을 가르쳐 왔지만, 대재앙이 닥쳐 모든 규칙과 한계를 무너뜨려 버렸습니다.  이제 실험실에서 쌓은 지식과 냉철한 계산만이 당신과 파멸을 가로막는 유일한 방패입니다."
+
+#. ~ Profession (female Chemistry Teacher) description
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "prof_desc_female"
+msgid "You spent years teaching chemistry in a classroom, until the Cataclysm stripped away every rule and limit. Now your lab knowledge and cold calculation are all that stand between you and the end."
+msgstr "당신은 수년 동안 교실에서 화학을 가르쳐 왔지만, 대재앙이 닥쳐 모든 규칙과 한계를 무너뜨려 버렸습니다.  이제 실험실에서 쌓은 지식과 냉철한 계산만이 당신과 파멸을 가로막는 유일한 방패입니다."
 
 #: .\ZhighProfession.json
 msgctxt "profession_male"
@@ -30833,6 +31174,7 @@ msgid_plural "akimbo .38/.357 6-round speedloaders"
 msgstr[0] "아킴보 .38/.357 6발 스피드로더"
 
 #. ~ Description for {'str': 'akimbo .38/.357 6-round speedloader'}
+#. ~ Description for {'str': 'akimbo .38/.357 8-round speedloader'}
 #: .\ZhighWeapons\ZhighAkim.json
 msgid "This speedloader can hold 6 rounds of .357 Magnum or .38 Special and quickly reload a compatible akimbo revolver."
 msgstr ".357 매그넘이나 .38 스페셜 탄약 6발을 넣을 수 있고, 들어맞는 아킴보 리볼버를 빠르게 장전할 수 있는 스피드로더.  이제 두 자루를 들고 있습니다."
@@ -30867,6 +31209,20 @@ msgstr[0] "아킴보 루거 레드호크"
 #: .\ZhighWeapons\ZhighAkim.json
 msgid "One of the most powerful handguns in the world when it was released in 1979, the Redhawk offers very sturdy construction, with an appearance that is reminiscent of \"Wild West\" revolvers.  Now comes in two."
 msgstr "1979년에 나왔을 당시 가장 강력한 권총 중 하나였으며, 레드호크 (Redhawk)는 견고한 구조와 서부시대 리볼버를 연상시키는 외형을 가진 리볼버입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo S&W M327 TRR8"
+msgid_plural "akimbo S&W M327 TRR8s"
+msgstr[0] "아킴보 S&W M327 TRR8"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A eight-round .38 revolver sold by Smith & Wesson.  It features a fixed rear sight and a reinforced frame, suitable for pointman.  Now comes in two."
+msgstr "스미스 앤 웨슨에서 판매하는 8발 장전식 .38 리볼버입니다.  고정식 후방 조준기와 보강된 프레임을 갖추고 있어 선봉병에게 적합합니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo .38/.357 8-round speedloader"
+msgid_plural "akimbo .38/.357 8-round speedloaders"
+msgstr[0] "아킴보 .38/.357 8발 스피드로더"
 
 #: .\ZhighWeapons\ZhighAkim.json
 msgid "akimbo S&W 500"
@@ -31327,6 +31683,15 @@ msgstr[0] "아킴보 20게이지 전장식 권총"
 #: .\ZhighWeapons\ZhighAkim.json
 msgid "A percussion cap fired shotgun, most likely a modern reproduction.  Favored over flintlocks for modern day blackpowder hunting, this one is chambered in .62 caliber or 20 gauge.  Now comes in two."
 msgstr "퍼커션 캡 방식의 산탄총으로, 아마도 현대식 복제품일 것입니다.  현대의 흑색 화약 사냥에서 플린트락 방식보다 더 선호되는 이 총은 .62 구경 또는 20게이지입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo single shot paintball pistol"
+msgid_plural "akimbo single shot paintball pistols"
+msgstr[0] "아킴보 단발식 페인트볼 권총"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A harmless pistol that shoots small paintballs.  Now comes in two."
+msgstr "조그만 페인트볼을 쏘는 대체로 무해한 권총입니다.  이제 두 자루를 들고 있습니다."
 
 #: .\ZhighWeapons\ZhighAkim.json
 msgid "akimbo Kel-Tec P3AT"
@@ -32888,6 +33253,173 @@ msgstr[0] "소드 커틀라스"
 msgid "A modified version of 90-two, this one only comes in two.  Presented by Praiyachat."
 msgstr "베레타 92 시리즈의 개조판으로, 두 자루가 한 쌍인 무기입니다.  프라이야챗의 특제품입니다."
 
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW underbarrel laser sight"
+msgid_plural "akimbo LW underbarrel laser sight"
+msgstr[0] "아킴보 LW 총열하단 레이저"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of Leadworks built-in visible-light lasers that mount under firearms' barrels to enhance ease and speed of target acquisition.  Now comes in two."
+msgstr "사격 시 표적 포착의 편의성과 속도를 높이기 위해 총기 총열 아래에 장착하는 리드웍스제의 내장형 가시광선 레이저 2개 세트입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW forward grip"
+msgid_plural "akimbo LW forward grip"
+msgstr[0] "아킴보 LW 수직손잡이"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of Leadworks built-in grips placed forward on the barrels allow for greater control.  Now comes in two."
+msgstr "총열 앞쪽에 장착된 리드웍스제 내장형 손잡이 한 쌍으로, 더 뛰어난 조준 제어를 가능하게 합니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW bipod"
+msgid_plural "akimbo LW bipod"
+msgstr[0] "아킴보 LW 양각대"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of Leadworks built-in bipods designed to provide forward rests and reduce motion.  Now comes in two."
+msgstr "전방 지지대를 제공하고 움직임을 줄이도록 설계된 리드웍스제 내장형 양각대 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW underslung shotgun"
+msgid_plural "akimbo LW underslung shotgun"
+msgstr[0] "아킴보 LW 언더배럴 산탄총"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of Leadworks built-in minimalist pump action shotgun modules.  Now comes in two."
+msgstr "간결한 구조의 리드웍스 내장형 펌프액션 산탄총 모듈 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW GLM"
+msgid_plural "akimbo LW GLM"
+msgstr[0] "아킴보 LW GLM"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of Leadworks built-in Grenade Launcher Modules in a very small package.  Now comes in two."
+msgstr "아주 작은 규격으로 제작된 리드웍스제 내장형 유탄발사기 모듈 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW gyroscopic stabilizer"
+msgid_plural "akimbo LW gyroscopic stabilizer"
+msgstr[0] "아킴보 LW 자이로 안정기"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of advanced Leadworks built-in gyroscopic stabilizers.  Now comes in two."
+msgstr "쌍권총용 진보된 리드웍스 내장형 자이로스코프 안정기 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-5 speedloader"
+msgid_plural "akimbo LW-5 speedloader"
+msgstr[0] "아킴보 LW-5 스피드로더"
+
+#. ~ Description for {'str_sp': 'akimbo LW-5 speedloader'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of speedloaders made by Leadworks for use with akimbo L2037 Backup revolvers, holding up to 10 rounds of .223 in total.  Now comes in two."
+msgstr "쌍권총용 L2037 백업 리볼버용으로 Leadworks에서 만든 스피드로더 한 쌍으로, 총 .223 탄을 최대 10발까지 장전할 수 있습니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo .460 6-round speedloader"
+msgid_plural "akimbo .460 6-round speedloader"
+msgstr[0] "아킴보 .460 6발 스피드로더"
+
+#. ~ Description for {'str_sp': 'akimbo .460 6-round speedloader'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of speedloaders made by Leadworks for use with akimbo L2031 Enforcer revolvers, holding up to 12 rounds of .460 or .45 in total.  Now comes in two."
+msgstr "쌍권총용 L2031 인포서 리볼버용으로 Leadworks에서 만든 스피드로더 한 쌍으로, 총 .460 탄이나 .45 탄을 최대 12발까지 장전할 수 있습니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-12 magazine"
+msgid_plural "akimbo LW-12 magazine"
+msgstr[0] "아킴보 LW-12 탄창"
+
+#. ~ Description for {'str_sp': 'akimbo LW-12 magazine'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of 12-round polymer magazines for use with akimbo Leadworks LLC L39-460 and L39B-45 pistols.  Now comes in two."
+msgstr "쌍권총용 Leadworks LLC L39-460 및 L39B-45 권총용 12발들이 폴리머 탄창 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-7 speedloader"
+msgid_plural "akimbo LW-7 speedloader"
+msgstr[0] "아킴보 LW-7 스피드로더"
+
+#. ~ Description for {'str_sp': 'akimbo LW-7 speedloader'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of speedloaders made by Leadworks for use with akimbo L2032 Lookout revolvers, holding up to 14 rounds of 9x19mm in total.  Now comes in two."
+msgstr "쌍권총용 L2032 룩아웃 리볼버용으로 Leadworks에서 만든 스피드로더 한 쌍으로, 총 9x19mm 탄을 최대 14발까지 장전할 수 있습니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-21 magazine"
+msgid_plural "akimbo LW-21 magazine"
+msgstr[0] "아킴보 LW-21 탄창"
+
+#. ~ Description for {'str_sp': 'akimbo LW-21 magazine'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of 21-round polymer magazines for akimbo Leadworks LLC 9x19mm firearms.  Now comes in two."
+msgstr "쌍권총용 리드웤스 LLC 9x19mm 화기용 21발들이 폴리머 탄창 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39"
+msgid_plural "akimbo L39"
+msgstr[0] "아킴보 L39"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of semiautomatic 9x19mm handguns introduced by Leadworks LLC's, L39 provides accurate single-shot placement in a very robust frame with built in red dot and laser sights.  Now comes in two."
+msgstr "리드웍스 LLC에서 선보인 반자동 9x19mm 권총 한 쌍으로, L39는 내장형 도트 사이트와 레이저 조준기를 갖춘 매우 튼튼한 프레임에서 정확한 단발 사격을 제공합니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39-460"
+msgid_plural "akimbo L39-460"
+msgstr[0] "아킴보 L39-460"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "Developed as a testament to the L39 family of pistols' strength, this hefty pair of pistols chambers powerful .460 Rowland and can also fire normal .45ACP.  Now comes in two."
+msgstr "L39 권총 계열의 내구성을 입증하기 위해 개발된 이 묵직한 권총 한 쌍은 강력한 .460 롤랜드 탄을 약실에 장전하며 일반 .45 ACP 탄도 발사할 수 있습니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39B"
+msgid_plural "akimbo L39B"
+msgstr[0] "아킴보 L39B"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of selective-firing 9x19mm handguns introduced by Leadworks LLC's, L39B provides accurate single-shot placement as well as controllable short-range firepower with its three-round burst mode.  Now comes in two."
+msgstr "리드웍스 LLC에서 선보인 조정간식 9x19mm 권총 한 쌍으로, L39B는 3점사 모드를 통해 제어 가능한 근거리 화력은 물론 정확한 단발 사격도 제공합니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39B-45"
+msgid_plural "akimbo L39B-45"
+msgstr[0] "아킴보 L39B-45"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "Developed from the .460 Rowland semi-autos, this pair of L39B-45 machine pistols is intended for .45ACP and retains .460 Rowland capability.  Now comes in two."
+msgstr ".460 롤랜드 반자동 권총에서 파생되어 개발된 이 L39B-45 기관권총 한 쌍은 .45 ACP 탄용으로 만들어졌으며 .460 롤랜드 탄 운용 능력도 그대로 갖추고 있습니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L2031 Enforcer"
+msgid_plural "akimbo L2031 Enforcer"
+msgstr[0] "아킴보 L2031 인포서"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of \"autorevolver\" six-shooters from Leadworks LLC, chambered in .460 Rowland and .45 ACP.  Now comes in two."
+msgstr ".460 롤랜드와 .45 ACP 구경을 사용하는 Leadworks LLC의 6연발 \"오토리볼버\" 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L2037 Backup"
+msgid_plural "akimbo L2037 Backup"
+msgstr[0] "아킴보 L2037 백업"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of massive 5.56 NATO autorevolver \"sidearms\" from Leadworks.  Now comes in two."
+msgstr "리드웍스에서 만든 거대한 5.56 NATO 오토리볼버 \"보조화기\" 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L2032 Lookout"
+msgid_plural "akimbo L2032 Lookout"
+msgstr[0] "아킴보 L2032 룩아웃"
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A pair of 9x19mm autorevolvers from Leadworks LLC, reworked from the Enforcer to hold seven rounds each.  Now comes in two."
+msgstr "인포서를 개조하여 각각 7발씩 장전할 수 있게 만든 Leadworks LLC의 9x19mm 오토리볼버 한 쌍입니다.  이제 두 자루를 들고 있습니다."
+
 #: .\ZhighWeapons\ZhighAmmo.json
 msgid "cannon mininuke shell"
 msgid_plural "cannon mininuke shells"
@@ -33361,6 +33893,16 @@ msgid "A heavy rubber slug used with shotguns to give them the range capabilitie
 msgstr "산탄총에 장전해 소총과 같은 장거리 사격 능력을 제공하는 무겁고 날카로운 고무 슬러그탄.  제법 강한데다, 꽤나 정확합니다."
 
 #: .\ZhighWeapons\ZhighAmmo.json
+msgid "12ga droneshot"
+msgid_plural "12ga droneshots"
+msgstr[0] "12게이지 드론샷"
+
+#. ~ Description for {'str': '12ga droneshot'}
+#: .\ZhighWeapons\ZhighAmmo.json
+msgid "Weak shotgun ammunition, based on conventional birdshot.  Designed for hunting drones and manhacks, its applications in combat are very limited."
+msgstr "일반 산탄(birdshot)을 바탕으로 만든 약한 산탄총 탄약입니다.  드론과 맨핵(manhack)을 사냥하기 위해 설계되었으며, 일반적인 전투에 쓰기는 매우 제한적입니다."
+
+#: .\ZhighWeapons\ZhighAmmo.json
 msgid "fire extinguisher powder"
 msgid_plural "fire extinguisher powders"
 msgstr[0] "소화 파우더"
@@ -33492,9 +34034,15 @@ msgid_plural "big bearings"
 msgstr[0] "대형 베어링"
 
 #. ~ Description for {'str_sp': 'big bearings'}
+#. ~ Description for {'str_sp': 'superalloy big bearings'}
 #: .\ZhighWeapons\ZhighAmmo.json
 msgid "A big ball bearing, useful as ammunition for slings."
 msgstr "슬링 탄약으로 쓸만한 대형 베어링입니다."
+
+#: .\ZhighWeapons\ZhighAmmo.json
+msgid "superalloy big bearings"
+msgid_plural "superalloy big bearings"
+msgstr[0] "초합금 대형 베어링"
 
 #: .\ZhighWeapons\ZhighAmmo.json
 msgid "paint water"
@@ -33717,7 +34265,9 @@ msgid_plural "active aerial bombardment signal flares"
 msgstr[0] "지역 폭격 조명탄 (켜짐)"
 
 #. ~ Use action no_deactivate_msg for active aerial bombardment signal flare.
-#: .\ZhighWeapons\ZhighAmmo.json
+#. ~ Use action no_deactivate_msg for {'str': 'micronuke (armed)', 'str_pl':
+#. 'micronukes (armed)'}.
+#: .\ZhighWeapons\ZhighAmmo.json .\ZhighWeapons\ZhighThrowing.json
 msgid "You've already set the %s's timer, you might want to get away from it."
 msgstr "당신은 이미 %s를 작동시켰으니, 도망치는 게 좋을 것 같습니다."
 
@@ -33742,6 +34292,13 @@ msgstr "당신은 이미 %s를 작동시켰으니, 도망치는 게 좋을 것 �
 #. 'str_pl': 'active paintball cluster grenades'}.
 #. ~ Use action sound_msg for {'str': 'active improvised fuel bottle'}.
 #. ~ Use action sound_msg for {'str': 'active improvised sticky fuel bottle'}.
+#. ~ Use action sound_msg for {'str': 'active sanguine grenade', 'str_pl':
+#. 'active sanguine grenades'}.
+#. ~ Use action sound_msg for {'str': 'active improvised foamcrete canister'}.
+#. ~ Use action sound_msg for {'str': 'micronuke (armed)', 'str_pl':
+#. 'micronukes (armed)'}.
+#. ~ Use action sound_msg for {'str': 'active electro sapper'}.
+#. ~ Use action sound_msg for {'str': 'active red-tape recorder'}.
 #: .\ZhighWeapons\ZhighAmmo.json .\ZhighWeapons\ZhighThrowing.json
 msgid "Tick."
 msgstr "째깍."
@@ -37849,6 +38406,15 @@ msgid "A nail gun, which could be used for fun.  Thanks to it's small size, this
 msgstr "재미삼아 사용할 수 있는 못총입니다.  작은 크기 덕분에, 모든 종류의 총기에 부착할 수 있습니다."
 
 #: .\ZhighWeapons\ZhighGunmods.json
+msgid "underbarrel bb gun"
+msgid_plural "underbarrel bb guns"
+msgstr[0] "총열하단 BB탄총"
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "A bb gun, which could be used for fun.  Thanks to it's small size, this could be attached to every type of guns."
+msgstr "재미삼아 사용할 수 있는 비비탄총입니다.  작은 크기 덕분에, 모든 종류의 총기에 부착할 수 있습니다."
+
+#: .\ZhighWeapons\ZhighGunmods.json
 msgid "underbarrel chemical blaster"
 msgid_plural "underbarrel chemical blasters"
 msgstr[0] "총열하단 화학약품 발사기"
@@ -38319,6 +38885,53 @@ msgid ""
 msgstr ""
 "SCAR 시리즈 소총 하단에 매끄럽게 장착하거나 단독 화력 지원용으로 설계된 견고한 40mm 모듈형 유탄 발사기입니다.  측면 개방식 약실 구조로 초장거리 고폭탄 및 특수 탄약을 장전할 수 있어, 파괴력이 막강한 광역 화력을 통해 철통같이 "
 "방어된 방을 순식간에 제압할 수 있습니다.  이 제품은 원하신다면 권총과 펌프액션 총기를 제외한 거의 모든 무기에 장착할 수 있도록 개조 및 맞춤 제작되었습니다."
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "buttstock shell bandolier"
+msgid_plural "buttstock shell bandoliers"
+msgstr[0] "개머리판 탄띠"
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "A stock accessory for manual firearms for faster reload."
+msgstr "수동식 화기의 재장전 속도를 높여 주는 개머리판 부착물입니다."
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "advanced homemade suppressor"
+msgid_plural "advanced homemade suppressors"
+msgstr[0] "개량형 수제 소음기"
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid ""
+"A homemade suppressor made from a pipe, some cloth, and improvised wipe media.  For as long as the wipes hold up, it will reduce the amount of noise and muzzle flash generated by the report of a firearm by a decent amount, "
+"and a bit more with subsonic ammunition.  Gunfire is extremely loud and can damage your hearing without protection; a suppressor will bring the loudness of a report down to generally safe levels, as well as slightly reducing "
+"recoil.  This simple suppressor is large."
+msgstr ""
+"파이프, 천 조각, 그리고 임시로 만든 와이프(차폐재)로 제작한 수제 소음기입니다.  와이프가 버텨 주는 동안에는 총성으로 발생하는 소음과 총구 화염을 꽤 줄여 주며, 아음속 탄약을 사용하면 효과가 조금 더 좋습니다.  총성은 매우 커서 "
+"보호 장비 없이는 청력을 손상시킬 수 있지만, 소음기를 장착하면 소리를 대체로 안전한 수준까지 낮추고 반동도 약간 줄여 줍니다. 이 단순한 소음기는 크기가 큽니다."
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "KRISS Super V stock"
+msgid_plural "KRISS Super V stocks"
+msgstr[0] "KRISS Super V 개머리판"
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "A special stock for KRISS vector."
+msgstr "KRISS vector를 위한 특수 개머리판입니다."
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgctxt "gun_type_type"
+msgid "TDI"
+msgstr "TDI"
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgctxt "gun_type_type"
+msgid "kriss_vector_9mm"
+msgstr "TDI"
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgctxt "gun_type_type"
+msgid "kriss_vector"
+msgstr "kriss_vector"
 
 #: .\ZhighWeapons\ZhighMelee.json
 msgid "millwall brick"
@@ -42281,6 +42894,78 @@ msgid "grip claw"
 msgid_plural "grip claws"
 msgstr[0] "그립 클로"
 
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "blade of marseille"
+msgid_plural "blade of marseilles"
+msgstr[0] "마르세유의 칼날"
+
+#. ~ Description for {'str': 'blade of marseille'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "This old-fashioned farming sickle has been carefully rebalanced and sharpened into a wicked curved weapon.  Once awkward to swing, it now slices through threats with terrifying speed."
+msgstr "이 구식 농업용 낫은 균형을 세심하게 다시 맞추고 날카롭게 갈아서 사악하게 휘어진 무기로 만들었습니다.  이전에는 휘두르기가 어색했지만, 이제는 위협을 꿰뚫고 썰어 내며 무서운 속도로 베어 나갑니다."
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "steel hatchet"
+msgid_plural "steel hatchet"
+msgstr[0] "강철 손도끼"
+
+#. ~ Description for {'str': 'steel hatchet', 'str_pl': 'steel hatchet'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "A one-handed hatchet.  Makes a great melee weapon, and is useful both for chopping things and for use as a hammer.  This one is specially made in steel, which makes it more durable compared to an average one."
+msgstr "한 손용 손도끼입니다.  훌륭한 근접 무기가 되며, 물건을 자르는 용도와 망치로 쓰는 용도 둘 다 쓸모가 있습니다.  이것은 특별히 강철로 만들어져서, 평범한 것보다 내구성이 더 뛰어납니다."
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "superalloy hatchet"
+msgid_plural "superalloy hatchet"
+msgstr[0] "초합금 손도끼"
+
+#. ~ Description for {'str': 'superalloy hatchet', 'str_pl': 'superalloy
+#. hatchet'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "A one-handed hatchet.  Makes a great melee weapon, and is useful both for chopping things and for use as a hammer.  This one is specially made in superalloy, which makes it more durable compared to an average one."
+msgstr "한 손용 손도끼입니다.  훌륭한 근접 무기가 되며, 물건을 자르는 용도와 망치로 쓰는 용도 둘 다 쓸모가 있습니다.  이것은 특별히 초합금으로 만들어져서, 평범한 것보다 내구성이 더 뛰어납니다."
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "garden trident"
+msgid_plural "garden tridents"
+msgstr[0] "뒷마당 삼지창"
+
+#. ~ Description for {'str': 'garden trident'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "A modified rake with several sharp steel spikes on a frame and decent grip.  It's good for catching weapons."
+msgstr "갈퀴에 날카로운 강철 가시 여러 개를 달고 손잡이도 무난하게 만든 개조 갈퀴입니다.  무기를 받아내거나 막아 잡는 데 좋습니다."
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "enhanced nailboard"
+msgid_plural "enhanced nailboards"
+msgstr[0] "개량형 판자 박힌 못"
+
+#. ~ Description for {'str': 'enhanced nailboard'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "A long piece of wood with several nails through one end, wrapped with metal scraps; essentially a simple mace.  Makes an acceptable melee weapon."
+msgstr "한쪽 끝에 못이 여러 개 박혀 있고, 금속 조각으로 감싼 긴 나무 조각으로, 본질적으로 단순한 메이스에 해당합니다.  나름대로 쓸 만한 근접 무기입니다."
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "gavel"
+msgid_plural "gavels"
+msgstr[0] "의사봉"
+
+#. ~ Description for {'str': 'gavel'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "A small wooden gavel typically used to call meetings to order and demand attention.  It is not built for heavy combat, though a solid strike can still bruise or startle."
+msgstr "회의의 시작을 알리고 주의를 끌 때 쓰는 작은 나무 의사봉입니다.  본격적인 전투용 무기는 아니지만, 단단한 나무라서 세게 치면 멍이 들거나 깜짝 놀라게 만들 수 있습니다."
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "southern hospitality"
+msgid_plural "southern hospitalities"
+msgstr[0] "남부의 환대"
+
+#. ~ Description for {'str': 'southern hospitality', 'str_pl': 'southern
+#. hospitalities'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "This common adjustable wrench has been customized and rebalanced to improve its performance as a weapon."
+msgstr "이 일반적인 렌치는 무기로서의 성능을 향상시키기 위해 개조되고 무게 균형이 재조정되었습니다."
+
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "marble gun"
 msgid_plural "marble guns"
@@ -42522,6 +43207,15 @@ msgstr[0] "중형 페인트볼 리볼버"
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "A harmless revolver that shoots small paintballs."
 msgstr "조그만 페인트볼을 쏘는 무해한 리볼버입니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "single shot paintball pistol"
+msgid_plural "single shot paintball pistols"
+msgstr[0] "단발식 페인트볼 권총"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A harmless pistol that shoots small paintballs."
+msgstr "조그만 페인트볼을 쏘는 대체로 무해한 권총입니다."
 
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "double barrel paintball gun"
@@ -45581,6 +46275,33 @@ msgstr ""
 "을 쏟아냅니다."
 
 #: .\ZhighWeapons\ZhighRanged.json
+msgid "victorian brass"
+msgid_plural "victorian brasss"
+msgstr[0] "빅토리아풍 황동"
+
+#. ~ Description for {'str': 'victorian brass'}
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"An oversized, heavy-set pneumatic shotgun fitted with ornate brass fittings and a long, rifled barrel.  While its impact hits no harder than a standard shotgun, its elongated barrel and steady pressure sustain lethal "
+"velocity over much longer distances."
+msgstr ""
+"화려한 황동 장식이 달리고 길고 소총형으로 가공된 총열을 갖춘, 크고 무거운 공압식 산탄총입니다.  타격력은 일반 산탄총보다 강하지는 않지만, 길게 뻗은 총열과 일정한 압력 덕분에 훨씬 더 먼 거리에서도 치명적인 탄속을 유지할 수 있"
+"습니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "survivalist slugger"
+msgid_plural "survivalist sluggers"
+msgstr[0] "생존자의 슬러거"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A rough, makeshift pneumatic shotgun cobbled together from scrap tubing and mismatched hardware.  Though its crude frame and low pressure deal weaker damage, its compact build and makeshift loader allow rapid reloads and "
+"surprisingly long reach."
+msgstr ""
+"폐관자와 제각각인 부품을 땜질하듯 조립해 만든 투박하고 임시방편적인 공압식 산탄총입니다.  조잡한 구조와 낮은 압력으로 인해 주는 피해량은 적지만, 콤팩트한 크기와 임시로 만든 장전 장치 덕분에 재장전이 빠르고 사정거리도 의외로 "
+"깁니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
 msgid "AAI QSPR"
 msgid_plural "AAI QSPR"
 msgstr[0] "AAI QSPR"
@@ -46532,15 +47253,6 @@ msgid "Made to make coffee and shoot enemies."
 msgstr "커피 제작과 사격이 모두 가능한 도구입니다."
 
 #: .\ZhighWeapons\ZhighRanged.json
-msgid "Batstone Model 700"
-msgid_plural "Batstone Model 700s"
-msgstr[0] "뱃스톤 모델 700"
-
-#: .\ZhighWeapons\ZhighRanged.json
-msgid "A rotary firearm from the 19th Century driving multiple barrels with a hand crank for sustained fire.  This one is a remake of the old gatling gun, but chambered in .700 NX."
-msgstr "19세기의 회전식 화기로, 수동 크랭크를 돌려 여러 개의 총신을 구동하여 연속 사격을 가능하게 합니다.  이 모델은 옛 가틀링 건을 재현한 것이지만, .700 NX 구경을 사용합니다."
-
-#: .\ZhighWeapons\ZhighRanged.json
 msgid "red rose hairpin"
 msgid_plural "red rose hairpins"
 msgstr[0] "장미"
@@ -46557,6 +47269,104 @@ msgstr[0] "보라색 장미"
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "When imperfect love meets you, it becomes eternal love."
 msgstr "불완전한 사랑이 당신을 만나면 영원한 사랑을 이룹니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "Batstone Model 700"
+msgid_plural "Batstone Model 700s"
+msgstr[0] "뱃스톤 모델 700"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A rotary firearm from the 19th Century driving multiple barrels with a hand crank for sustained fire.  This one is a remake of the old gatling gun, but chambered in .700 NX."
+msgstr "19세기의 회전식 화기로, 수동 크랭크를 돌려 여러 개의 총신을 구동하여 연속 사격을 가능하게 합니다.  이 모델은 옛 가틀링 건을 재현한 것이지만, .700 NX 구경을 사용합니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "rail cannon"
+msgid_plural "rail cannons"
+msgstr[0] "레일 캐논"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"This overpowered and overengineered variant of the ferromagnetic rail rifle was designed to deliver electromagnetically-driven obliteration right through whatever obstacles that lies in front of it, be it buildings, vehicles "
+"or hordes of walking dead.  However, the hefty bulk and weight of this weapon compared to most contemporary rifles makes it unfeasible to fire without supporting it properly; not to mention that it consumes UPS charges at a "
+"tremendous rate, making it impractical for use in prolonged engagements.  Unlike the handheld variant, this weapon has an internal feeder designed to make reloading easier."
+msgstr ""
+"이 과도하게 강력하고 과하게 설계된 강자성 레일 소총 변형은 앞에 놓인 장애물이 건물이든, 차량이든, 걸어 다니는 시체 무리든 가리지 않고 전자기력으로 밀어붙이는 소멸을 선사하도록 설계되었습니다.  하지만 대부분의 현대 소총과 비교"
+"했을 때 이 무기의 엄청난 부피와 무게 때문에 제대로 지지하지 않고서는 사격하기 어렵습니다.  게다가 UPS 충전을 엄청난 속도로 소모하기 때문에 장기 교전에서 사용하기에는 실용적이지 못합니다.  손으로 쥐고 쓰는 휴대용 변형과 달리, "
+"이 무기에는 재장전을 더 쉽게 하도록 설계된 내부 급탄 장치가 있습니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "seungja chongtong"
+msgid_plural "seungja chongtongs"
+msgstr[0] "승자총통"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A homemade version of a crude precursor to the shotgun.  Able to fire just about anything you put down the barrel, but it will degrade pretty quick."
+msgstr "산탄총의 원시적인 전신에 해당하는 수제 무기입니다.  총열에 넣는 건 뭐든지 발사할 수 있지만, 내구도가 꽤 빨리 떨어집니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "Chiappa Firearms Little Badger"
+msgid_plural "Chiappa Firearms Little Badgers"
+msgstr[0] "키아파 파이어암즈 리틀 뱃져"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A lightweight survival rifle, using a .22 rimfire, and designed to fold for compact storage.  Produced for light survival and hunting."
+msgstr ".22 림파이어 탄약을 사용하는 경량 서바이벌 소총으로, 컴팩트한 보관을 위해 접이식으로 설계되었습니다.  가벼운 서바이벌 활동과 사냥을 위해 제작되었습니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "Denel NTW-25"
+msgid_plural "Denel NTW-25s"
+msgstr[0] "데넬 NTW-25"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A massive South African bolt-action anti-materiel sniper rifle based on the NTW-20 platform, re-chambered and scaled up to fire devastating 25x137mm autocannon shells.  Equipped with a hydraulic buffer piston, dual dampers, "
+"and a heavy muzzle brake to tame its monstrous recoil, it feeds from a side-mounted 3-round box magazine.  Despite its incredible accuracy and range, its immense weight makes deploying the built-in bipod practically "
+"mandatory."
+msgstr ""
+"NTW-20 플랫폼을 기반으로 한 남아프리카 공화국의 거대한 볼트 액션 대물 저격소총으로, 파괴력이 막대한 25x137mm 자동포 포탄을 발사할 수 있도록 탄약 규격을 변경하고 크기를 확대했습니다.  엄청난 반동을 억제하기 위해 유압식 버퍼 피"
+"스톤, 이중 댐퍼, 그리고 중량급 총구 브레이크를 장착했으며, 측면에 장착된 3발용 박스 탄창으로 탄약을 공급받습니다.  놀라운 정확도와 사거리에도 불구하고, 엄청난 무게로 인해 내장된 양발대를 사용하는 것이 사실상 필수적입니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "NTW-25 3-round magazine"
+msgid_plural "NTW-25 3-round magazines"
+msgstr[0] "NTW-25 3발 탄창"
+
+#. ~ Description for {'str': 'NTW-25 3-round magazine'}
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A heavy steel 3-round detachable box magazine designed to feed 25x137mm shells into the side receiver of a Denel NTW-25 anti-materiel rifle."
+msgstr "데넬(Denel) NTW-25 대물 소총의 측면 수신기에 25x137mm 탄약을 장전하도록 설계된 무거운 강철제 3발용 분리형 박스 탄창."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "KAK kuularuisku"
+msgid_plural "KAK kuularuiskus"
+msgstr[0] "KAK kuularuisku"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "An AR-15 platform rifle chambered for 7.62x25mm Tokarev ammunition and adapted to feed from PPSh magazines.  It pairs familiar AR handling and rifle reach with compact pistol-caliber recoil."
+msgstr "7.62x25mm 토카레프 탄약을 사용하며 PPSh 탄창으로 장전되도록 개조된 AR-15 플랫폼 소총입니다.  이 소총은 익숙한 AR의 조작감과 소총 특유의 사정거리를 갖추면서도, 권총 구경 특유의 가벼운 반동을 자랑합니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "M3 grease gun"
+msgid_plural "M3 grease guns"
+msgstr[0] "M3 그리스 건"
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A cheap, mass-produced American submachine gun stamped out of sheet steel during World War II to replace the expensive Thompson.  Its low rate of fire makes it easy to control and surprisingly accurate at range, though it "
+"looks more like a mechanic's tool than a firearm."
+msgstr ""
+"제2차 세계대전 당시 값비싼 톰슨 기관단총을 대체하기 위해 강판으로 찍어내어 대량 생산된 저렴한 미국산 기관단총입니다.  사격 속도가 느려 조준이 용이하고 원거리에서도 놀라울 정도로 정확하지만, 외관은 총기라기보다는 정비공의 도구"
+"처럼 보입니다."
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "M3 grease gun magazine"
+msgid_plural "M3 grease gun magazines"
+msgstr[0] "M3 그리스 건 탄창"
+
+#. ~ Description for {'str': 'M3 grease gun magazine'}
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A double-stack, single-feed 30-round steel box magazine for the M3 grease gun."
+msgstr "M3 그리스 건용 더블 스택, 싱글 피드 방식의 30발 용량 강철 박스 탄창."
 
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "Summon fireball"
@@ -46645,11 +47455,13 @@ msgid "dashing"
 msgstr "달리기"
 
 #. ~ Description for dashing
+#. ~ Description for pulling
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "With some quick skills, you could rush to a place nearby."
 msgstr "빠른 동작과 함께, 근처 장소로 달려갔다."
 
 #. ~ Message for SPELL 'dashing'
+#. ~ Message for SPELL 'pulling'
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "You successfully rush to the place!"
 msgstr "근처 위치로 달려가는 것에 성공했다!"
@@ -46847,22 +47659,6 @@ msgstr "눈멈"
 msgid "Blind the target."
 msgstr "적의 눈을 멀게 합니다."
 
-#.
-#. ~ Description for the sound of spell '{'str': 'engine noise'}'
-#: .\ZhighWeapons\ZhighSpells.json
-msgid "engine noise"
-msgstr "엔진 소리"
-
-#. ~ Description for {'str': 'engine noise'}
-#: .\ZhighWeapons\ZhighSpells.json
-msgid "Makes engine noise at your location"
-msgstr "당신 위치에 엔진 소리 생성"
-
-#. ~ Message for SPELL '{'str': 'engine noise'}'
-#: .\ZhighWeapons\ZhighSpells.json
-msgid "You hear some engine noise from your location!"
-msgstr "당신의 위치에서 엔진 소리를 듣습니다!"
-
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "Artifact Summon Giant Wasp Guards"
 msgstr "거대 말벌 경비병 소환"
@@ -46899,6 +47695,15 @@ msgstr "피해 다트 뿅뿅."
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "Your enemies dance to the music."
 msgstr "당신의 적들이 노래에 맞추어 춤을 춥니다."
+
+#: .\ZhighWeapons\ZhighSpells.json
+msgid "radio shout"
+msgstr "라디오 비명"
+
+#. ~ Description for the sound of spell '{'str': 'radio shout'}'
+#: .\ZhighWeapons\ZhighSpells.json
+msgid "a whoosh"
+msgstr "휘이익"
 
 #: .\ZhighWeapons\ZhighThrowing.json
 msgid "spade throwing card"
@@ -47004,6 +47809,8 @@ msgstr[0] "방사능가스탄 (켜짐)"
 #. ~ Use action no_deactivate_msg for {'str': 'active heal grenade'}.
 #. ~ Use action no_deactivate_msg for {'str': 'active paintball cluster
 #. grenade', 'str_pl': 'active paintball cluster grenades'}.
+#. ~ Use action no_deactivate_msg for {'str': 'active sanguine grenade',
+#. 'str_pl': 'active sanguine grenades'}.
 #: .\ZhighWeapons\ZhighThrowing.json
 msgid "You've already lit the fuse - get rid of it immediately!"
 msgstr "당신은 이미 %s를 작동시켰으니, 그 대신 던지세요!"
@@ -47109,6 +47916,7 @@ msgstr[0] "고폭 수류탄"
 #. ~ Use action msg for {'str': 'heal grenade'}.
 #. ~ Use action msg for {'str': 'improvised fuel bottle'}.
 #. ~ Use action msg for {'str': 'improvised sticky fuel bottle'}.
+#. ~ Use action msg for {'str': 'improvised foamcrete canister'}.
 #: .\ZhighWeapons\ZhighThrowing.json
 msgid "You pull the pin on the grenade."
 msgstr "수류탄의 핀을 당겼다."
@@ -48098,6 +48906,141 @@ msgid "This is a tin can filled with some explosives and provided with a fuse.  
 msgstr "이건 폭발물이 채워져 있고 뇌관이 달린 깡통입니다.  큰 폭발은 일어나지 않겠지만, 그래도 근처에 있는 건 피하는 게 좋습니다.  뇌관에 불이 붙었으니, 이걸 던져야 합니다."
 
 #: .\ZhighWeapons\ZhighThrowing.json
+msgid "sanguine grenade"
+msgid_plural "sanguine grenades"
+msgstr[0] "혈액 수류탄"
+
+#. ~ Use action menu_text for {'str': 'sanguine grenade', 'str_pl': 'sanguine
+#. grenades'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "Activate sanguine grenade"
+msgstr "혈액 수류탄 작동"
+
+#. ~ Use action msg for {'str': 'sanguine grenade', 'str_pl': 'sanguine
+#. grenades'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You active the sanguine grenade on.  Throw it!"
+msgstr "혈액 수류탄의 작동 버튼을 눌렀습니다. 던지세요!"
+
+#. ~ Description for {'str': 'sanguine grenade', 'str_pl': 'sanguine
+#. grenades'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This homemade explosive device is crafted from toy parts and filled with a cluster of scraps.  Upon detonation, it bursts, temporarily bleeds targets."
+msgstr "이 수제 폭발물은 장난감 부품을 이용해 제작되었으며, 각종 고철로 채워져 있습니다.  폭발 시 파열되며, 대상에게 일시적인 출혈을 유발합니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active sanguine grenade"
+msgid_plural "active sanguine grenades"
+msgstr[0] "혈액 수류탄 (켜짐)"
+
+#. ~ Description for {'str': 'active sanguine grenade', 'str_pl': 'active
+#. sanguine grenades'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This homemade explosive device is crafted from toy parts and filled with a cluster of scraps.  Throw it quickly before it blows up."
+msgstr "이 수제 폭발물은 장난감 부품을 이용해 만들었으며, 각종 잡동사니로 채워져 있습니다.  폭발하기 전에 재빨리 던지세요."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "improvised foamcrete canister"
+msgid_plural "improvised foamcrete canisters"
+msgstr[0] "급조 폼크리트 용기"
+
+#. ~ Description for {'str': 'improvised foamcrete canister'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This is a hand made foamcrete canister.  Use this item to pull the pin and light the fuse.  You will then have five turns before it explodes into an area of foamcrete; throwing it would be a fueld idea."
+msgstr "이것은 수제 폼크리트 용기입니다.  이 아이템을 사용하여 핀을 뽑고 도화선에 불을 붙이세요.  그러면 5턴이 지난 후 폼크리트 구름으로 폭발합니다.  던져버리는 것이 현명한 선택일 것입니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active improvised foamcrete canister"
+msgid_plural "active improvised foamcrete canisters"
+msgstr[0] "급조 폼크리트 용기 (켜짐)"
+
+#. ~ Description for {'str': 'active improvised foamcrete canister'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This is an active improvised foamcrete canister, likely to burst into a wall of foamcrete any second now.  Better throw it!"
+msgstr "이것은 활성 상태의 즉석 제작 폼크리트 용기로, 언제라도 폼크리트 벽으로 터져 나올 가능성이 높습니다.  빨리 던져버리는 게 좋겠네요!"
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "micronuke"
+msgid_plural "micronukes"
+msgstr[0] "초소형핵"
+
+#. ~ Use action menu_text for {'str': 'micronuke'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "Arm micronuke"
+msgstr "초소형핵 가동"
+
+#. ~ Description for {'str': 'micronuke'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This is a smaller brother of mininuke, a portable nuclear bomb.  Use it to activate the timer.  This one can blow a couple of zombies, perfectly, however.  The perfect 'F you' to your enemies."
+msgstr "이건 휴대용 핵폭탄인 ‘미니뉴크’의 작은 형제입니다. 타이머를 작동시키는 데 사용하세요.  하지만 이 녀석만으로도 좀비 몇 마리는 완벽하게 날려버릴 수 있습니다.  적들에게 보내는 완벽한 ‘엿 먹어라’라는 메시지죠."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "micronuke (armed)"
+msgid_plural "micronukes (armed)"
+msgstr[0] "초소형핵 (작동됨)"
+
+#. ~ Description for {'str': 'micronuke (armed)', 'str_pl': 'micronukes
+#. (armed)'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This micro nuclear bomb has a light blinking on the side, showing that it will soon explode.  You should probably get far, far away from it."
+msgstr "이 초소형 핵폭탄의 측면에는 불빛이 깜빡이고 있는데, 이는 곧 폭발할 것임을 나타냅니다.  이것에서 아주, 아주 멀리 떨어져 있는 편이 좋을 겁니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "electro sapper"
+msgid_plural "electro sappers"
+msgstr[0] "전자 교란기"
+
+#. ~ Use action msg for {'str': 'electro sapper'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You pull the pin on the electro sapper."
+msgstr "전자 교란기의 핀을 당겼다."
+
+#. ~ Description for {'str': 'electro sapper'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "Place on enemy buildings to disable and slowly drain away its health.  Placing a sapper does not remove your disguise."
+msgstr "적의 건물 위에 배치하면 해당 건물을 무력화하고 체력을 서서히 깎아낼 수 있습니다.  새퍼를 배치해도 위장 상태는 유지됩니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active electro sapper"
+msgid_plural "active electro sappers"
+msgstr[0] "활성화된 전자 교란기"
+
+#. ~ Use action no_deactivate_msg for {'str': 'active electro sapper'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You've already pulled the %s's pin, try throwing it instead."
+msgstr "전자 교란기의 핀이 이미 뽑혀, 곧 터질것이니 얼른 던지는 것이 좋다."
+
+#. ~ Description for {'str': 'active electro sapper'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This electro sapper is active, and will shortly detonate, creating a small EMP field that damages robots and drains bionic energy.  You may not want to be holding it much longer."
+msgstr "이 전기 지뢰는 활성 상태이며, 곧 폭발하여 로봇에게 피해를 주고 생체 에너지를 소모시키는 작은 EMP 장을 생성할 것입니다.  더 이상 이 지뢰를 들고 있지는 않는 편이 좋을 것입니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "red-tape recorder"
+msgid_plural "red-tape recorders"
+msgstr[0] "관료주의 녹음기"
+
+#. ~ Use action msg for {'str': 'red-tape recorder'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You pull the pin on the red-tape recorder."
+msgstr "관료주의 녹음기의 핀을 당겼다."
+
+#. ~ Description for {'str': 'red-tape recorder'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "Place on enemy buildings to reverse their sides.  Placing a sapper does not remove your disguise."
+msgstr "적의 건물 위에 배치하여 적의 편을 바꾸세요.  새퍼를 배치해도 위장 상태는 유지됩니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active red-tape recorder"
+msgid_plural "active red-tape recorders"
+msgstr[0] "관료주의 녹음기 (켜짐)"
+
+#. ~ Description for {'str': 'active red-tape recorder'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "This red-tape recorder is active, and will soon detonate, releasing a control wave that temporarily converts robots to your side."
+msgstr "이 관료주의 녹음기는 현재 작동 중이며, 곧 폭발하여 로봇들을 일시적으로 당신 편으로 끌어들이는 제어 파동을 방출할 것입니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
 msgid "shootable grenade"
 msgid_plural "shootable grenades"
 msgstr[0] "슬링 투척형 수류탄"
@@ -48516,6 +49459,111 @@ msgstr[0] "슬링 투척형 무연화약 폭탄"
 #: .\ZhighWeapons\ZhighThrowing.json
 msgid "A powder charge modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
 msgstr "금속 조각들로 개조된 무연화약 폭탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable heal gas grenade"
+msgid_plural "shootable heal gas grenades"
+msgstr[0] "슬링 투척형 치료 가스 수류탄"
+
+#. ~ Description for {'str': 'shootable heal gas grenade'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A heal gas grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 치료 가스 수류탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable makeshift smoke bomb"
+msgid_plural "shootable makeshift smoke bombs"
+msgstr[0] "슬링 투척형 수제 연막탄"
+
+#. ~ Description for {'str': 'shootable makeshift smoke bomb'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A makeshift smoke bomb modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 수제 연막탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable impact greande"
+msgid_plural "shootable impact greandes"
+msgstr[0] "슬링 투척형 충격 수류탄"
+
+#. ~ Description for {'str': 'shootable impact greande'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "An impact grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 충격 수류탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable Holy Hand Grenade of Antioch"
+msgid_plural "shootable Holy Hand Grenade of Antiochs"
+msgstr[0] "슬링 투척형 안티오크의 성스러운 수류탄"
+
+#. ~ Description for {'str': 'shootable Holy Hand Grenade of Antioch'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A Holy Hand Grenade of Antioch modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 안티오크의 성스러운 수류탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#. ~ Description for {'str': 'shootable dynamite'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A dynamite bundle modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 다이너마이트 묶음으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable modified 40mm grenade"
+msgid_plural "shootable modified 40mm grenades"
+msgstr[0] "슬링 투척형 개조된 40mm 수류탄"
+
+#. ~ Description for {'str': 'shootable modified 40mm grenade'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A modified 40mm grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 40mm 수류탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable sanguine grenade"
+msgid_plural "shootable sanguine grenades"
+msgstr[0] "슬링 투척형 혈액 수류탄"
+
+#. ~ Description for {'str': 'shootable sanguine grenade'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A sanguine grenade modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 혈액 수류탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable improvised foamcrete canister"
+msgid_plural "shootable improvised foamcrete canisters"
+msgstr[0] "슬링 투척형 급조 폼크리트 용기"
+
+#. ~ Description for {'str': 'shootable improvised foamcrete canister'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "An improvised foamcrete canister modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 급조 폼크리트 용기로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable micronuke"
+msgid_plural "shootable micronukes"
+msgstr[0] "슬링 투척형 초소형핵"
+
+#. ~ Description for {'str': 'shootable micronuke'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A micronuke modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 초소형핵 수류탄으로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable electro sapper"
+msgid_plural "shootable electro sappers"
+msgstr[0] "슬링 투척형 전자 교란기"
+
+#. ~ Description for {'str': 'shootable electro sapper'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "An electro sapper modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 전자 교란기로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable red-tape recorder"
+msgid_plural "shootable red-tape recorders"
+msgstr[0] "슬링 투척형 관료주의 녹음기"
+
+#. ~ Description for {'str': 'shootable red-tape recorder'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "A red-tape recorder modified with some steel scraps, which makes you to throw this (using a staff sling) at a longer range."
+msgstr "금속 조각들로 개조된 관료주의 녹음기로, 스태프 슬링 등을 사용해서 더 멀리까지 던질 수 있습니다."
 
 #: .\ZhighWeapons\ZhighTraps.json
 msgid "flare trap"
@@ -50220,6 +51268,22 @@ msgstr[0] "베테랑 생존자 좀비"
 msgid "This zombie once was a survivor like you, and a pretty good one at that.  Unfortunately they didn't make it, despite the custom-made, heavy armor pieces they wear and the gear that they are still lugging around."
 msgstr "한때 당신과 같은 생존자였으며 꽤 잘 살아온 것 같습니다.  불행히도, 수제작한 무거운 갑옷 쪼가리와 여전히 짊어지고 다니는 풍족한 장비에도 불구하고 안일사 당한 것 같습니다."
 
+#, fuzzy
+#~| msgid ""
+#~| "A stout rebar tonfa handmade by a survivor.  Originally an Okinawan weapon, it consists of a stick with a perpendicular handle with a spike attached a third of the way down its length.  Could use as an improvised axe if "
+#~| "needed, like that tough guy from a korean webtoon."
+#~ msgid "A stout wooden truncheon of the sort commonly employed by police.  Originally an Okinawan weapon, it consists of a carved stick with a perpendicular handle attached a third of the way down its length."
+#~ msgstr "생존자가 수제작한 철골 경찰봉.  일본의 오키나와에서 유래한 무기, 삼분의 일 지점에 수직 손잡이가 달려있다.  한국 웹툰에 나온 그 캐릭터처럼 도끼같이 휘두를 수 있습니다."
+
+#~ msgid "engine noise"
+#~ msgstr "엔진 소리"
+
+#~ msgid "Makes engine noise at your location"
+#~ msgstr "당신 위치에 엔진 소리 생성"
+
+#~ msgid "You hear some engine noise from your location!"
+#~ msgstr "당신의 위치에서 엔진 소리를 듣습니다!"
+
 #~ msgid "Clean the data from the SD cards and give extra two."
 #~ msgstr "이전에 받았던 SD카드의 데이터를 지운 뒤 두 개를 더 넘기세요."
 
@@ -50249,14 +51313,6 @@ msgstr "한때 당신과 같은 생존자였으며 꽤 잘 살아온 것 같습�
 
 #~ msgid "This is a military-grade fragmentary hand grenade.  Use this item to pull the pin and light the fuse.  You will then have five turns before it explodes; throwing it would be a good idea."
 #~ msgstr "이것은 군용 파편 수류탄입니다.  이 아이템의 안전핀을 뽑고 도화선에 불을 붙이세요.  그러면 폭발하기까지 5턴의 시간이 주어지므로, 던져버리는 것이 좋습니다."
-
-#~ msgid "stun grenade"
-#~ msgid_plural "stun grenades"
-#~ msgstr[0] "충격 수류탄"
-
-#~ msgid "active stun grenade"
-#~ msgid_plural "active stun grenades"
-#~ msgstr[0] "충격 수류탄 (켜짐)"
 
 #~ msgid "SIG MCX"
 #~ msgid_plural "SIG MCXs"
@@ -50316,9 +51372,6 @@ msgstr "한때 당신과 같은 생존자였으며 꽤 잘 살아온 것 같습�
 #~ msgid_plural "Vektorline S-32 magazines"
 #~ msgstr[0] "벡터라인 S-32 탄창"
 
-#~ msgid "You turn the helmet on."
-#~ msgstr "헬멧의 전원을 켰다."
-
 #~ msgid "The helmet's batteries are dead."
 #~ msgstr "헬멧의 배터리가 다 닳았다."
 
@@ -50345,10 +51398,6 @@ msgstr "한때 당신과 같은 생존자였으며 꽤 잘 살아온 것 같습�
 #~ msgctxt "scen_desc_female"
 #~ msgid "You've attracted the attention of living dead, but you escaped the horde somehow and arrived at a bunker-like school."
 #~ msgstr "살아있는 시체들의 관심을 끌었지만, 어떻게든 그 무리들에서 벗어나서 벙커같은 학교 안에 도착할 수 있었습니다."
-
-#~ msgid "akimbo revolver shotgun"
-#~ msgid_plural "akimbo revolver shotguns"
-#~ msgstr[0] "아킴보 리볼버 산탄총"
 
 #~ msgid "revolver shotgun"
 #~ msgid_plural "revolver shotguns"

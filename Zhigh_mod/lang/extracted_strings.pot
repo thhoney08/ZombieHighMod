@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zhigh_Mod\n"
-"POT-Creation-Date: 2026-11-08 11:12-0600\n"
+"POT-Creation-Date: 2026-12-26 14:05+0900\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -859,6 +859,19 @@ msgid ""
 msgstr ""
 
 #: .\ZhighArmor.json
+msgid "samo"
+msgid_plural "samos"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'samo'}
+#: .\ZhighArmor.json
+msgid ""
+"A black cap with a round top and two flat wings on the back of them.  "
+"Traditionally worn by various high rank officers from various parts of Asia."
+msgstr ""
+
+#: .\ZhighArmor.json
 msgid "huklip"
 msgid_plural "huklips"
 msgstr[0] ""
@@ -1320,9 +1333,16 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. ~ Description for {'str': 'santa hat'}
+#. ~ Description for {'str': 'ded moroz hat'}
 #: .\ZhighArmor.json
 msgid "A snug-fitting cotton hat.  Quite warm and perfect for holidays."
 msgstr ""
+
+#: .\ZhighArmor.json
+msgid "ded moroz hat"
+msgid_plural "ded moroz hats"
+msgstr[0] ""
+msgstr[1] ""
 
 #: .\ZhighArmor.json
 msgid "arm pouch"
@@ -1471,11 +1491,15 @@ msgstr[1] ""
 #. ~ Use action menu_text for {'str': 'aimframe (aiming Mode)', 'str_pl':
 #. 'aimframes (aiming Mode)'}.
 #. ~ Use action menu_text for {'str': 'fan (on)', 'str_pl': 'fans (on)'}.
+#. ~ Use action menu_text for {'str': 'noise grenade (on)', 'str_pl': 'noise
+#. grenades (on)'}.
 #. ~ Use action menu_text for {'str': 'cordless drill (on)'}.
 #. ~ Use action menu_text for {'str': 'gps pinpointer (on)'}.
 #. ~ Use action menu_text for {'str': 'military gps pinpointer (on)'}.
 #. ~ Use action menu_text for {'str': 'crank flashlight (on)', 'str_pl':
 #. 'crank flashlights (on)'}.
+#. ~ Use action menu_text for {'str': 'limelight (on)', 'str_pl': 'limelight
+#. (on)'}.
 #. ~ Use action menu_text for {'str': 'pair of shock knuckles (on)', 'str_pl':
 #. 'pairs of shock knuckles (on)'}.
 #. ~ Use action menu_text for {'str': 'light baton (on)'}.
@@ -2481,7 +2505,8 @@ msgid "A stick with a paper lantern on it.  Fragile but fancy."
 msgstr ""
 
 #. ~ Use action msg for {'str': 'paper lantern'}.
-#: .\ZhighArmor.json
+#. ~ Use action msg for {'str': 'limelight (on)', 'str_pl': 'limelight (on)'}.
+#: .\ZhighArmor.json .\ZhighItems.json
 msgid "The lantern is extinguished."
 msgstr ""
 
@@ -6024,6 +6049,12 @@ msgid_plural "nomex golf caps"
 msgstr[0] ""
 msgstr[1] ""
 
+#: .\ZhighArmor.json
+msgid "enhanced kevlar vest"
+msgid_plural "enhanced kevlar vests"
+msgstr[0] ""
+msgstr[1] ""
+
 #: .\ZhighBionics.json
 msgid "bionic knuckle"
 msgid_plural "bionic knuckles"
@@ -6257,8 +6288,8 @@ msgstr[1] ""
 msgid "this a pseudo item"
 msgstr ""
 
-#: .\ZhighBionics.json .\ZhighWeapons\ZhighGunmods.json
-#: .\ZhighWeapons\ZhighRanged.json
+#: .\ZhighBionics.json .\ZhighWeapons\ZhighAkim.json
+#: .\ZhighWeapons\ZhighGunmods.json .\ZhighWeapons\ZhighRanged.json
 msgid "3 rd."
 msgstr ""
 
@@ -7211,6 +7242,7 @@ msgstr ""
 #. ~ Description for pulling II
 #. ~ Description for pushing
 #. ~ Description for .
+#. ~ Description for {'str': 'radio shout'}
 #. ~ Description for heal gas grenade
 #. ~ Description for armed heal gas grenade
 #. ~ Description for {'str': 'Flare trap Trigger'}
@@ -8629,6 +8661,19 @@ msgid ""
 "in touch with your inner child much more than before!"
 msgstr ""
 
+#: .\ZhighFoods.json
+msgid "vodka martini"
+msgid_plural "vodka martinis"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for vodka martini
+#: .\ZhighFoods.json
+msgid ""
+"This is a popular cocktail made with vodka and dry vermouth.  Shaken, not "
+"stirred.  Although you look like you don't give a damn."
+msgstr ""
+
 #. ~ Please leave anything in <angle brackets> unchanged.
 #: .\ZhighFurn.json
 msgid ""
@@ -9832,6 +9877,30 @@ msgid_plural "noise grenades (on)"
 msgstr[0] ""
 msgstr[1] ""
 
+#. ~ Use action noise_message for {'str': 'noise grenade (on)', 'str_pl':
+#. 'noise grenades (on)'}.
+#: .\ZhighItemRemake.json
+msgid "the crackling of noise grenades."
+msgstr ""
+
+#. ~ Use action msg for {'str': 'noise grenade (off)', 'str_pl': 'noise
+#. grenades (off)'}.
+#: .\ZhighItemRemake.json
+msgid "You turn the noise grenade on."
+msgstr ""
+
+#. ~ Use action need_charges_msg for {'str': 'noise grenade (off)', 'str_pl':
+#. 'noise grenades (off)'}.
+#: .\ZhighItemRemake.json
+msgid "The noise grenade's batteries are dead."
+msgstr ""
+
+#. ~ Use action msg for {'str': 'noise grenade (on)', 'str_pl': 'noise
+#. grenades (on)'}.
+#: .\ZhighItemRemake.json
+msgid "You turn the noise grenade off."
+msgstr ""
+
 #: .\ZhighItemRemake.json
 msgid "heavy crossbow"
 msgid_plural "heavy crossbows"
@@ -10230,6 +10299,24 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: .\ZhighItemRemake.json
+msgid ".30-06 Springfield ammo belt"
+msgid_plural ".30-06 Springfield ammo belts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
+msgid "7.62x54mmR ammo belt"
+msgid_plural "7.62x54mmR ammo belts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
+msgid "25x137mm ammo belt"
+msgid_plural "25x137mm ammo belts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
 msgid "shotshell belt"
 msgid_plural "shotshell belts"
 msgstr[0] ""
@@ -10507,6 +10594,11 @@ msgstr[1] ""
 #. ~ Use action msg for {'str': 'cordless drill (on)'}.
 #: .\ZhighItemRemake.json
 msgid "You turn the drill off."
+msgstr ""
+
+#. ~ Use action noise_message for {'str': 'cordless drill (on)'}.
+#: .\ZhighItemRemake.json
+msgid "a drill growling."
 msgstr ""
 
 #. ~ Description for {'str': 'cordless drill (on)'}
@@ -11493,6 +11585,36 @@ msgid_plural "grip hooks"
 msgstr[0] ""
 msgstr[1] ""
 
+#: .\ZhighItemRemake.json
+msgid "Hellfire missile rack"
+msgid_plural "Hellfire missile rack"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
+msgid "Kriss Vector 9mm"
+msgid_plural "Kriss Vector 9mms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
+msgid "KRISS Vector .40 S&W"
+msgid_plural "KRISS Vector .40 S&Ws"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
+msgid "TDI Vector"
+msgid_plural "TDI Vectors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighItemRemake.json
+msgid "clown suit"
+msgid_plural "clown suits"
+msgstr[0] ""
+msgstr[1] ""
+
 #: .\ZhighItems.json
 msgid "umbrella, closed"
 msgid_plural "umbrella, closeds"
@@ -12227,6 +12349,9 @@ msgstr[1] ""
 #. ~ Use action menu_text for {'str': 'heal grenade'}.
 #. ~ Use action menu_text for {'str': 'improvised fuel bottle'}.
 #. ~ Use action menu_text for {'str': 'improvised sticky fuel bottle'}.
+#. ~ Use action menu_text for {'str': 'improvised foamcrete canister'}.
+#. ~ Use action menu_text for {'str': 'electro sapper'}.
+#. ~ Use action menu_text for {'str': 'red-tape recorder'}.
 #: .\ZhighItems.json .\ZhighWeapons\ZhighThrowing.json
 msgid "Pull pin"
 msgstr ""
@@ -12267,6 +12392,9 @@ msgstr[1] ""
 #. bottle'}.
 #. ~ Use action no_deactivate_msg for {'str': 'active improvised sticky fuel
 #. bottle'}.
+#. ~ Use action no_deactivate_msg for {'str': 'active improvised foamcrete
+#. canister'}.
+#. ~ Use action no_deactivate_msg for {'str': 'active red-tape recorder'}.
 #: .\ZhighItems.json .\ZhighWeapons\ZhighThrowing.json
 msgid "You've already pulled the %s's pin; try throwing it instead."
 msgstr ""
@@ -13009,6 +13137,58 @@ msgstr[1] ""
 msgid ""
 "Bamboo stickss, bundled tightly together for storage.  Activate or "
 "disassemble to unpack."
+msgstr ""
+
+#: .\ZhighItems.json
+msgid "gasoline lantern (off)"
+msgid_plural "gasoline lanterns (off)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Use action msg for {'str': 'gasoline lantern (off)', 'str_pl': 'gasoline
+#. lanterns (off)'}.
+#: .\ZhighItems.json
+msgid "You turn the lamp on."
+msgstr ""
+
+#. ~ Use action need_charges_msg for {'str': 'gasoline lantern (off)',
+#. 'str_pl': 'gasoline lanterns (off)'}.
+#: .\ZhighItems.json
+msgid "The lamp is empty."
+msgstr ""
+
+#. ~ Description for {'str': 'gasoline lantern (off)', 'str_pl': 'gasoline
+#. lanterns (off)'}
+#: .\ZhighItems.json
+msgid ""
+"This is a small gasoline powered lantern.  It does not provide much light, "
+"but it lasts a long time.  Use it to turn it on."
+msgstr ""
+
+#: .\ZhighItems.json
+msgid "limelight (on)"
+msgid_plural "limelight (on)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'limelight (on)', 'str_pl': 'limelight (on)'}
+#: .\ZhighItems.json
+msgid ""
+"This is a small gasoline powered lantern.  It does not provide much light, "
+"but it lasts a long time.  It is turned on.  Use it to turn it off."
+msgstr ""
+
+#: .\ZhighItems.json
+msgid "debug multi cooker"
+msgid_plural "debug multi cookers"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'debug multi cooker'}
+#: .\ZhighItems.json
+msgid ""
+"A professional-grade multi-cooker, with a battery slot for camping trips or "
+"tailgating. This has been tinkered with."
 msgstr ""
 
 #: .\ZhighMartialArts.json
@@ -16856,6 +17036,24 @@ msgid_plural "Kevlar feral hulk demolishers"
 msgstr[0] ""
 msgstr[1] ""
 
+#: .\ZhighMonsters.json
+msgid "Kevlar feral hulk heavy gunner"
+msgid_plural "Kevlar feral hulk heavy gunners"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighMonsters.json
+msgid "Kevlar feral hulk anti-tanker"
+msgid_plural "Kevlar feral hulk anti-tankers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighMonsters.json
+msgid "Kevlar feral hulk dazzler"
+msgid_plural "Kevlar feral hulk dazzlers"
+msgstr[0] ""
+msgstr[1] ""
+
 #: .\ZhighMutations.json
 msgid "Hair: MJ"
 msgstr ""
@@ -17568,6 +17766,15 @@ msgstr ""
 #. ~ Description for {'str': 'Hair style: powdered wig'}
 #: .\ZhighMutations.json
 msgid "Powdered wig, just as the founding fathers intended."
+msgstr ""
+
+#: .\ZhighMutations.json
+msgid "Hair style: rolled high"
+msgstr ""
+
+#. ~ Description for {'str': 'Hair style: rolled high'}
+#: .\ZhighMutations.json
+msgid "High rolled up hair, as Korean ancestors did."
 msgstr ""
 
 #: .\ZhighMutations.json
@@ -19725,6 +19932,34 @@ msgid ""
 "By the studies that you took back in university, you could make some freeze "
 "guns and grenades.  You cannot kill them directly, but these are still "
 "better than nothing!"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Cryomancer"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Cryomancer"
+msgstr ""
+
+#. ~ Profession (male Student - Cryomancer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"You 'stole' some blueprints from your teacher that you could make some "
+"freeze guns and grenades.  You cannot kill them directly, but these are "
+"still better than nothing!"
+msgstr ""
+
+#. ~ Profession (female Student - Cryomancer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"You 'stole' some blueprints from your teacher that you could make some "
+"freeze guns and grenades.  You cannot kill them directly, but these are "
+"still better than nothing!"
 msgstr ""
 
 #: .\ZhighProfession.json
@@ -26781,6 +27016,174 @@ msgid ""
 "patterned haori cloaks and wielding sharp katanas.  Slashing through dark "
 "corridors with swift breathing techniques and decisive blade work, you sever"
 " the necks of mutated horrors in a single fluid motion."
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Clown"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Clown"
+msgstr ""
+
+#. ~ Profession (male Student - Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"All you ever wanted was to make people laugh.  You were even planning to "
+"drop out from school.  There's precious few balloon animals in your future "
+"now."
+msgstr ""
+
+#. ~ Profession (female Student - Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"All you ever wanted was to make people laugh.  You were even planning to "
+"drop out from school.  There's precious few balloon animals in your future "
+"now."
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Battle Clown"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Battle Clown"
+msgstr ""
+
+#. ~ Profession (male Student - Battle Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"All you ever wanted was to make people laugh.  There's precious gadgets next"
+" to you now.  Time to terrify people."
+msgstr ""
+
+#. ~ Profession (female Student - Battle Clown) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"All you ever wanted was to make people laugh.  There's precious gadgets next"
+" to you now.  Time to terrify people."
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Farmer"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Farmer"
+msgstr ""
+
+#. ~ Profession (male Student - Farmer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"You tend the overgrown campus greenhouses and hidden garden plots, turning "
+"barren soil into vital food supplies.  Armed with heavy pitchforks and "
+"sturdy farming tools, you defend your crops from wandering infected while "
+"keeping your fellow survivors well-fed."
+msgstr ""
+
+#. ~ Profession (female Student - Farmer) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"You tend the overgrown campus greenhouses and hidden garden plots, turning "
+"barren soil into vital food supplies.  Armed with heavy pitchforks and "
+"sturdy farming tools, you defend your crops from wandering infected while "
+"keeping your fellow survivors well-fed."
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Chef"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Chef"
+msgstr ""
+
+#. ~ Profession (male Student - Chef) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"Bork bork!  Years in the kitchen have left you carrying a prodigious bulk, "
+"but you managed to escape the carnage with a butcher's knife and only a "
+"small collection of stains on your uniform."
+msgstr ""
+
+#. ~ Profession (female Student - Chef) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"Bork bork!  Years in the kitchen have left you carrying a prodigious bulk, "
+"but you managed to escape the carnage with a butcher's knife and only a "
+"small collection of stains on your uniform."
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_male"
+msgid "Student - Tailor"
+msgstr ""
+
+#: .\ZhighProfession.json
+msgctxt "profession_female"
+msgid "Student - Tailor"
+msgstr ""
+
+#. ~ Profession (male Student - Tailor) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_male"
+msgid ""
+"Tailoring may not seem like the most useful skill when the world has ended."
+"  Most people wouldn't expect a simple tailor to live long.  This is your "
+"opportunity to prove them wrong."
+msgstr ""
+
+#. ~ Profession (female Student - Tailor) description
+#: .\ZhighProfession.json
+msgctxt "prof_desc_female"
+msgid ""
+"Tailoring may not seem like the most useful skill when the world has ended."
+"  Most people wouldn't expect a simple tailor to live long.  This is your "
+"opportunity to prove them wrong."
+msgstr ""
+
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "profession_male"
+msgid "Chemistry Teacher"
+msgstr ""
+
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "profession_female"
+msgid "Chemistry Teacher"
+msgstr ""
+
+#. ~ Profession (male Chemistry Teacher) description
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "prof_desc_male"
+msgid ""
+"You spent years teaching chemistry in a classroom, until the Cataclysm "
+"stripped away every rule and limit. Now your lab knowledge and cold "
+"calculation are all that stand between you and the end."
+msgstr ""
+
+#. ~ Profession (female Chemistry Teacher) description
+#: .\ZhighProfession.json .\ZhighProfession2.json
+msgctxt "prof_desc_female"
+msgid ""
+"You spent years teaching chemistry in a classroom, until the Cataclysm "
+"stripped away every rule and limit. Now your lab knowledge and cold "
+"calculation are all that stand between you and the end."
 msgstr ""
 
 #: .\ZhighProfession.json
@@ -35012,6 +35415,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. ~ Description for {'str': 'akimbo .38/.357 6-round speedloader'}
+#. ~ Description for {'str': 'akimbo .38/.357 8-round speedloader'}
 #: .\ZhighWeapons\ZhighAkim.json
 msgid ""
 "This speedloader can hold 6 rounds of .357 Magnum or .38 Special and quickly"
@@ -35057,6 +35461,24 @@ msgid ""
 " the Redhawk offers very sturdy construction, with an appearance that is "
 "reminiscent of \"Wild West\" revolvers.  Now comes in two."
 msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo S&W M327 TRR8"
+msgid_plural "akimbo S&W M327 TRR8s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A eight-round .38 revolver sold by Smith & Wesson.  It features a fixed rear"
+" sight and a reinforced frame, suitable for pointman.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo .38/.357 8-round speedloader"
+msgid_plural "akimbo .38/.357 8-round speedloaders"
+msgstr[0] ""
+msgstr[1] ""
 
 #: .\ZhighWeapons\ZhighAkim.json
 msgid "akimbo S&W 500"
@@ -35652,6 +36074,16 @@ msgid ""
 "A percussion cap fired shotgun, most likely a modern reproduction.  Favored "
 "over flintlocks for modern day blackpowder hunting, this one is chambered in"
 " .62 caliber or 20 gauge.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo single shot paintball pistol"
+msgid_plural "akimbo single shot paintball pistols"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "A harmless pistol that shoots small paintballs.  Now comes in two."
 msgstr ""
 
 #: .\ZhighWeapons\ZhighAkim.json
@@ -37660,6 +38092,232 @@ msgid ""
 "Praiyachat."
 msgstr ""
 
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW underbarrel laser sight"
+msgid_plural "akimbo LW underbarrel laser sight"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of Leadworks built-in visible-light lasers that mount under firearms'"
+" barrels to enhance ease and speed of target acquisition.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW forward grip"
+msgid_plural "akimbo LW forward grip"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of Leadworks built-in grips placed forward on the barrels allow for "
+"greater control.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW bipod"
+msgid_plural "akimbo LW bipod"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of Leadworks built-in bipods designed to provide forward rests and "
+"reduce motion.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW underslung shotgun"
+msgid_plural "akimbo LW underslung shotgun"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of Leadworks built-in minimalist pump action shotgun modules.  Now "
+"comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW GLM"
+msgid_plural "akimbo LW GLM"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of Leadworks built-in Grenade Launcher Modules in a very small "
+"package.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW gyroscopic stabilizer"
+msgid_plural "akimbo LW gyroscopic stabilizer"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of advanced Leadworks built-in gyroscopic stabilizers.  Now comes in "
+"two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-5 speedloader"
+msgid_plural "akimbo LW-5 speedloader"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str_sp': 'akimbo LW-5 speedloader'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of speedloaders made by Leadworks for use with akimbo L2037 Backup "
+"revolvers, holding up to 10 rounds of .223 in total.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo .460 6-round speedloader"
+msgid_plural "akimbo .460 6-round speedloader"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str_sp': 'akimbo .460 6-round speedloader'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of speedloaders made by Leadworks for use with akimbo L2031 Enforcer "
+"revolvers, holding up to 12 rounds of .460 or .45 in total.  Now comes in "
+"two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-12 magazine"
+msgid_plural "akimbo LW-12 magazine"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str_sp': 'akimbo LW-12 magazine'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of 12-round polymer magazines for use with akimbo Leadworks LLC "
+"L39-460 and L39B-45 pistols.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-7 speedloader"
+msgid_plural "akimbo LW-7 speedloader"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str_sp': 'akimbo LW-7 speedloader'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of speedloaders made by Leadworks for use with akimbo L2032 Lookout "
+"revolvers, holding up to 14 rounds of 9x19mm in total.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo LW-21 magazine"
+msgid_plural "akimbo LW-21 magazine"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str_sp': 'akimbo LW-21 magazine'}
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of 21-round polymer magazines for akimbo Leadworks LLC 9x19mm "
+"firearms.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39"
+msgid_plural "akimbo L39"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of semiautomatic 9x19mm handguns introduced by Leadworks LLC's, L39 "
+"provides accurate single-shot placement in a very robust frame with built in"
+" red dot and laser sights.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39-460"
+msgid_plural "akimbo L39-460"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"Developed as a testament to the L39 family of pistols' strength, this hefty "
+"pair of pistols chambers powerful .460 Rowland and can also fire normal "
+".45ACP.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39B"
+msgid_plural "akimbo L39B"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of selective-firing 9x19mm handguns introduced by Leadworks LLC's, "
+"L39B provides accurate single-shot placement as well as controllable short-"
+"range firepower with its three-round burst mode.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L39B-45"
+msgid_plural "akimbo L39B-45"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"Developed from the .460 Rowland semi-autos, this pair of L39B-45 machine "
+"pistols is intended for .45ACP and retains .460 Rowland capability.  Now "
+"comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L2031 Enforcer"
+msgid_plural "akimbo L2031 Enforcer"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of \"autorevolver\" six-shooters from Leadworks LLC, chambered in "
+".460 Rowland and .45 ACP.  Now comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L2037 Backup"
+msgid_plural "akimbo L2037 Backup"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of massive 5.56 NATO autorevolver \"sidearms\" from Leadworks.  Now "
+"comes in two."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid "akimbo L2032 Lookout"
+msgid_plural "akimbo L2032 Lookout"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighAkim.json
+msgid ""
+"A pair of 9x19mm autorevolvers from Leadworks LLC, reworked from the "
+"Enforcer to hold seven rounds each.  Now comes in two."
+msgstr ""
+
 #: .\ZhighWeapons\ZhighAmmo.json
 msgid "cannon mininuke shell"
 msgid_plural "cannon mininuke shells"
@@ -38235,6 +38893,19 @@ msgid ""
 msgstr ""
 
 #: .\ZhighWeapons\ZhighAmmo.json
+msgid "12ga droneshot"
+msgid_plural "12ga droneshots"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': '12ga droneshot'}
+#: .\ZhighWeapons\ZhighAmmo.json
+msgid ""
+"Weak shotgun ammunition, based on conventional birdshot.  Designed for "
+"hunting drones and manhacks, its applications in combat are very limited."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighAmmo.json
 msgid "fire extinguisher powder"
 msgid_plural "fire extinguisher powders"
 msgstr[0] ""
@@ -38401,9 +39072,16 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. ~ Description for {'str_sp': 'big bearings'}
+#. ~ Description for {'str_sp': 'superalloy big bearings'}
 #: .\ZhighWeapons\ZhighAmmo.json
 msgid "A big ball bearing, useful as ammunition for slings."
 msgstr ""
+
+#: .\ZhighWeapons\ZhighAmmo.json
+msgid "superalloy big bearings"
+msgid_plural "superalloy big bearings"
+msgstr[0] ""
+msgstr[1] ""
 
 #: .\ZhighWeapons\ZhighAmmo.json
 msgid "paint water"
@@ -38687,7 +39365,9 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. ~ Use action no_deactivate_msg for active aerial bombardment signal flare.
-#: .\ZhighWeapons\ZhighAmmo.json
+#. ~ Use action no_deactivate_msg for {'str': 'micronuke (armed)', 'str_pl':
+#. 'micronukes (armed)'}.
+#: .\ZhighWeapons\ZhighAmmo.json .\ZhighWeapons\ZhighThrowing.json
 msgid "You've already set the %s's timer, you might want to get away from it."
 msgstr ""
 
@@ -38712,6 +39392,13 @@ msgstr ""
 #. 'str_pl': 'active paintball cluster grenades'}.
 #. ~ Use action sound_msg for {'str': 'active improvised fuel bottle'}.
 #. ~ Use action sound_msg for {'str': 'active improvised sticky fuel bottle'}.
+#. ~ Use action sound_msg for {'str': 'active sanguine grenade', 'str_pl':
+#. 'active sanguine grenades'}.
+#. ~ Use action sound_msg for {'str': 'active improvised foamcrete canister'}.
+#. ~ Use action sound_msg for {'str': 'micronuke (armed)', 'str_pl':
+#. 'micronukes (armed)'}.
+#. ~ Use action sound_msg for {'str': 'active electro sapper'}.
+#. ~ Use action sound_msg for {'str': 'active red-tape recorder'}.
 #: .\ZhighWeapons\ZhighAmmo.json .\ZhighWeapons\ZhighThrowing.json
 msgid "Tick."
 msgstr ""
@@ -43679,6 +44366,18 @@ msgid ""
 msgstr ""
 
 #: .\ZhighWeapons\ZhighGunmods.json
+msgid "underbarrel bb gun"
+msgid_plural "underbarrel bb guns"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid ""
+"A bb gun, which could be used for fun.  Thanks to it's small size, this "
+"could be attached to every type of guns."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
 msgid "underbarrel chemical blaster"
 msgid_plural "underbarrel chemical blasters"
 msgstr[0] ""
@@ -44250,6 +44949,58 @@ msgid ""
 "you to instantly clear heavily fortified rooms with devastating area-of-"
 "effect firepower.  This one was modified and customized to mount on pretty "
 "much any weapon other than pistols and pump-action guns, if you so want."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "buttstock shell bandolier"
+msgid_plural "buttstock shell bandoliers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "A stock accessory for manual firearms for faster reload."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "advanced homemade suppressor"
+msgid_plural "advanced homemade suppressors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid ""
+"A homemade suppressor made from a pipe, some cloth, and improvised wipe "
+"media.  For as long as the wipes hold up, it will reduce the amount of noise"
+" and muzzle flash generated by the report of a firearm by a decent amount, "
+"and a bit more with subsonic ammunition.  Gunfire is extremely loud and can "
+"damage your hearing without protection; a suppressor will bring the loudness"
+" of a report down to generally safe levels, as well as slightly reducing "
+"recoil.  This simple suppressor is large."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "KRISS Super V stock"
+msgid_plural "KRISS Super V stocks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgid "A special stock for KRISS vector."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgctxt "gun_type_type"
+msgid "TDI"
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgctxt "gun_type_type"
+msgid "kriss_vector_9mm"
+msgstr ""
+
+#: .\ZhighWeapons\ZhighGunmods.json
+msgctxt "gun_type_type"
+msgid "kriss_vector"
 msgstr ""
 
 #: .\ZhighWeapons\ZhighMelee.json
@@ -49284,6 +50035,103 @@ msgid_plural "grip claws"
 msgstr[0] ""
 msgstr[1] ""
 
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "blade of marseille"
+msgid_plural "blade of marseilles"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'blade of marseille'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"This old-fashioned farming sickle has been carefully rebalanced and "
+"sharpened into a wicked curved weapon.  Once awkward to swing, it now slices"
+" through threats with terrifying speed."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "steel hatchet"
+msgid_plural "steel hatchet"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'steel hatchet', 'str_pl': 'steel hatchet'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"A one-handed hatchet.  Makes a great melee weapon, and is useful both for "
+"chopping things and for use as a hammer.  This one is specially made in "
+"steel, which makes it more durable compared to an average one."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "superalloy hatchet"
+msgid_plural "superalloy hatchet"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'superalloy hatchet', 'str_pl': 'superalloy
+#. hatchet'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"A one-handed hatchet.  Makes a great melee weapon, and is useful both for "
+"chopping things and for use as a hammer.  This one is specially made in "
+"superalloy, which makes it more durable compared to an average one."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "garden trident"
+msgid_plural "garden tridents"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'garden trident'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"A modified rake with several sharp steel spikes on a frame and decent grip."
+"  It's good for catching weapons."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "enhanced nailboard"
+msgid_plural "enhanced nailboards"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'enhanced nailboard'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"A long piece of wood with several nails through one end, wrapped with metal "
+"scraps; essentially a simple mace.  Makes an acceptable melee weapon."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "gavel"
+msgid_plural "gavels"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'gavel'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"A small wooden gavel typically used to call meetings to order and demand "
+"attention.  It is not built for heavy combat, though a solid strike can "
+"still bruise or startle."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighMelee.json
+msgid "southern hospitality"
+msgid_plural "southern hospitalities"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'southern hospitality', 'str_pl': 'southern
+#. hospitalities'}
+#: .\ZhighWeapons\ZhighMelee.json
+msgid ""
+"This common adjustable wrench has been customized and rebalanced to improve "
+"its performance as a weapon."
+msgstr ""
+
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "marble gun"
 msgid_plural "marble guns"
@@ -49590,6 +50438,16 @@ msgstr[1] ""
 
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "A harmless revolver that shoots small paintballs."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "single shot paintball pistol"
+msgid_plural "single shot paintball pistols"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "A harmless pistol that shoots small paintballs."
 msgstr ""
 
 #: .\ZhighWeapons\ZhighRanged.json
@@ -53503,6 +54361,35 @@ msgid ""
 msgstr ""
 
 #: .\ZhighWeapons\ZhighRanged.json
+msgid "victorian brass"
+msgid_plural "victorian brasss"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'victorian brass'}
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"An oversized, heavy-set pneumatic shotgun fitted with ornate brass fittings "
+"and a long, rifled barrel.  While its impact hits no harder than a standard "
+"shotgun, its elongated barrel and steady pressure sustain lethal velocity "
+"over much longer distances."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "survivalist slugger"
+msgid_plural "survivalist sluggers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A rough, makeshift pneumatic shotgun cobbled together from scrap tubing and "
+"mismatched hardware.  Though its crude frame and low pressure deal weaker "
+"damage, its compact build and makeshift loader allow rapid reloads and "
+"surprisingly long reach."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
 msgid "AAI QSPR"
 msgid_plural "AAI QSPR"
 msgstr[0] ""
@@ -54709,19 +55596,6 @@ msgid "Made to make coffee and shoot enemies."
 msgstr ""
 
 #: .\ZhighWeapons\ZhighRanged.json
-msgid "Batstone Model 700"
-msgid_plural "Batstone Model 700s"
-msgstr[0] ""
-msgstr[1] ""
-
-#: .\ZhighWeapons\ZhighRanged.json
-msgid ""
-"A rotary firearm from the 19th Century driving multiple barrels with a hand "
-"crank for sustained fire.  This one is a remake of the old gatling gun, but "
-"chambered in .700 NX."
-msgstr ""
-
-#: .\ZhighWeapons\ZhighRanged.json
 msgid "red rose hairpin"
 msgid_plural "red rose hairpins"
 msgstr[0] ""
@@ -54739,6 +55613,131 @@ msgstr[1] ""
 
 #: .\ZhighWeapons\ZhighRanged.json
 msgid "When imperfect love meets you, it becomes eternal love."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "Batstone Model 700"
+msgid_plural "Batstone Model 700s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A rotary firearm from the 19th Century driving multiple barrels with a hand "
+"crank for sustained fire.  This one is a remake of the old gatling gun, but "
+"chambered in .700 NX."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "rail cannon"
+msgid_plural "rail cannons"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"This overpowered and overengineered variant of the ferromagnetic rail rifle "
+"was designed to deliver electromagnetically-driven obliteration right "
+"through whatever obstacles that lies in front of it, be it buildings, "
+"vehicles or hordes of walking dead.  However, the hefty bulk and weight of "
+"this weapon compared to most contemporary rifles makes it unfeasible to fire"
+" without supporting it properly; not to mention that it consumes UPS charges"
+" at a tremendous rate, making it impractical for use in prolonged "
+"engagements.  Unlike the handheld variant, this weapon has an internal "
+"feeder designed to make reloading easier."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "seungja chongtong"
+msgid_plural "seungja chongtongs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A homemade version of a crude precursor to the shotgun.  Able to fire just "
+"about anything you put down the barrel, but it will degrade pretty quick."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "Chiappa Firearms Little Badger"
+msgid_plural "Chiappa Firearms Little Badgers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A lightweight survival rifle, using a .22 rimfire, and designed to fold for "
+"compact storage.  Produced for light survival and hunting."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "Denel NTW-25"
+msgid_plural "Denel NTW-25s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A massive South African bolt-action anti-materiel sniper rifle based on the "
+"NTW-20 platform, re-chambered and scaled up to fire devastating 25x137mm "
+"autocannon shells.  Equipped with a hydraulic buffer piston, dual dampers, "
+"and a heavy muzzle brake to tame its monstrous recoil, it feeds from a side-"
+"mounted 3-round box magazine.  Despite its incredible accuracy and range, "
+"its immense weight makes deploying the built-in bipod practically mandatory."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "NTW-25 3-round magazine"
+msgid_plural "NTW-25 3-round magazines"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'NTW-25 3-round magazine'}
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A heavy steel 3-round detachable box magazine designed to feed 25x137mm "
+"shells into the side receiver of a Denel NTW-25 anti-materiel rifle."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "KAK kuularuisku"
+msgid_plural "KAK kuularuiskus"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"An AR-15 platform rifle chambered for 7.62x25mm Tokarev ammunition and "
+"adapted to feed from PPSh magazines.  It pairs familiar AR handling and "
+"rifle reach with compact pistol-caliber recoil."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "M3 grease gun"
+msgid_plural "M3 grease guns"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A cheap, mass-produced American submachine gun stamped out of sheet steel "
+"during World War II to replace the expensive Thompson.  Its low rate of fire"
+" makes it easy to control and surprisingly accurate at range, though it "
+"looks more like a mechanic's tool than a firearm."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighRanged.json
+msgid "M3 grease gun magazine"
+msgid_plural "M3 grease gun magazines"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'M3 grease gun magazine'}
+#: .\ZhighWeapons\ZhighRanged.json
+msgid ""
+"A double-stack, single-feed 30-round steel box magazine for the M3 grease "
+"gun."
 msgstr ""
 
 #: .\ZhighWeapons\ZhighSpells.json
@@ -54828,11 +55827,13 @@ msgid "dashing"
 msgstr ""
 
 #. ~ Description for dashing
+#. ~ Description for pulling
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "With some quick skills, you could rush to a place nearby."
 msgstr ""
 
 #. ~ Message for SPELL 'dashing'
+#. ~ Message for SPELL 'pulling'
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "You successfully rush to the place!"
 msgstr ""
@@ -55030,22 +56031,6 @@ msgstr ""
 msgid "Blind the target."
 msgstr ""
 
-#. 
-#. ~ Description for the sound of spell '{'str': 'engine noise'}'
-#: .\ZhighWeapons\ZhighSpells.json
-msgid "engine noise"
-msgstr ""
-
-#. ~ Description for {'str': 'engine noise'}
-#: .\ZhighWeapons\ZhighSpells.json
-msgid "Makes engine noise at your location"
-msgstr ""
-
-#. ~ Message for SPELL '{'str': 'engine noise'}'
-#: .\ZhighWeapons\ZhighSpells.json
-msgid "You hear some engine noise from your location!"
-msgstr ""
-
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "Artifact Summon Giant Wasp Guards"
 msgstr ""
@@ -55081,6 +56066,15 @@ msgstr ""
 #. ~ Message for SPELL 'Instrument damage'
 #: .\ZhighWeapons\ZhighSpells.json
 msgid "Your enemies dance to the music."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighSpells.json
+msgid "radio shout"
+msgstr ""
+
+#. ~ Description for the sound of spell '{'str': 'radio shout'}'
+#: .\ZhighWeapons\ZhighSpells.json
+msgid "a whoosh"
 msgstr ""
 
 #: .\ZhighWeapons\ZhighThrowing.json
@@ -55206,6 +56200,8 @@ msgstr[1] ""
 #. ~ Use action no_deactivate_msg for {'str': 'active heal grenade'}.
 #. ~ Use action no_deactivate_msg for {'str': 'active paintball cluster
 #. grenade', 'str_pl': 'active paintball cluster grenades'}.
+#. ~ Use action no_deactivate_msg for {'str': 'active sanguine grenade',
+#. 'str_pl': 'active sanguine grenades'}.
 #: .\ZhighWeapons\ZhighThrowing.json
 msgid "You've already lit the fuse - get rid of it immediately!"
 msgstr ""
@@ -55334,6 +56330,7 @@ msgstr[1] ""
 #. ~ Use action msg for {'str': 'heal grenade'}.
 #. ~ Use action msg for {'str': 'improvised fuel bottle'}.
 #. ~ Use action msg for {'str': 'improvised sticky fuel bottle'}.
+#. ~ Use action msg for {'str': 'improvised foamcrete canister'}.
 #: .\ZhighWeapons\ZhighThrowing.json
 msgid "You pull the pin on the grenade."
 msgstr ""
@@ -56559,6 +57556,174 @@ msgid ""
 msgstr ""
 
 #: .\ZhighWeapons\ZhighThrowing.json
+msgid "sanguine grenade"
+msgid_plural "sanguine grenades"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Use action menu_text for {'str': 'sanguine grenade', 'str_pl': 'sanguine
+#. grenades'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "Activate sanguine grenade"
+msgstr ""
+
+#. ~ Use action msg for {'str': 'sanguine grenade', 'str_pl': 'sanguine
+#. grenades'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You active the sanguine grenade on.  Throw it!"
+msgstr ""
+
+#. ~ Description for {'str': 'sanguine grenade', 'str_pl': 'sanguine
+#. grenades'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This homemade explosive device is crafted from toy parts and filled with a "
+"cluster of scraps.  Upon detonation, it bursts, temporarily bleeds targets."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active sanguine grenade"
+msgid_plural "active sanguine grenades"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'active sanguine grenade', 'str_pl': 'active
+#. sanguine grenades'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This homemade explosive device is crafted from toy parts and filled with a "
+"cluster of scraps.  Throw it quickly before it blows up."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "improvised foamcrete canister"
+msgid_plural "improvised foamcrete canisters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'improvised foamcrete canister'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This is a hand made foamcrete canister.  Use this item to pull the pin and "
+"light the fuse.  You will then have five turns before it explodes into an "
+"area of foamcrete; throwing it would be a fueld idea."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active improvised foamcrete canister"
+msgid_plural "active improvised foamcrete canisters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'active improvised foamcrete canister'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This is an active improvised foamcrete canister, likely to burst into a wall"
+" of foamcrete any second now.  Better throw it!"
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "micronuke"
+msgid_plural "micronukes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Use action menu_text for {'str': 'micronuke'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "Arm micronuke"
+msgstr ""
+
+#. ~ Description for {'str': 'micronuke'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This is a smaller brother of mininuke, a portable nuclear bomb.  Use it to "
+"activate the timer.  This one can blow a couple of zombies, perfectly, "
+"however.  The perfect 'F you' to your enemies."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "micronuke (armed)"
+msgid_plural "micronukes (armed)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'micronuke (armed)', 'str_pl': 'micronukes
+#. (armed)'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This micro nuclear bomb has a light blinking on the side, showing that it "
+"will soon explode.  You should probably get far, far away from it."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "electro sapper"
+msgid_plural "electro sappers"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Use action msg for {'str': 'electro sapper'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You pull the pin on the electro sapper."
+msgstr ""
+
+#. ~ Description for {'str': 'electro sapper'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"Place on enemy buildings to disable and slowly drain away its health.  "
+"Placing a sapper does not remove your disguise."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active electro sapper"
+msgid_plural "active electro sappers"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Use action no_deactivate_msg for {'str': 'active electro sapper'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You've already pulled the %s's pin, try throwing it instead."
+msgstr ""
+
+#. ~ Description for {'str': 'active electro sapper'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This electro sapper is active, and will shortly detonate, creating a small "
+"EMP field that damages robots and drains bionic energy.  You may not want to"
+" be holding it much longer."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "red-tape recorder"
+msgid_plural "red-tape recorders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Use action msg for {'str': 'red-tape recorder'}.
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "You pull the pin on the red-tape recorder."
+msgstr ""
+
+#. ~ Description for {'str': 'red-tape recorder'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"Place on enemy buildings to reverse their sides.  Placing a sapper does not "
+"remove your disguise."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "active red-tape recorder"
+msgid_plural "active red-tape recorders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'active red-tape recorder'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"This red-tape recorder is active, and will soon detonate, releasing a "
+"control wave that temporarily converts robots to your side."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
 msgid "shootable grenade"
 msgid_plural "shootable grenades"
 msgstr[0] ""
@@ -57102,6 +58267,143 @@ msgstr[1] ""
 msgid ""
 "A powder charge modified with some steel scraps, which makes you to throw "
 "this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable heal gas grenade"
+msgid_plural "shootable heal gas grenades"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable heal gas grenade'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A heal gas grenade modified with some steel scraps, which makes you to throw"
+" this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable makeshift smoke bomb"
+msgid_plural "shootable makeshift smoke bombs"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable makeshift smoke bomb'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A makeshift smoke bomb modified with some steel scraps, which makes you to "
+"throw this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable impact greande"
+msgid_plural "shootable impact greandes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable impact greande'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"An impact grenade modified with some steel scraps, which makes you to throw "
+"this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable Holy Hand Grenade of Antioch"
+msgid_plural "shootable Holy Hand Grenade of Antiochs"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable Holy Hand Grenade of Antioch'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A Holy Hand Grenade of Antioch modified with some steel scraps, which makes "
+"you to throw this (using a staff sling) at a longer range."
+msgstr ""
+
+#. ~ Description for {'str': 'shootable dynamite'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A dynamite bundle modified with some steel scraps, which makes you to throw "
+"this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable modified 40mm grenade"
+msgid_plural "shootable modified 40mm grenades"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable modified 40mm grenade'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A modified 40mm grenade modified with some steel scraps, which makes you to "
+"throw this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable sanguine grenade"
+msgid_plural "shootable sanguine grenades"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable sanguine grenade'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A sanguine grenade modified with some steel scraps, which makes you to throw"
+" this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable improvised foamcrete canister"
+msgid_plural "shootable improvised foamcrete canisters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable improvised foamcrete canister'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"An improvised foamcrete canister modified with some steel scraps, which "
+"makes you to throw this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable micronuke"
+msgid_plural "shootable micronukes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable micronuke'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A micronuke modified with some steel scraps, which makes you to throw this "
+"(using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable electro sapper"
+msgid_plural "shootable electro sappers"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable electro sapper'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"An electro sapper modified with some steel scraps, which makes you to throw "
+"this (using a staff sling) at a longer range."
+msgstr ""
+
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid "shootable red-tape recorder"
+msgid_plural "shootable red-tape recorders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. ~ Description for {'str': 'shootable red-tape recorder'}
+#: .\ZhighWeapons\ZhighThrowing.json
+msgid ""
+"A red-tape recorder modified with some steel scraps, which makes you to "
+"throw this (using a staff sling) at a longer range."
 msgstr ""
 
 #: .\ZhighWeapons\ZhighTraps.json

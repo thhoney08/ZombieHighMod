@@ -2339,6 +2339,13 @@
     "price_postapoc": "1550 cent",
     "use_action": "TAZER",
     "qualities": [ [ "CUT", 1 ], [ "CUT_FINE", 1 ], [ "BUTCHER", 30 ] ],
+    "attacks": [
+      {
+        "id": "STRIKE",
+        "to_hit": 2,
+        "damage": { "values": [ { "damage_type": "cut", "amount": 18 }, { "damage_type": "electric", "amount": 5 } ] }
+      }
+    ],
     "flags": [ "STAB", "SHEATH_KNIFE", "LEAK_DAM", "RADIOACTIVE", "SHOCKING" ]
   },
   {
@@ -3404,6 +3411,13 @@
       "msg": "You press a button and the bat turns off.",
       "target": "elecBatZhigh"
     },
+    "attacks": [
+      {
+        "id": "BASH",
+        "to_hit": 2,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 26 }, { "damage_type": "electric", "amount": 5 } ] }
+      }
+    ],
     "power_draw": 500000,
     "flags": [ "SHOCKING", "DURABLE_MELEE", "TRADER_AVOID" ]
   },
@@ -4474,7 +4488,7 @@
     "volume": "1750 ml",
     "bashing": 14,
     "cutting": 6,
-    "to_hit": 2,
+    "to_hit": 1,
     "flags": [ "SPEAR", "REACH_ATTACK", "NONCONDUCTIVE", "SHEATH_SPEAR", "STAB" ],
     "qualities": [ [ "COOK", 1 ] ]
   },
@@ -5163,7 +5177,23 @@
     "color": "dark_gray",
     "techniques": [ "WBLOCK_2" ],
     "qualities": [ [ "SAW_M", 1 ], [ "SAW_W", 1 ], [ "SAW_M_FINE", 1 ], [ "BUTCHER", -68 ] ],
-    "flags": [ "MESSY", "BELT_CLIP" ]
+    "flags": [ "MESSY", "BELT_CLIP" ],
+    "relic_data": {
+      "passive_effects": [
+        {
+          "has": "WIELD",
+          "condition": "ALWAYS",
+          "hit_you_effect": [
+            {
+              "id": "BleedZhigh",
+              "once_in": 2,
+              "message": "The bonesaw bleeds your target.",
+              "npc_message": "%1$s bleeds their target."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tenderizerZhigh",
@@ -5289,6 +5319,13 @@
     "weight": "430 g",
     "price_postapoc": "550 cent",
     "use_action": "HOTPLATE",
+    "attacks": [
+      {
+        "id": "BASH",
+        "to_hit": 2,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 9 }, { "damage_type": "heat", "amount": 5 } ] }
+      }
+    ],
     "flags": [ "BELT_CLIP", "LEAK_DAM", "RADIOACTIVE", "FLAMING" ]
   },
   {
@@ -5301,6 +5338,13 @@
     "weight": "430 g",
     "price_postapoc": "550 cent",
     "use_action": "TAZER",
+    "attacks": [
+      {
+        "id": "BASH",
+        "to_hit": 2,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 9 }, { "damage_type": "electric", "amount": 5 } ] }
+      }
+    ],
     "flags": [ "BELT_CLIP", "LEAK_DAM", "RADIOACTIVE", "SHOCKING" ]
   },
   {
@@ -6943,5 +6987,99 @@
     "cutting": 9,
     "to_hit": 1,
     "flags": [ "DURABLE_MELEE", "BELT_CLIP", "STAB", "UNARMED_WEAPON" ]
+  },
+  {
+    "id": "bladeOfMarseilleZhigh",
+    "type": "GENERIC",
+    "copy-from": "sickle",
+    "category": "weapons",
+    "name": { "str": "blade of marseille" },
+    "description": "This old-fashioned farming sickle has been carefully rebalanced and sharpened into a wicked curved weapon.  Once awkward to swing, it now slices through threats with terrifying speed.",
+    "price_postapoc": "20 USD",
+    "weight": "1390 g",
+    "cutting": 22,
+    "to_hit": 1,
+    "techniques": [ "WBLOCK_1", "RAPID" ],
+    "qualities": [ [ "CUT", 2 ], [ "BUTCHER", 4 ] ],
+    "flags": [ "DURABLE_MELEE", "STAB" ]
+  },
+  {
+    "id": "hatchet_steelZhigh",
+    "copy-from": "hatchet",
+    "looks_like": "hatchet",
+    "type": "TOOL",
+    "name": { "str": "steel hatchet", "str_pl": "steel hatchet" },
+    "description": "A one-handed hatchet.  Makes a great melee weapon, and is useful both for chopping things and for use as a hammer.  This one is specially made in steel, which makes it more durable compared to an average one.",
+    "material": [ "steel" ],
+    "color": "light_cyan",
+    "proportional": { "weight": 1.1, "price": 1.1, "price_postapoc": 1.1, "cutting": 1.1 },
+    "flags": [ "SHEATH_AXE", "NONCONDUCTIVE", "BELT_CLIP", "DURABLE_MELEE" ]
+  },
+  {
+    "id": "hatchet_superalloyZhigh",
+    "copy-from": "hatchet",
+    "looks_like": "hatchet_steelZhigh",
+    "type": "TOOL",
+    "name": { "str": "superalloy hatchet", "str_pl": "superalloy hatchet" },
+    "description": "A one-handed hatchet.  Makes a great melee weapon, and is useful both for chopping things and for use as a hammer.  This one is specially made in superalloy, which makes it more durable compared to an average one.",
+    "material": [ "superalloy" ],
+    "color": "light_cyan",
+    "proportional": { "weight": 0.6, "price": 21, "price_postapoc": 21, "cutting": 1.2 },
+    "flags": [ "SHEATH_AXE", "NONCONDUCTIVE", "BELT_CLIP", "DURABLE_MELEE" ]
+  },
+  {
+    "id": "rakeAdvancedZhigh",
+    "type": "GENERIC",
+    "category": "tools",
+    "weapon_category": [ "SPEARS", "HOOKED_POLES" ],
+    "name": { "str": "garden trident" },
+    "description": "A modified rake with several sharp steel spikes on a frame and decent grip.  It's good for catching weapons.",
+    "weight": "1650 g",
+    "color": "brown",
+    "symbol": "/",
+    "price": "29 USD",
+    "price_postapoc": "750 cent",
+    "material": [ "wood", "steel" ],
+    "techniques": [ "WBLOCK_1", "DEF_DISARM" ],
+    "volume": "1750 ml",
+    "bashing": 10,
+    "cutting": 18,
+    "to_hit": 2,
+    "flags": [ "SPEAR", "REACH_ATTACK", "NONCONDUCTIVE", "SHEATH_SPEAR", "STAB" ],
+    "qualities": [ [ "COOK", 1 ] ]
+  },
+  {
+    "id": "nailboardZhigh",
+    "copy-from": "nailboard",
+    "looks_like": "nailboard",
+    "type": "GENERIC",
+    "name": { "str": "enhanced nailboard" },
+    "description": "A long piece of wood with several nails through one end, wrapped with metal scraps; essentially a simple mace.  Makes an acceptable melee weapon.",
+    "bashing": 16,
+    "flags": [ "SHEATH_AXE", "NONCONDUCTIVE", "STAB", "DURABLE_MELEE" ]
+  },
+  {
+    "id": "gavelZhigh",
+    "type": "GENERIC",
+    "copy-from": "hammer_sledge_engineer",
+    "name": { "str": "gavel" },
+    "description": "A small wooden gavel typically used to call meetings to order and demand attention.  It is not built for heavy combat, though a solid strike can still bruise or startle.",
+    "weight": "2521 g",
+    "color": "brown",
+    "bashing": 20,
+    "to_hit": 0,
+    "material": [ "wood" ]
+  },
+  {
+    "id": "southern_hospitality_wrenchZhigh",
+    "type": "GENERIC",
+    "copy-from": "wrench",
+    "name": { "str": "southern hospitality", "str_pl": "southern hospitalities" },
+    "description": "This common adjustable wrench has been customized and rebalanced to improve its performance as a weapon.",
+    "price_postapoc": "2 USD",
+    "weight": "885 g",
+    "cutting": 5,
+    "techniques": [ "WBLOCK_1", "RAPID" ],
+    "qualities": [ [ "WRENCH", 2 ] ]
   }
 ]

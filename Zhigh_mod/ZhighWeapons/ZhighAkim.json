@@ -1835,6 +1835,63 @@
     "components": [ [ [ "ruger_redhawk", 2 ] ] ]
   },
   {
+    "id": "SW_M327_TRR8Akim",
+    "copy-from": "SW_M327_TRR8",
+    "looks_like": "paintballgun_revolverAkimZhigh",
+    "weapon_category": [ "REVOLVERS", "AKIMBOZHIGH", "MANUAL_ACTION" ],
+    "type": "GUN",
+    "name": { "str": "akimbo S&W M327 TRR8" },
+    "description": "A eight-round .38 revolver sold by Smith & Wesson.  It features a fixed rear sight and a reinforced frame, suitable for pointman.  Now comes in two.",
+    "clip_size": 12,
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "skill": "akimbo_Zhigh",
+    "valid_mod_locations": [
+      [ "accessories", 4 ],
+      [ "barrel", 2 ],
+      [ "bore", 2 ],
+      [ "grip", 2 ],
+      [ "mechanism", 8 ],
+      [ "sights", 2 ],
+      [ "stock", 2 ],
+      [ "underbarrel", 2 ]
+    ],
+    "magazines": [ [ "38", [ "38_speedloader16" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "SW_M327_TRR8Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "SW_M327_TRR8", 2 ] ] ]
+  },
+  {
+    "id": "38_speedloader16",
+    "copy-from": "38_speedloader8",
+    "looks_like": "38_speedloader",
+    "type": "MAGAZINE",
+    "name": { "str": "akimbo .38/.357 8-round speedloader" },
+    "description": "This speedloader can hold 6 rounds of .357 Magnum or .38 Special and quickly reload a compatible akimbo revolver.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0 },
+    "capacity": 12
+  },
+  {
+    "type": "recipe",
+    "result": "38_speedloader16",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "38_speedloader8", 2 ] ] ]
+  },
+  {
     "id": "sw_500Akim",
     "copy-from": "sw_500",
     "looks_like": "paintballgun_revolverAkimZhigh",
@@ -3258,12 +3315,11 @@
     "type": "GUN",
     "name": { "str": "akimbo .36-caliber flintlock pistol" },
     "description": "A beautifully decorated flintlock pistol.  If using this doesn't make you feel a pirate, nothing will.  This one is chambered for .36 navy round.  Now comes in two.",
-    "clip_size": 2,
     "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
     "skill": "akimbo_Zhigh",
     "valid_mod_locations": [ [ "accessories", 2 ], [ "grip", 2 ], [ "rail", 2 ], [ "sights", 2 ], [ "stock", 2 ], [ "underbarrel", 2 ] ],
     "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
-    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
+    "proportional": { "clip_size": 2.0, "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
   },
   {
     "type": "recipe",
@@ -3284,12 +3340,11 @@
     "type": "GUN",
     "name": { "str": "akimbo .44-caliber flintlock pistol" },
     "description": "A beautifully decorated flintlock pistol.  If using this doesn't make you feel a pirate, nothing will.  This one is chambered for .44 army round.  Now comes in two.",
-    "clip_size": 2,
     "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
     "skill": "akimbo_Zhigh",
     "valid_mod_locations": [ [ "accessories", 2 ], [ "grip", 2 ], [ "rail", 2 ], [ "sights", 2 ], [ "stock", 2 ], [ "underbarrel", 2 ] ],
     "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
-    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
+    "proportional": { "clip_size": 2.0, "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
   },
   {
     "type": "recipe",
@@ -3314,7 +3369,7 @@
     "skill": "akimbo_Zhigh",
     "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
     "valid_mod_locations": [ [ "sights", 2 ], [ "accessories", 2 ], [ "rail", 2 ], [ "lens", 2 ] ],
-    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
+    "proportional": { "clip_size": 2.0, "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
   },
   {
     "type": "recipe",
@@ -3329,7 +3384,7 @@
   },
   {
     "id": "laspistolToy2ZhighAkim",
-    "copy-from": "laspistolToyZhigh",
+    "copy-from": "laspistolToy2Zhigh",
     "looks_like": "sw629Akim",
     "weapon_category": [ "PISTOLS", "ENERGY_WEAPONS", "AKIMBOZHIGH" ],
     "type": "GUN",
@@ -3339,7 +3394,7 @@
     "skill": "akimbo_Zhigh",
     "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
     "valid_mod_locations": [ [ "sights", 2 ], [ "accessories", 2 ], [ "rail", 2 ], [ "lens", 2 ] ],
-    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
+    "proportional": { "clip_size": 2.0, "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0 }
   },
   {
     "type": "recipe",
@@ -3444,6 +3499,39 @@
     "autolearn": true,
     "flags": [ "BLIND_EASY" ],
     "components": [ [ [ "shotgun_paperPistolZhigh", 2 ] ] ]
+  },
+  {
+    "id": "paintballgun_singlePistolAkimZhigh",
+    "copy-from": "paintballgun_singlePistol",
+    "looks_like": "bfrAkim",
+    "type": "GUN",
+    "weapon_category": [ "PISTOLS", "AKIMBOZHIGH", "MANUAL_ACTION", "PNEUMATIC" ],
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "name": { "str": "akimbo single shot paintball pistol" },
+    "description": "A harmless pistol that shoots small paintballs.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "clip_size": 2,
+    "valid_mod_locations": [
+      [ "accessories", 8 ],
+      [ "mechanism", 2 ],
+      [ "grip", 2 ],
+      [ "rail", 2 ],
+      [ "sights", 2 ],
+      [ "underbarrel", 2 ]
+    ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0, "dispersion": 2.0, "reload": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "paintballgun_singlePistolAkimZhigh",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "paintballgun_singlePistol", 2 ] ] ]
   },
   {
     "id": "kp3atAkim",
@@ -7985,5 +8073,408 @@
     "name": { "str": "Sword Cutlass" },
     "ranged_damage": { "damage_type": "bullet", "amount": 3 },
     "description": "A modified version of 90-two, this one only comes in two.  Presented by Praiyachat."
+  },
+  {
+    "id": "lead_laser_sightAkim",
+	"//": "leadworks firearm collection.",
+    "copy-from": "lead_laser_sight",
+    "looks_like": "lead_laser_sight",
+    "type": "GUNMOD",
+    "name": { "str_sp": "akimbo LW underbarrel laser sight" },
+    "description": "A pair of Leadworks built-in visible-light lasers that mount under firearms' barrels to enhance ease and speed of target acquisition.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lead_laser_sightAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lead_laser_sight", 2 ] ] ]
+  },
+  {
+    "id": "lead_gripAkim",
+    "copy-from": "lead_grip",
+    "looks_like": "lead_grip",
+    "type": "GUNMOD",
+    "name": { "str_sp": "akimbo LW forward grip" },
+    "description": "A pair of Leadworks built-in grips placed forward on the barrels allow for greater control.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lead_gripAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lead_grip", 2 ] ] ]
+  },
+  {
+    "id": "lead_bipodAkim",
+    "copy-from": "lead_bipod",
+    "looks_like": "lead_bipod",
+    "type": "GUNMOD",
+    "name": { "str_sp": "akimbo LW bipod" },
+    "description": "A pair of Leadworks built-in bipods designed to provide forward rests and reduce motion.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lead_bipodAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lead_bipod", 2 ] ] ]
+  },
+  {
+    "id": "lead_u_shotgunAkim",
+    "copy-from": "lead_u_shotgun",
+    "looks_like": "lead_u_shotgun",
+    "type": "GUNMOD",
+    "name": { "str_sp": "akimbo LW underslung shotgun" },
+    "description": "A pair of Leadworks built-in minimalist pump action shotgun modules.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lead_u_shotgunAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lead_u_shotgun", 2 ] ] ]
+  },
+  {
+    "id": "lead_glmAkim",
+    "copy-from": "lead_glm",
+    "looks_like": "lead_glm",
+    "type": "GUNMOD",
+    "name": { "str_sp": "akimbo LW GLM" },
+    "description": "A pair of Leadworks built-in Grenade Launcher Modules in a very small package.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lead_glmAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lead_glm", 2 ] ] ]
+  },
+  {
+    "id": "lead_stabilizerAkim",
+    "copy-from": "lead_stabilizer",
+    "looks_like": "lead_stabilizer",
+    "type": "GUNMOD",
+    "name": { "str_sp": "akimbo LW gyroscopic stabilizer" },
+    "description": "A pair of advanced Leadworks built-in gyroscopic stabilizers.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "price_postapoc": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lead_stabilizerAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lead_stabilizer", 2 ] ] ]
+  },
+  {
+    "id": "223_speedloader5Akim",
+    "copy-from": "223_speedloader5",
+    "looks_like": "223_speedloader5",
+    "type": "MAGAZINE",
+    "name": { "str_sp": "akimbo LW-5 speedloader" },
+    "description": "A pair of speedloaders made by Leadworks for use with akimbo L2037 Backup revolvers, holding up to 10 rounds of .223 in total.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "capacity": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "223_speedloader5Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "223_speedloader5", 2 ] ] ]
+  },
+  {
+    "id": "460_speedloader6Akim",
+    "copy-from": "460_speedloader6",
+    "looks_like": "460_speedloader6",
+    "type": "MAGAZINE",
+    "name": { "str_sp": "akimbo .460 6-round speedloader" },
+    "description": "A pair of speedloaders made by Leadworks for use with akimbo L2031 Enforcer revolvers, holding up to 12 rounds of .460 or .45 in total.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "capacity": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "460_speedloader6Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "460_speedloader6", 2 ] ] ]
+  },
+  {
+    "id": "lw12magAkim",
+    "copy-from": "lw12mag",
+    "looks_like": "lw12mag",
+    "type": "MAGAZINE",
+    "name": { "str_sp": "akimbo LW-12 magazine" },
+    "description": "A pair of 12-round polymer magazines for use with akimbo Leadworks LLC L39-460 and L39B-45 pistols.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "reload": 2.0, "capacity": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lw12magAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lw12mag", 2 ] ] ]
+  },
+  {
+    "id": "9mm_speedloader7Akim",
+    "copy-from": "9mm_speedloader7",
+    "looks_like": "9mm_speedloader7",
+    "type": "MAGAZINE",
+    "name": { "str_sp": "akimbo LW-7 speedloader" },
+    "description": "A pair of speedloaders made by Leadworks for use with akimbo L2032 Lookout revolvers, holding up to 14 rounds of 9x19mm in total.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "capacity": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "9mm_speedloader7Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "9mm_speedloader7", 2 ] ] ]
+  },
+  {
+    "id": "lw21magAkim",
+    "copy-from": "lw21mag",
+    "looks_like": "lw21mag",
+    "type": "MAGAZINE",
+    "name": { "str_sp": "akimbo LW-21 magazine" },
+    "description": "A pair of 21-round polymer magazines for akimbo Leadworks LLC 9x19mm firearms.  Now comes in two.",
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "reload": 2.0, "capacity": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "lw21magAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "lw21mag", 2 ] ] ]
+  },
+  {
+    "id": "l_sp_9mmAkim",
+    "copy-from": "l_sp_9mm",
+    "looks_like": "l_sp_9mm",
+    "type": "GUN",
+    "weapon_category": [ "PISTOLS", "AKIMBOZHIGH", "AUTOLOADING" ],
+    "name": { "str_sp": "akimbo L39" },
+    "description": "A pair of semiautomatic 9x19mm handguns introduced by Leadworks LLC's, L39 provides accurate single-shot placement in a very robust frame with built in red dot and laser sights.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "built_in_mods": [ "lead_red_dot_sight", "lead_laser_sightAkim" ],
+    "magazines": [ [ "9mm", [ "lw21magAkim" ] ], [ "460", [ "lw12magAkim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "reload": 2.0, "magazine_well": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_sp_9mmAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_sp_9mm", 2 ] ] ]
+  },
+  {
+    "id": "l_sp_45Akim",
+    "copy-from": "l_sp_45",
+    "looks_like": "l_sp_9mmAkim",
+    "type": "GUN",
+    "weapon_category": [ "PISTOLS", "AKIMBOZHIGH", "AUTOLOADING" ],
+    "name": { "str_sp": "akimbo L39-460" },
+    "description": "Developed as a testament to the L39 family of pistols' strength, this hefty pair of pistols chambers powerful .460 Rowland and can also fire normal .45ACP.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "built_in_mods": [ "lead_holo_sight", "muzzle_brake", "lead_laser_sightAkim" ],
+    "magazines": [ [ "460", [ "lw12magAkim" ] ], [ "45", [ "lw12magAkim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "reload": 2.0, "magazine_well": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_sp_45Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_sp_45", 2 ] ] ]
+  },
+  {
+    "id": "l_mp_9mmAkim",
+    "copy-from": "l_mp_9mm",
+    "looks_like": "l_sp_9mmAkim",
+    "type": "GUN",
+    "weapon_category": [ "PISTOLS", "AKIMBOZHIGH", "AUTOLOADING" ],
+    "name": { "str_sp": "akimbo L39B" },
+    "description": "A pair of selective-firing 9x19mm handguns introduced by Leadworks LLC's, L39B provides accurate single-shot placement as well as controllable short-range firepower with its three-round burst mode.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "3 rd.", 3 ] ],
+    "built_in_mods": [ "lead_red_dot_sight", "lead_laser_sightAkim" ],
+    "magazines": [ [ "9mm", [ "lw21magAkim" ] ], [ "460", [ "lw12magAkim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "reload": 2.0, "magazine_well": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_mp_9mmAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_mp_9mm", 2 ] ] ]
+  },
+  {
+    "id": "l_mp_45Akim",
+    "copy-from": "l_mp_45",
+    "looks_like": "l_sp_9mmAkim",
+    "type": "GUN",
+    "weapon_category": [ "PISTOLS", "AKIMBOZHIGH", "AUTOLOADING" ],
+    "name": { "str_sp": "akimbo L39B-45" },
+    "description": "Developed from the .460 Rowland semi-autos, this pair of L39B-45 machine pistols is intended for .45ACP and retains .460 Rowland capability.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "3 rd.", 3 ] ],
+    "built_in_mods": [ "lead_holo_sight", "muzzle_brake", "lead_laser_sightAkim" ],
+    "magazines": [ [ "460", [ "lw12magAkim" ] ], [ "45", [ "lw12magAkim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "reload": 2.0, "magazine_well": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_mp_45Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_mp_45", 2 ] ] ]
+  },
+  {
+    "id": "l_enforcer_45Akim",
+    "copy-from": "l_enforcer_45",
+    "looks_like": "l_enforcer_45",
+    "type": "GUN",
+    "weapon_category": [ "REVOLVERS", "AKIMBOZHIGH", "MANUAL_ACTION" ],
+    "name": { "str_sp": "akimbo L2031 Enforcer" },
+    "description": "A pair of \"autorevolver\" six-shooters from Leadworks LLC, chambered in .460 Rowland and .45 ACP.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "built_in_mods": [ "lead_holo_sight", "lead_laser_sightAkim" ],
+    "magazines": [ [ "460", [ "460_speedloader6Akim" ] ], [ "45", [ "460_speedloader6Akim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "clip_size": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_enforcer_45Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_enforcer_45", 2 ] ] ]
+  },
+  {
+    "id": "l_bak_223Akim",
+    "copy-from": "l_bak_223",
+    "looks_like": "l_bak_223",
+    "type": "GUN",
+    "weapon_category": [ "REVOLVERS", "AKIMBOZHIGH", "MANUAL_ACTION" ],
+    "name": { "str_sp": "akimbo L2037 Backup" },
+    "description": "A pair of massive 5.56 NATO autorevolver \"sidearms\" from Leadworks.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "built_in_mods": [ "lead_holo_sight", "lead_laser_sightAkim" ],
+    "magazines": [ [ "223", [ "223_speedloader5Akim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "clip_size": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_bak_223Akim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_bak_223", 2 ] ] ]
+  },
+  {
+    "id": "l_lookout_9mmAkim",
+    "copy-from": "l_lookout_9mm",
+    "looks_like": "l_enforcer_45Akim",
+    "type": "GUN",
+    "weapon_category": [ "REVOLVERS", "AKIMBOZHIGH", "MANUAL_ACTION" ],
+    "name": { "str_sp": "akimbo L2032 Lookout" },
+    "description": "A pair of 9x19mm autorevolvers from Leadworks LLC, reworked from the Enforcer to hold seven rounds each.  Now comes in two.",
+    "skill": "akimbo_Zhigh",
+    "modes": [ [ "DEFAULT", "semi-auto", 1 ], [ "BURST", "burst", 2 ] ],
+    "built_in_mods": [ "lead_holo_sight", "lead_laser_sightAkim" ],
+    "magazines": [ [ "9mm", [ "9mm_speedloader7Akim" ] ] ],
+    "extend": { "flags": [ "ALWAYS_TWOHAND" ] },
+    "proportional": { "weight": 2.0, "volume": 2.0, "price": 2.0, "dispersion": 2.0, "clip_size": 2.0 }
+  },
+  {
+    "type": "recipe",
+    "result": "l_lookout_9mmAkim",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "time": "2 s",
+    "reversible": true,
+    "autolearn": true,
+    "flags": [ "BLIND_EASY" ],
+    "components": [ [ [ "l_lookout_9mm", 2 ] ] ]
   }
 ]
